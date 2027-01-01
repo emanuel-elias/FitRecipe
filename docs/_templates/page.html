@@ -25,10 +25,13 @@
 {% endblock content %}
 
 {% block footer %}
-{{ super() }}
+<div class="related-pages">
+  {% if next %}<a class="next-page" href="{{ next.link }}"><div class="page-info"><div class="context"><span>{{ _("Next") }}</span></div><div class="title">{{ next.title }}</div></div><svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg></a>{% endif %}
+  {% if prev %}<a class="prev-page" href="{{ prev.link }}"><svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg><div class="page-info"><div class="context"><span>{{ _("Previous") }}</span></div><div class="title">{{ _("Home") if prev.link == pathto(master_doc) else prev.title }}</div></div></a>{% endif %}
+</div>
 <div class="author">
   <img src="{{ pathto('_static/icon.svg', 1) }}" alt="" width="48" height="48">
-  <p><strong>Emanuel Elias</strong><br>{{ 'Author of FitRecipe. All rights reserved.' if english else 'Autor do FitRecipe. Todos os direitos reservados.' }}</p>
+  <p><strong>© 2026 Emanuel Elias</strong><br>{{ 'Author of FitRecipe. All rights reserved.' if english else 'Autor do FitRecipe. Todos os direitos reservados.' }}</p>
   <a class="button" href="https://emanuelelias.eng.br/">{{ 'Website' if english else 'Site' }}</a>
   <a class="button" href="https://www.linkedin.com/in/emanuel-elias/">LinkedIn</a>
 </div>
