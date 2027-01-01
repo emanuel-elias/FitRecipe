@@ -8,7 +8,7 @@
 
 [![Read in English](https://img.shields.io/badge/English-ffc629?style=for-the-badge)](README.md) [![Documentação](https://img.shields.io/badge/Documenta%C3%A7%C3%A3o-33132f?style=for-the-badge)](https://emanuel-elias.github.io/FitRecipe/docs-fitrecipe/pt/)
 
-![CI](https://github.com/emanuel-elias/FitRecipe/actions/workflows/ci.yml/badge.svg) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-33132f) ![Todos os direitos reservados](https://img.shields.io/badge/licen%C3%A7a-todos%20os%20direitos%20reservados-ffc629)
+![CI](https://github.com/emanuel-elias/FitRecipe/actions/workflows/ci.yml/badge.svg) ![IA generativa multiagente](https://img.shields.io/badge/multiagente-IA%20generativa-b3261e) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-33132f) ![Todos os direitos reservados](https://img.shields.io/badge/licen%C3%A7a-todos%20os%20direitos%20reservados-ffc629)
 
 ![Primeira página do FitRecipe, com pratos de vários países](docs/_static/inicio.webp)
 
@@ -152,6 +152,10 @@ O passo a passo do repositório, do GitHub Pages e do servidor está em [Publica
 ## Avisos
 
 A nutrição é aproximada, e vitaminas, minerais e índice glicêmico são sempre estimados pelos ingredientes. As etiquetas "sem glúten", "sem lactose", "vegana" e "sem porco nem álcool" vêm da leitura dos ingredientes: não valem como garantia para alérgicos nem como certificação halal. O site não substitui nutricionista nem médico.
+
+## Autor
+
+**Emanuel Elias** · [Site](https://emanuelelias.eng.br/) · [LinkedIn](https://www.linkedin.com/in/emanuel-elias/)
 
 ## Licença
 

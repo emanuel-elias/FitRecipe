@@ -8,7 +8,7 @@
 
 [![Leia em português](https://img.shields.io/badge/Portugu%C3%AAs-ffc629?style=for-the-badge)](README.pt-BR.md) [![Documentation](https://img.shields.io/badge/Documentation-33132f?style=for-the-badge)](https://emanuel-elias.github.io/FitRecipe/docs-fitrecipe/)
 
-![CI](https://github.com/emanuel-elias/FitRecipe/actions/workflows/ci.yml/badge.svg) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-33132f) ![All rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-ffc629)
+![CI](https://github.com/emanuel-elias/FitRecipe/actions/workflows/ci.yml/badge.svg) ![Multi-agent generative AI](https://img.shields.io/badge/multi--agent-generative%20AI-b3261e) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-33132f) ![All rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-ffc629)
 
 ![FitRecipe home page, with dishes from many countries](docs/_static/home.webp)
 
@@ -152,6 +152,10 @@ Steps for the repository, GitHub Pages and the server are in [Publishing](docs/e
 ## Notes
 
 Nutrition is approximate, and vitamins, minerals and glycemic index are always estimated from the ingredients. "Gluten free", "dairy free", "vegan" and "no pork or alcohol" labels come from reading the ingredients: they are not a guarantee for people with allergies, nor halal certification. The site does not replace a dietitian or doctor.
+
+## Author
+
+**Emanuel Elias** · [Website](https://emanuelelias.eng.br/) · [LinkedIn](https://www.linkedin.com/in/emanuel-elias/)
 
 ## License
 

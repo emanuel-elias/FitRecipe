@@ -41,6 +41,13 @@ table.docutils th p { text-align: left; }
 .highlight, div.highlight pre { border-radius: 12px; }
 .admonition { border-radius: 12px; border-left-width: 0; box-shadow: none; border: 1px solid var(--color-background-border); }
 
+/* autor, no fim de cada página */
+.author { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; padding: 18px 20px; border: 1px solid var(--color-background-border); border-radius: 16px; background: var(--color-background-secondary); }
+.author p { margin: 0; margin-right: auto; font-size: 15px; line-height: 1.5; }
+.author .button { min-height: 44px; padding: 0 20px; background: #ffc629; color: #33132f !important; }
+.author .button:hover { background: #ffd65f; }
+.author .button:focus-visible { outline-color: var(--color-brand-primary); }
+
 /* página inicial */
 section:has(> .home-cards) > h1 { display: none; }
 .hero { background: #ffc629; color: #33132f; border-radius: 24px; padding: 40px 40px 0; overflow: hidden; margin-bottom: 40px; clear: both; }
