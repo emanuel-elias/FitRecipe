@@ -13,7 +13,7 @@ jobs:
       - run: pytest -q
       # Sem IA nem chave: falha se uma mudança piorar a busca.
       - run: fitrecipe eval --profile offline --min-accuracy 0.9
-      - run: sphinx-build -W -b html docs docs/_build/docs-fitrecipe
+      - run: python docs/build.py
   docker:
     runs-on: ubuntu-latest
     steps:

@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Language: pt_BR\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "On this page"
+msgstr "Nesta página"
+
+msgid "Back to top"
+msgstr "Voltar ao topo"
+
+msgid "Next"
+msgstr "Próxima"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Home"
+msgstr "Início"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "Skip to content"
+msgstr "Pular para o conteúdo"
+
+msgid "Made with "
+msgstr "Feito com "

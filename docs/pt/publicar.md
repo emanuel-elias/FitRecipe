@@ -24,11 +24,11 @@ gh workflow run docs.yml
 1. No repositório, abra **Settings**, **Pages**, e em **Source** escolha **GitHub Actions**.
 2. Em **Actions**, rode **docs-fitrecipe**, ou envie qualquer mudança em `docs/` para a branch `main`.
 
-Ela fica em `https://emanuel-elias.github.io/FitRecipe/docs-fitrecipe/`. Para ver antes, na sua máquina:
+Ela fica em `https://emanuel-elias.github.io/FitRecipe/docs-fitrecipe/`, em inglês, com o português em `pt/`. Para ver antes, na sua máquina:
 
 ```bash
 pip install -e ".[docs]"
-sphinx-build -W -b html docs docs/_build/docs-fitrecipe
+python docs/build.py
 ```
 
 ## O site, com Docker

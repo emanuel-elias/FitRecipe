@@ -16,3 +16,4 @@ site/
 .ruff_cache/
 data/accounts.db*
 data/receitas.parquet
+docs/locale/**/*.mo

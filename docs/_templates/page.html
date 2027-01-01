@@ -1,0 +1,25 @@
+{% extends "!page.html" %}
+
+{% block announcement %}
+<nav class="topbar" aria-label="FitRecipe">
+  <a class="topbar-home" href="{{ pathto(master_doc) }}"><img src="{{ pathto('_static/icon.svg', 1) }}" alt="" width="40" height="40"><span>FitRecipe</span></a>
+  <a class="topbar-link" href="https://github.com/emanuel-elias/FitRecipe">GitHub</a>
+  <a class="language" href="{{ other_page }}" hreflang="{{ 'pt-BR' if english else 'en' }}" lang="{{ 'pt-BR' if english else 'en' }}">{{ 'Português' if english else 'English' }}</a>
+</nav>
+{% endblock announcement %}
+
+{% block content %}
+{% if pagename == master_doc %}
+<header class="hero">
+  <img class="hero-logo" src="{{ pathto('_static/icon.svg', 1) }}" alt="" width="88" height="88">
+  <h1>{{ 'Fitness recipes, explained by AI' if english else 'Receitas fitness, explicadas por IA' }}</h1>
+  <p>{{ 'FitRecipe searches 166,440 recipes from 101 countries and shows calories and macros on every one. These docs cover how to run it, use it and how it works.' if english else 'O FitRecipe busca em 166.440 receitas de 101 países e mostra calorias e macros em todas. Aqui está como rodar, como usar e como ele funciona.' }}</p>
+  <p class="hero-actions">
+    <a class="button" href="{{ pathto('start' if english else 'comecar') }}">{{ 'Get started' if english else 'Começar' }}</a>
+    <a class="button quiet" href="{{ pathto('solution' if english else 'solucao') }}">{{ 'See how it works' if english else 'Ver como funciona' }}</a>
+  </p>
+  <img class="hero-shot" src="{{ pathto('_static/' + ('home.webp' if english else 'inicio.webp'), 1) }}" alt="{{ 'FitRecipe home page, with dishes from many countries' if english else 'Primeira página do FitRecipe, com pratos de vários países' }}">
+</header>
+{% endif %}
+{{ super() }}
+{% endblock content %}

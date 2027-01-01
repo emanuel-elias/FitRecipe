@@ -7,7 +7,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.pipeline
    :members:
-   :no-index:
 ```
 
 ## Code checks
@@ -15,7 +14,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.guard
    :members:
-   :no-index:
 ```
 
 ## Collection and search
@@ -23,7 +21,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.index
    :members:
-   :no-index:
 ```
 
 ## Reading the request
@@ -31,7 +28,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.query
    :members:
-   :no-index:
 ```
 
 ## Models
@@ -39,7 +35,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.router
    :members:
-   :no-index:
 ```
 
 ## Nutrition
@@ -47,7 +42,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.nutrition
    :members:
-   :no-index:
 ```
 
 ## Labels and fitness score
@@ -55,7 +49,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.classify
    :members:
-   :no-index:
 ```
 
 ## Cuisines
@@ -63,7 +56,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.cuisines
    :members:
-   :no-index:
 ```
 
 ## Accounts
@@ -71,7 +63,6 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.accounts
    :members:
-   :no-index:
 ```
 
 ## Social sign-in
@@ -79,5 +70,4 @@ Generated from the source. Comments in the code are in Portuguese.
 ```{eval-rst}
 .. automodule:: fitrecipe.social
    :members:
-   :no-index:
 ```
