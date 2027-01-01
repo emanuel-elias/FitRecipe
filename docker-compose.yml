@@ -1,0 +1,60 @@
+# docker compose up          -> free local models (first run downloads several GB)
+# docker compose up demo     -> no models, starts in seconds
+services:
+  ollama:
+    image: ollama/ollama
+    volumes: [ollama:/root/.ollama]
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      retries: 20
+
+  pull-models:
+    image: ollama/ollama
+    depends_on: { ollama: { condition: service_healthy } }
+    environment: { OLLAMA_HOST: "http://ollama:11434" }
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - for m in qwen3.5:2b qwen3.5:4b llama3.2:3b qwen3-embedding:0.6b; do ollama pull $$m; done
+
+  app:
+    build: .
+    depends_on: { pull-models: { condition: service_completed_successfully } }
+    environment:
+      FIT_PROFILE: ${FIT_PROFILE:-ollama}
+      FIT_SITE_URL: ${FIT_SITE_URL:-}
+      OLLAMA_BASE_URL: http://ollama:11434/v1
+      HF_TOKEN: ${HF_TOKEN:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+      FIT_SMTP_URL: ${FIT_SMTP_URL:-}
+      FIT_MAIL_FROM: ${FIT_MAIL_FROM:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      FACEBOOK_APP_ID: ${FACEBOOK_APP_ID:-}
+      FACEBOOK_APP_SECRET: ${FACEBOOK_APP_SECRET:-}
+      LINKEDIN_CLIENT_ID: ${LINKEDIN_CLIENT_ID:-}
+      LINKEDIN_CLIENT_SECRET: ${LINKEDIN_CLIENT_SECRET:-}
+      APPLE_CLIENT_ID: ${APPLE_CLIENT_ID:-}
+      APPLE_TEAM_ID: ${APPLE_TEAM_ID:-}
+      APPLE_KEY_ID: ${APPLE_KEY_ID:-}
+      APPLE_PRIVATE_KEY: ${APPLE_PRIVATE_KEY:-}
+    volumes:
+      - index:/app/.cache        # keeps vectors and answers between runs
+      - accounts:/app/accounts   # user accounts: back this volume up
+    ports: ["127.0.0.1:8000:8000"]
+
+  demo:
+    build: .
+    profiles: [demo]
+    environment: { FIT_PROFILE: offline }
+    volumes: [accounts:/app/accounts]
+    ports: ["127.0.0.1:8000:8000"]
+
+volumes:
+  ollama:
+  index:
+  accounts:

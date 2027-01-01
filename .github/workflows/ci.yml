@@ -1,0 +1,26 @@
+name: CI
+on: [push, pull_request]
+permissions: { contents: read }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -e ".[dev,docs]"
+      - run: ruff check src scripts tests
+      - run: pytest -q
+      # Sem IA nem chave: falha se uma mudança piorar a busca.
+      - run: fitrecipe eval --profile offline --min-accuracy 0.9
+      - run: sphinx-build -W -b html docs docs/_build/docs-fitrecipe
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: kubectl kustomize k8s/base > /dev/null && kubectl kustomize k8s/ollama > /dev/null
+      - run: docker build -t fitrecipe .
+      - run: |
+          docker run -d --name fit -p 8000:8000 -e FIT_PROFILE=offline fitrecipe
+          for i in $(seq 30); do curl -fs http://127.0.0.1:8000/ready && exit 0; sleep 2; done
+          docker logs fit; exit 1

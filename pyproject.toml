@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fitrecipe"
+version = "5.1.0"
+description = "Busca e conversa com receitas fitness do mundo todo, em português e inglês, com calorias e macros em todas."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "LicenseRef-Proprietary"
+license-files = ["LICENSE", "src/fitrecipe/ui/sans-LICENSE.txt"]
+classifiers = ["Private :: Do Not Upload"]
+dependencies = ["cryptography>=42", "fastapi>=0.115", "httpx>=0.27", "numpy>=1.26", "pyyaml>=6", "uvicorn>=0.30"]
+
+[project.optional-dependencies]
+cloud = ["anthropic>=2"]
+dev = ["pytest>=8", "ruff>=0.8"]
+docs = ["sphinx>=8", "furo>=2024.8", "myst-parser>=4"]
+data = ["pyarrow>=17", "scipy>=1.13", "pillow>=10"]
+
+[project.scripts]
+fitrecipe = "fitrecipe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fitrecipe = ["foods.json", "ui/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 180
+src = ["src", "scripts"]
+
+[tool.ruff.lint]
+select = ["E9", "F", "B", "S"]
+ignore = ["S101", "S105", "S110", "S202", "S310", "S324", "S603", "S607", "S608", "B008", "B904", "B905", "E731"]

@@ -1,0 +1,7 @@
+# Contas de usuários e cache da IA. Faça cópia de segurança deste volume.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: { name: fitrecipe-data }
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: { requests: { storage: 5Gi } }

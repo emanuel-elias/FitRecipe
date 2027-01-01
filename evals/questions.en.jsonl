@@ -1,0 +1,15 @@
+{"question":"chicken with more than 35 g of protein under 400 calories","min":{"protein":35},"max":{"kcal":400},"proteins":["p-frango"]}
+{"question":"vegan protein snack","tags":["vegana","snack-proteico"]}
+{"question":"fish high in vitamin D","tags":["rica-em-vitamina-d"],"proteins":["p-peixe"]}
+{"question":"colombian food","cuisines":["co"]}
+{"question":"danish dishes up to 500 calories","cuisines":["dk"],"max":{"kcal":500}}
+{"question":"italian pasta without cheese","cuisines":["it"],"none":["cheese","parmesan","mozzarella"]}
+{"question":"gluten free breakfast high in calcium","tags":["sem-gluten","rica-em-calcio"]}
+{"question":"high protein tofu dairy free","tags":["alta-proteina","sem-lactose"],"any":["tofu"]}
+{"question":"mexican beef low carb","cuisines":["mx"],"tags":["low-carb"],"proteins":["p-bovina"]}
+{"question":"quick shrimp under 300 kcal","tags":["rapida"],"max":{"kcal":300},"any":["shrimp","prawn"]}
+{"question":"low-fat curry","any":["curry","curried","korma","vindaloo"],"tags":["pouca-gordura"]}
+{"question":"tortillas","any":["tortilla"]}
+{"question":"korean barbecue","cuisines":["kr"]}
+{"question":"foods high in magnesium","tags":["rica-em-magnesio"]}
+{"question":"acai bowl","any":["acai"]}

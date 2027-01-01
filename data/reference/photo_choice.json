@@ -1,0 +1,786 @@
+{
+"Moqueca": [
+"train/6d0dfeac09f2ff7f"
+],
+"Beef stroganoff": [
+"train/5106035bfcf5c831"
+],
+"Goulash": [
+"test/b0de50a312cbed0a"
+],
+"Pierogi": [
+"test/5623fc0a9e8b5aa3"
+],
+"Haggis": [
+"train/d2f90ee593f9274f"
+],
+"Shepherd's pie": [
+"test/671e0cd5bfc59b31"
+],
+"Pot pie": [
+"test/21cfad0a4b7a420c"
+],
+"Irish stew": [
+"train/0041b4e32439c9b9"
+],
+"Gumbo": [
+"validation/97a501e4c98e8333"
+],
+"Jambalaya": [
+"test/119cee3343b36e7b"
+],
+"Étouffée": [
+"train/03c0bb6ec8ba64c0"
+],
+"Paella": [
+"test/05af1f49b30b38a9"
+],
+"Ratatouille": [
+"test/42ac84dffe98c484"
+],
+"Coq au vin": [
+"test/d3fbe39546d761b7"
+],
+"Beef bourguignon": [
+"test/676155883e71a41f"
+],
+"Cassoulet": [
+"train/1bd69f4391958251"
+],
+"Fish stew": [
+"test/61790cf915727b84"
+],
+"Quiche": [
+"test/4ecf05ca66c452eb"
+],
+"Soufflé": [
+"validation/49af239b37fe6cd0"
+],
+"Frittata": [
+"test/a471bd7b80ab3741"
+],
+"Omelette": [
+"validation/e9e0dd412f7a3c22"
+],
+"Scrambled eggs": [
+"test/3b481f7bf1be9c11"
+],
+"Deviled eggs": [
+"train/019c21a609f8f70f"
+],
+"Poached eggs": [
+"test/12da83ea3862eb2e"
+],
+"Pancakes": [
+"train/00b7f13d430bf316"
+],
+"Waffles": [
+"train/3da7cd59972b69fd"
+],
+"French toast": [
+"validation/953f7d940162ee47"
+],
+"Crêpes": [
+"test/124462f732a5aa2c"
+],
+"Granola": [
+"train/04400025c1ae11a3"
+],
+"Smoothie": [
+"test/4571946d5499d8f9"
+],
+"Protein shake": [
+"test/3ae5946dec5d5f14"
+],
+"Lemonade": [
+"train/006f4c2652b33b37"
+],
+"Juice": [
+"test/7275612648cab9b4"
+],
+"Coffee": [
+"test/3ed80637de3d1a46"
+],
+"Tea": [
+"test/8362469fce1d399e"
+],
+"Pad thai": [
+"test/e064aee1366f5710"
+],
+"Tom kha gai": [
+"train/00a67c79cbce69ea"
+],
+"Satay": [
+"validation/61df46016c8c9518"
+],
+"Larb": [
+"test/601f3efd96f98e4d"
+],
+"Thai red curry": [
+"validation/0b45ddc2b9b8eb9a"
+],
+"Pho": [
+"test/20d12c4cb90f6490"
+],
+"Summer rolls": [
+"train/006d7c19fa8aadca"
+],
+"Egg rolls": [
+"test/f2e281d6caec008e"
+],
+"Wontons": [
+"test/66d3c5d73ce24bcb"
+],
+"Dumplings": [
+"test/6cff77f4d3407708"
+],
+"Kung pao chicken": [
+"test/420ec608ad42430e"
+],
+"Sweet and sour": [
+"test/8227d9ded9f919d4"
+],
+"General Tso's chicken": [
+"test/6fb55f8a4c0a6ee1"
+],
+"Mapo tofu": [
+"test/f9a67fb13037711f"
+],
+"Chow mein": [
+"test/d4c5a1663c319ee2"
+],
+"Fried rice": [
+"test/b11b7fe3d47caff5"
+],
+"Congee": [
+"validation/974ae17fb029a956"
+],
+"Bok choy": [
+"validation/66e212fc11b5eaaa"
+],
+"Ramen": [
+"test/2c7b789d4a23d46d"
+],
+"Udon": [
+"validation/3866289709f96f4d"
+],
+"Soba noodles": [
+"test/eda9edb6108e58b0"
+],
+"Sushi": [
+"validation/abcecc75187c9c93"
+],
+"Teriyaki": [
+"test/0c1e67462f844c81"
+],
+"Yakitori": [
+"validation/a9c413ba57792f60"
+],
+"Bulgogi": [
+"test/297d99f8ab22f5b1"
+],
+"Bibimbap": [
+"test/5f34b6588f79ea63"
+],
+"Kimchi": [
+"validation/491f5996f5ce6b6f"
+],
+"Tandoori chicken": [
+"validation/cbaedfd193a9c977"
+],
+"Chicken tikka masala": [
+"train/d59a47270c67160c"
+],
+"Butter chicken": [
+"train/3aa32eac6dd29f21"
+],
+"Pilaf": [
+"test/af9343a7af68666e"
+],
+"Dal": [
+"train/014ff5a809aa2ac2"
+],
+"Saag paneer": [
+"train/d4674378657c4443"
+],
+"Chana masala": [
+"test/c3048552e62fe237"
+],
+"Curry": [
+"validation/7591e9521aec8157"
+],
+"Couscous": [
+"validation/b64b82191136fc67"
+],
+"Tabbouleh": [
+"train/0679589ff54efcce"
+],
+"Hummus": [
+"train/aefd3f715cae35a1"
+],
+"Falafel": [
+"test/107c3faf303363de"
+],
+"Kibbeh": [
+"test/ed302a4cf571241a"
+],
+"Souvlaki": [
+"test/3516d9f273681716"
+],
+"Moussaka": [
+"test/f602ecc4602f6ce0"
+],
+"Spanakopita": [
+"test/a64e0b2dfaef7c54"
+],
+"Greek salad": [
+"test/2b3e0f77fe71147a"
+],
+"Kebabs": [
+"validation/0251452642908e43"
+],
+"Jollof rice": [
+"train/002ffe423860a40b"
+],
+"Jerk chicken": [
+"test/485962746d2bc271"
+],
+"Enchiladas": [
+"train/b8d8fd866b2dcdbb"
+],
+"Quesadilla": [
+"test/051031a7a3d7745d"
+],
+"Fajitas": [
+"validation/948beaef65c39443"
+],
+"Burrito": [
+"validation/a2c23a84ef934a4e"
+],
+"Fish tacos": [
+"test/664c1692f8dd8bf8"
+],
+"Tacos": [
+"test/56304880ae9216fb"
+],
+"Nachos": [
+"train/55dd7a55bcf5c652"
+],
+"Tortilla soup": [
+"train/347257a8086076bd"
+],
+"Pozole": [
+"train/c926a5f0c4ff3b58"
+],
+"Guacamole": [
+"test/8769cc92146c882c"
+],
+"Salsa": [
+"test/6b71493f73453ecc"
+],
+"Ceviche": [
+"validation/5844eac2d7e41e8f"
+],
+"Empanadas": [
+"test/9d138d6fba292fa7"
+],
+"Chimichurri": [
+"validation/92683a372407ecb1"
+],
+"Chili": [
+"train/59c7c7e433c53d51"
+],
+"Lasagna": [
+"test/614dc59771886b66"
+],
+"Ravioli": [
+"train/b7b3aecac750c76d"
+],
+"Gnocchi": [
+"train/241e754e31686daa"
+],
+"Risotto": [
+"validation/cf9961f512bf466a"
+],
+"Macaroni and cheese": [
+"train/2503294c2247e3d4"
+],
+"Pasta salad": [
+"test/c7e929306283d2e3"
+],
+"Fettuccine Alfredo": [
+"train/136bb8a49c86f851"
+],
+"Spaghetti bolognese": [
+"test/91b6c81a593a2414"
+],
+"Cannelloni": [
+"train/359d066b8e3e7070"
+],
+"Baked pasta": [
+"test/11c4e02347cb11de"
+],
+"Pasta": [
+"test/23e02707233c3cc7",
+"test/7f08aacf9d8fa4fd",
+"validation/a057818aa2412e6a"
+],
+"Pizza": [
+"validation/d7727b7fe703cfe9",
+"validation/ee3d8add332c8b34"
+],
+"Caprese salad": [
+"test/40e5111c19ac8e41"
+],
+"Bruschetta": [
+"test/7b36128659e82f79"
+],
+"Chicken parmigiana": [
+"train/15e477e7c4a54e7b"
+],
+"Chicken piccata": [
+"train/00e39fa42cca2b3b",
+"train/0082554d87275875"
+],
+"Cordon bleu": [
+"train/00bc838de07b5a81"
+],
+"Schnitzel": [
+"test/2cc8523e95e38277"
+],
+"Meatballs": [
+"test/8698c03dbf514db3",
+"validation/931434f001780cdd"
+],
+"Meatloaf": [
+"test/bce884b6f9db8379"
+],
+"Sloppy joe": [
+"test/d5b35b354649dcd5"
+],
+"Veggie burger": [
+"test/60e5e99b3321d54e"
+],
+"Burger": [
+"validation/9e65ecd18cb2be06",
+"train/025a2889a6e5e55a"
+],
+"Pot roast": [
+"validation/7f935875e0ea47ec",
+"test/7030a7e4d37cb1fe"
+],
+"Ribs": [
+"test/cd5c9d8cdaf0472f",
+"test/66f74e747a6448d3"
+],
+"Brisket": [
+"test/8ae7fe1a5354fc94"
+],
+"Pulled pork": [
+"test/4124225b49942fa7"
+],
+"Steak": [
+"test/b409a443db4dd5cb",
+"test/b45e83b3c247039a"
+],
+"Pork chops": [
+"train/555a54773c024a29"
+],
+"Roast pork": [
+"test/43dfcbb00ad51b59"
+],
+"Roast lamb": [
+"train/318fab0e8c3a13c6"
+],
+"Roast duck": [
+"test/73481f4778331ade"
+],
+"Chicken salad": [
+"train/000b50bdd1933a36"
+],
+"Chicken wings": [
+"validation/433de1ce059dc15a"
+],
+"Crispy chicken": [
+"test/79cb38b6bebf4b2a",
+"validation/e3d2c5b0b750bba1"
+],
+"Roast chicken": [
+"test/0e97262d441b7fae",
+"test/6f4a29b022c47ab9"
+],
+"Stir-fry": [
+"test/609ffce05e332ac9"
+],
+"Roast turkey": [
+"validation/5caf44b69c9472d9",
+"validation/02a0f2858f27a7ba"
+],
+"Grilled chicken": [
+"test/771540cf9cea5e33",
+"train/00e39fa42cca2b3b",
+"train/0082554d87275875",
+"train/0113a184e34a9d5e"
+],
+"Tuna salad": [
+"validation/2d9449bca6cc75a2"
+],
+"Salmon": [
+"train/e63f3be4fa6ad914",
+"test/1994c8c76a7a388a"
+],
+"Shrimp": [
+"validation/a35a13b5abfb568f",
+"test/1711ea54f37ef649",
+"train/03c0bb6ec8ba64c0",
+"validation/13e1d3789059f9d1"
+],
+"Scallops": [
+"train/131b8ba6cd997226"
+],
+"Crab cakes": [
+"test/377e82c1713bb7f9"
+],
+"Mussels": [
+"validation/884d9ee9cf401206"
+],
+"Chowder": [
+"validation/da8b48b1fd8d0127",
+"test/45322de1987d2e39"
+],
+"Calamari": [
+"test/e40a3cc14484db14"
+],
+"Fish cakes": [
+"test/abbcbb7eab86300d"
+],
+"Sardines": [
+"test/303af8e278171429"
+],
+"Baked fish": [
+"train/110828b1f61716ae",
+"test/cd874f568d5f7e6a"
+],
+"Lentil soup": [
+"train/014ff5a809aa2ac2"
+],
+"Lentils": [
+"train/a7e39928c163bfde"
+],
+"Pea soup": [
+"train/0113980311b4155c"
+],
+"Black beans": [
+"train/0099c2d8335b32c6"
+],
+"Bean soup": [
+"test/58326ae09b461ea9"
+],
+"Chickpeas": [
+"test/522f9f221b963079"
+],
+"Green beans": [
+"test/90c3eff5c0ce6090"
+],
+"Beans": [
+"test/e86637adb6fe31ab"
+],
+"Tofu": [
+"test/682fc58fe004eff9"
+],
+"Quinoa salad": [
+"train/7225708df234a306"
+],
+"Potato salad": [
+"validation/f9e12fb564fae60e",
+"test/036d873ab480ed03"
+],
+"Mashed potatoes": [
+"test/9a0901ae5a7502a9"
+],
+"Sweet potatoes": [
+"train/03d9571528b36611"
+],
+"Potato soup": [
+"test/410d9bcb45a2a243"
+],
+"Roast potatoes": [
+"test/9823317491597007",
+"validation/cdbdcc32d216bf48"
+],
+"Tomato soup": [
+"test/8688ff6ddfb01dd5",
+"test/7ad7ffcf68106046"
+],
+"Mushroom soup": [
+"test/98efcf2ba1bc27cf"
+],
+"Pumpkin soup": [
+"validation/d340afbc2333e3cc"
+],
+"Broccoli soup": [
+"test/59c6e5be9c8e269f"
+],
+"Vegetable soup": [
+"validation/081c65d396ccea62",
+"test/3d10113e04cbbeae"
+],
+"Stew": [
+"test/08df7d98a5062ce9",
+"test/dc9bf3d926ae4067"
+],
+"Caesar salad": [
+"train/1be10452f8e24201"
+],
+"Coleslaw": [
+"validation/f1bf9fe5a04e0cc7"
+],
+"Fruit salad": [
+"train/0035d8640e44585b"
+],
+"Cucumber salad": [
+"test/c2a32e81d46c3854"
+],
+"Beet salad": [
+"train/006df68c88745213"
+],
+"Spinach salad": [
+"validation/ff0028c6f75236f1"
+],
+"Broccoli": [
+"test/609ffce05e332ac9"
+],
+"Cauliflower": [
+"train/3d3fb94feff6f236"
+],
+"Asparagus": [
+"train/d39791be300711b4"
+],
+"Brussels sprouts": [
+"test/6504fb5bf47fa57a"
+],
+"Cabbage": [
+"train/0ab63e082d1690f8"
+],
+"Carrots": [
+"test/8aedb52061e8d80d"
+],
+"Eggplant": [
+"validation/2b1204f0619ca781"
+],
+"Zucchini": [
+"test/daa580de8253987c"
+],
+"Mushrooms": [
+"test/94e1c3c7b92f801d"
+],
+"Corn": [
+"test/3c5f7e49f6f3df9f"
+],
+"Tomatoes": [
+"validation/f41bc46dbe16478d"
+],
+"Cooked greens": [
+"test/a99e043160493ea8"
+],
+"Green salad": [
+"train/06d8e93326ee168b",
+"validation/099570f1481ad914",
+"test/d90c9f25fd95c435"
+],
+"Sandwich": [
+"test/a861a5dfbd509e42",
+"test/d131f49d919a22d7"
+],
+"Wrap": [
+"test/63d868f5d1ee0437",
+"test/8f0c161a66867beb"
+],
+"Rice": [
+"test/60e7e837158ce736",
+"validation/9632e47fef7922f6"
+],
+"Noodles": [
+"test/2ac5cdd2ae73083b",
+"test/ccd8b48622ca52c8"
+],
+"Banana bread": [
+"test/59941dd00b6c60f9"
+],
+"Cornbread": [
+"train/000323390354c939"
+],
+"Muffins": [
+"test/f25ae9dde5a5c148",
+"train/00401d95808c459a"
+],
+"Scones": [
+"test/4ba0d4a04f4a7e0e"
+],
+"Bread": [
+"test/8ab6e0dccaeed2ea",
+"test/2d527bef106f00bc"
+],
+"Yogurt with fruit": [
+"validation/7db5db2dd2d1850d"
+],
+"Granola bars": [
+"test/05aa63d0810e2ec9"
+],
+"Cookies": [
+"validation/89f62f42e24f73a9"
+],
+"Brownies": [
+"test/39895508c4a05174"
+],
+"Cheesecake": [
+"test/878512abf088aa0e",
+"test/80e01c565f092cda"
+],
+"Pudding": [
+"train/0001f65de725a864"
+],
+"Cake": [
+"test/88c9fe2cf01523f8",
+"test/dc85ae90d3aa47c1"
+],
+"Fruit crisp": [
+"test/17e22719b3479ef0"
+],
+"Sorbet": [
+"validation/851baf2930fc04b8",
+"validation/77054bff912f91ae"
+],
+"Popcorn": [
+"test/78ebb106032fd2c3"
+],
+"Nuts": [
+"test/79836242a54dccf0"
+],
+"Dip": [
+"test/28421ba3c0bfe66a",
+"test/231770820ef571db"
+],
+"Salad dressing": [
+"train/f387561bfd6c2655"
+],
+"Sauce": [
+"test/91127961acb4335b"
+],
+"Eggs": [
+"validation/d0f11f4e96474d29",
+"validation/37aa4955abe6f603"
+],
+"Beef stew": [
+"test/676155883e71a41f",
+"test/82add6de271eede8"
+],
+"Cheese": [
+"test/2fa45b8b48304374"
+],
+"Fruit": [
+"train/00c157c077b0a3cf"
+],
+"Sausages": [
+"test/7781992110fc5e0f"
+],
+"Casserole": [
+"train/00842f56a79554c3"
+],
+"Roasted vegetables": [
+"validation/cdbdcc32d216bf48"
+],
+"Home-cooked meal": [
+"train/0181d6fd195ba33f"
+],
+"Sfihas": [
+"test/825d40772f876ba3"
+],
+"Lahmacun": [
+"test/8a6290c24aa56214"
+],
+"Churrasco": [
+"test/bd7e40141a798e94",
+"test/2aa169346113ac0f"
+],
+"Pita bread": [
+"test/a967fd0afe665cf8"
+],
+"Tortillas": [
+"test/8e4b4c195f4b0c25",
+"test/8b3858e9a6813e5f",
+"test/4ecd85a37f97c6b2"
+],
+"Cold cuts": [
+"test/a4ee37eb653039af",
+"test/9ba63b02506fca75"
+],
+"Pâté": [
+"test/2b3942ec39ea728e"
+],
+"Sukiyaki": [
+"train/2cb325cab488a806"
+],
+"Korean barbecue": [
+"train/806ce4c2c9cd423a"
+],
+"Feijoada": [
+"train/3fc911693cc76489",
+"train/962dd292860f0c00"
+],
+"Borscht": [
+"train/aff8e41b0729048e",
+"train/85ad88c7018d908d"
+],
+"Shakshuka": [
+"test/e8bba08e0820854c"
+],
+"Mandi": [
+"train/9ae5bc79bffb943e"
+],
+"Biryani": [
+"test/f4e9878ba3ed7fc5",
+"test/000e922afca093bd"
+],
+"Spanish omelette": [
+"validation/9e2d422d39ec9573"
+],
+"Gazpacho": [
+"train/95f6b161cf181f1f"
+],
+"Syrniki": [
+"train/02096b2fcc3b9869"
+],
+"Cheese bread": [
+"test/701be110f39253c6",
+"train/003640409fa9783a"
+],
+"Chocolate truffles": [
+"test/6c99bdd3b87a0ba4"
+],
+"Dulce de leche": [
+"validation/0ab7e9447e130e75"
+],
+"Fudge": [
+"train/1e61567cb26ed593"
+],
+"Chocolate mousse": [
+"test/00813d1919deffd2"
+],
+"Panna cotta": [
+"test/9ffc381434e72178",
+"test/91dc1d1c12837e74"
+],
+"Rice pudding": [
+"train/57f6fd80334c50c6",
+"test/0fb9565496fabe4e"
+],
+"Flan": [
+"test/0063aa6e11e3c81d",
+"train/516c03f23af74c58"
+],
+"Ice cream": [
+"validation/02f799c1a430907e",
+"train/273c27823d47fde8"
+]
+}

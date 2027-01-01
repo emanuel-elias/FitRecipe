@@ -1,0 +1,13 @@
+# Precisa de um Ingress Controller no cluster. O certificado vai no segredo fitrecipe-tls (o cert-manager cria sozinho).
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata: { name: fitrecipe }
+spec:
+  tls: [{ hosts: [seu-dominio.com], secretName: fitrecipe-tls }]
+  rules:
+    - host: seu-dominio.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend: { service: { name: fitrecipe, port: { name: http } } }

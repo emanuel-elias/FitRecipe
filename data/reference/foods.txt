@@ -1,0 +1,226 @@
+# aliases separados por ; | trecho da descrição USDA SR28 | g por xícara | g por unidade | marcas
+# marcas: m carne, f peixe, s crustáceo/molusco, d laticínio, e ovo, g glúten, n castanhas, p amendoim, y soja, h mel, z açúcar adicionado
+chicken breast;chicken steak;chicken steaks;boneless skinless chicken breast;chicken breast half;chicken breasts;peito de frango;file de frango;filé de frango;ground chicken breast;peito de frango moido;cooked shredded chicken breast;cooked chicken breast;shredded chicken breast;peito de frango cozido;peito de frango cozido e desfiado|^CHICKEN,BROILER OR FRYERS,BRST,SKINLESS,BNLESS,MEAT ONLY,RAW|140|174|m
+chicken thigh;chicken thighs;sobrecoxa;coxa de frango;sobrecoxa de frango;sobrecoxas de frango|^CHICKEN,BROILERS OR FRYERS,DK MEAT,THIGH,MEAT ONLY,RAW|140|90|m
+chicken;chickens;whole chickens;roasting chickens;rotisserie chicken;duck;duck breasts;cooked chicken;whole chicken;shredded chicken;frango;frango desfiado|^CHICKEN,BROILERS OR FRYERS,MEAT ONLY,RAW|140|900|m
+ground chicken;frango moido|^CHICKEN,GROUND,RAW|225||m
+ground turkey;peru moido|^GROUND TURKEY,RAW|225||m
+turkey;turkey breast;peito de peru;peru|^TURKEY,WHL,MEAT ONLY,RAW|140||m
+ground beef;hamburger;hamburger meat;extra lean ground beef;lean hamburger;lean ground beef;beef mince;minced beef;carne moida;patinho moido|^BEEF,GROUND,90% LN MEAT / 10% FAT,RAW|225||m
+beef;rump roast;top round steaks;top round roast;round roast;chuck roast;beef brisket;beef roast;skirt steak;veal;venison;stewing beef;beef chuck;sirloin;beef steak;steak;flank steak;round steak;carne bovina;carne;patinho;bife|^BEEF,TOP SIRLOIN,STEAK,LN,1/8" FAT,CHOIC,RAW|140|225|m
+pork;pork loin;pork tenderloin;pork chop;pork chops;pork shoulder;porco;lombo;carne de porco|^PORK  FRSH  LOIN  TENDERLOIN   LN ONLY  RAW|140|150|m
+ground pork;pork mince|^PORK,GROUND,84% LN / 16% FAT,RAW|225||m
+bacon;pancetta|^PORK,CURED,BACON,UNPREP|225|28|m
+ham;prosciutto;canadian bacon;presunto|^HAM,SLICED,REG|140|28|m
+sausage;frankfurters;frankfurter;kielbasa;smoked sausage;andouille sausage;pepperoni;salami;sausages;italian sausage;chorizo;linguica|^SAUSAGE,ITALIAN,PORK,RAW|140|85|m
+lamb;mutton;lamb shoulder;leg of lamb;cordeiro|^LAMB,DOM,LEG,WHL \(SHK&SIRL\),LN,1/4"FAT,CHOIC,RAW|140||m
+beef broth;beef stock;caldo de carne|^SOUP,BF BROTH OR BOUILLON CND,RTS|240|6|m
+chicken broth;chicken stock;chicken bouillon;chicken stock cube;caldo de galinha;caldo de frango|^SOUP,CHICK BROTH,RTS|240|6|m
+vegetable broth;vegetable stock;vegetable bouillon;vegetable bouillon cube;vegetable bouillon cubes;caldo de legumes|^SOUP,VEG BROTH,READY TO SERVE|240|6|
+gelatin;gelatina|^GELATINS,DRY PDR,UNSWTND|150|7|m
+salmon;salmon fillet;smoked salmon;salmao|^SALMON,ATLANTIC,FARMED,RAW|140|170|f
+tuna;canned tuna;atum|^FISH,TUNA,LT,CND IN H2O,DRND|154|142|f
+cod;pangasius;basa;sea bream;pike perch;pike;carp;catfish;catfish fillets;flounder;flounder fillets;red snapper;snapper;mahi mahi;sole;sole fillets;sea bass;trout;swordfish;orange roughy;mahi mahi fillets;perch;monkfish;whitefish;grouper;white fish;fish;fish fillet;fish fillets;haddock;halibut;tilapia;bacalhau;peixe;merluza;pescada|^COD,ATLANTIC,RAW|140|170|f
+sardines;sardine;sardinha|^SARDINE,ATLANTIC,CND|149|24|f
+anchovy;anchovies;anchovy fillets;anchova|^ANCHOVY,EUROPEAN,CND|140|4|f
+fish sauce;molho de peixe|^SAUCE,FISH,READY|288||f
+oyster sauce;molho de ostra|^SAUCE,OYSTER,RTS|288||sg
+shrimp;prawns;prawn;camarao;camaroes|^CRUSTACEANS,SHRIMP,RAW|145|12|s
+crab;lobster;crayfish;crawfish;crabmeat;crab meat;caranguejo|^CRAB,BLUE,RAW|135||s
+mussels;mixed seafood;cuttlefish;cockles;clam juice;bottled clam juice;clam;scallop;bay scallop;bay scallops;sea scallops;oysters;oyster;clams;scallops;squid;octopus;mexilhao;lula;polvo|^SQUID,MIXED SPECIES,RAW|145|20|s
+egg;eggs;whole egg;whole eggs;large egg;large eggs;ovo;ovos|^EGG,WHL,RAW,FRSH|243|50|e
+egg white;egg substitute;egg substitutes;egg beaters;egg whites;clara;claras;clara de ovo;claras de ovo|^EGG,WHITE,RAW,FRESH|243|33|e
+egg yolk;egg yolks;gema;gemas;gema de ovo|^EGG,YOLK,RAW,FRSH|243|17|e
+milk;whole milk;leite;leite integral|^MILK,WHL,3.25% MILKFAT,W/ ADDED VITAMIN D|244||d
+skim milk;skimmed milk;low fat milk;low-fat milk;nonfat milk;fat-free milk;leite desnatado|^MILK,NONFAT,FLUID,W/ ADDED VIT A & VIT D \(|245||d
+milk powder;dry milk;powdered milk;leite em po;skim milk powder;leite em po desnatado;nonfat milk powder|^MILK,DRY,NONFAT,REG,W/ ?ADDED|120||d
+buttermilk;leitelho|^MILK,BTTRMLK,FLUID,CULTURED|245||d
+condensed milk;sweetened condensed milk;leite condensado|^MILK,CND,COND,SWTND|306|397|dz
+evaporated milk|^MILK,CND,EVAP,W/ ?ADDED|252|354|d
+cream;heavy cream;double cream;whipping cream;single cream;creme de leite|^CREAM,FLUID,HVY WHIPPING|238||d
+sour cream;creme fraiche;creme azedo|^CREAM,SOUR,CULTURED|230||d
+cream cheese;neufchatel cheese;mascarpone;requeijao;cream cheese light|^CHEESE,CREAM$|232|225|d
+yogurt;yoghurt;plain yogurt;natural yogurt;plain yoghurt;iogurte;iogurte natural|^YOGURT,PLN,WHL MILK|245|170|d
+nonfat yogurt;nonfat plain yogurt;plain nonfat yogurt;fat-free plain yogurt;fat free plain yogurt;plain fat-free yogurt;fat-free yogurt;fat free yogurt;low-fat yogurt;lowfat yogurt;low-fat plain yogurt;plain low-fat yogurt;skim yogurt;iogurte natural desnatado;iogurte desnatado|^YOGURT,PLN,SKIM MILK|245|170|d
+greek yogurt;greek yoghurt;nonfat greek yogurt;iogurte grego|^YOGURT,GREEK,PLN,NONFAT|245|170|d
+cottage cheese;cottage;queijo cottage|^CHEESE,COTTAGE,LOWFAT,1% MILKFAT|226||d
+ricotta;ricotta cheese;ricota|^CHEESE,RICOTTA,PART SKIM MILK|246||d
+mozzarella;mozzarella cheese;mussarela;mucarela|^CHEESE,MOZZARELLA,PART SKIM MILK|112|28|d
+parmesan;parmesan cheese;parmigiano;pecorino;parmesao|^CHEESE,PARMESAN,GRATED|100||d
+feta;feta cheese;goat cheese;queijo feta;queijo de cabra|^CHEESE,FETA|150||d
+paneer;queso fresco;halloumi;queijo coalho;queijo minas;queijo branco|^CHEESE,MOZZARELLA,WHL MILK$|150|30|d
+cheese;gorgonzola;blue cheese;pepper jack cheese;provolone cheese;colby;velveeta cheese;american cheese;romano cheese;asiago cheese;cheddar;cheddar cheese;swiss cheese;monterey jack;gouda;gruyere;queijo|^CHEESE,CHEDDAR$|113|28|d
+butter;unsalted butter;ghee;clarified butter;melted butter;manteiga|^BUTTER,WITH SALT|227|113|d
+margarine;shortening;margarina|^MARGARINE,REG,80% FAT,COMP.*W/ ?SALT$|227||
+whey;whey protein;vanilla whey protein;chocolate whey protein;whey sabor chocolate;whey sabor baunilha;protein powder;vanilla protein powder;whey protein powder;proteina em po|^BEVERAGES,PROT PDR WHEY BSD|90|30|d
+olive oil;extra virgin olive oil;extra-virgin olive oil;azeite;azeite de oliva|^OIL,OLIVE|216||
+oil;vegetable oil;canola oil;cooking oil;sunflower oil;peanut oil;corn oil;palm oil;oleo|^OIL,CANOLA$|218||
+sesame oil;oleo de gergelim|^OIL,SESAME|218||
+coconut oil;oleo de coco|^OIL,COCNT|218||
+lard;banha|^LARD|205||m
+coconut milk;coconut cream;leite de coco|^COCONUT MILK,RAW|226|400|
+coconut;desiccated coconut;shredded coconut;grated coconut;coco;coco ralado|^COCONUT MEAT,DRIED \(DESICCATED\),NOT SWTND|80||
+almond milk;leite de amendoas|^BEVERAGES,ALMOND MILK,UNSWTND|240||n
+soy milk;soymilk;soya milk;leite de soja|^SOYMILK,.*UNSWTND|243||y
+flour;all-purpose flour;all purpose flour;plain flour;white flour;wheat flour;bread flour;self-raising flour;cake flour;farinha de trigo|^WHEAT FLR,WHITE,ALL-PURPOSE,ENR,BLEACHED|125||g
+whole wheat flour;wheat germ;wheat bran;bran;vital wheat gluten;whole wheat pastry flour;rye flour;semolina;wholemeal flour;whole-wheat flour;farinha integral;farinha de trigo integral|^WHEAT FLOUR,WHOLE-GRAIN|120||g
+almond flour;almond meal;ground almonds;farinha de amendoas|^ALMONDS$|96||n
+coconut flour;farinha de coco|^COCONUT MEAT,DRIED \(DESICCATED\),NOT SWTND|112||
+rice flour;farinha de arroz|^RICE FLR,WHITE,UNENR|158||
+chickpea flour;gram flour;besan;farinha de grao de bico|^CHICKPEA FLOUR|92||
+cornmeal;polenta;masa harina;fuba|^CORNMEAL,DEGERMED,ENR,YEL|157||
+cornstarch;corn starch;cornflour;potato starch;arrowroot;amido de milho;maisena|^CORNSTARCH|128||
+tapioca;cassava flour;goma de tapioca;polvilho;polvilho doce;polvilho azedo;tapioca flour;tapioca starch|^TAPIOCA,PEARL,DRY|125||
+oats;rolled oats;oatmeal;quick oats;porridge oats;old-fashioned oats;aveia;flocos de aveia;farelo de aveia;farinha de aveia;oat flour|^CEREALS,OATS,REG & QUICK.*DRY|81||g
+bread crumbs;breadcrumbs;panko;farinha de rosca|^BREAD CRUMBS,DRY,GRATED,PLN|108||g
+bread;lavash;flatbread;crispbread;bread rolls;english muffin;english muffins;bagel;bagels;croutons;crouton;hamburger buns;hamburger bun;pita bread;french bread;italian bread;sourdough bread;baguettes;crackers;cracker;saltine crackers;matzo meal;white bread;pita;pao sirio;paes sirios;baguette;bun;buns;pao|^BREAD,WHITE,COMMLY PREP|45|28|g
+whole wheat bread;wholemeal bread;pao integral|^BREAD,WHOLE-WHEAT,COMM. PREPARED|45|32|g
+corn tortilla;corn tortillas;tortilla de milho;tortilhas de milho|^TORTILLAS,RTB OR -FRY,CORN||26|
+tortilla;wonton wrappers;egg roll wrappers;phyllo dough;tortillas;flour tortilla;flour tortillas;wrap|^TORTILLAS,RTB OR -FRY,FLR|| 45|g
+pasta;vermicelli;cannelloni;spaghetti;macaroni;penne;noodles;egg noodles;linguine;fettuccine;lasagna noodles;macarrao;espaguete;massa|^PASTA,DRY,ENR|100||g
+whole wheat pasta;macarrao integral|^PASTA,WHOLE-WHEAT,DRY|100||g
+rice noodles;bifum;macarrao de arroz|^RICE NOODLES,DRY|100||
+couscous;bulgar wheat;orzo;orzo pasta;farro;wheat berries;bulgur;bulgur wheat;cuscuz marroquino;trigo para quibe|^COUSCOUS,DRY|173||g
+quinoa|^QUINOA,UNCKD|170||
+barley;pearl barley;cevada|^BARLEY,PEARLED,RAW|200||g
+brown rice;arroz integral|^RICE,BROWN,LONG-GRAIN,RAW|185||
+cooked rice;cooked white rice;arroz cozido|^RICE,WHITE,LONG-GRAIN,REG,CKD,ENR|158||
+rice;white rice;basmati rice;jasmine rice;long-grain rice;long grain rice;arborio rice;arroz;arroz branco|^RICE,WHITE,LONG-GRAIN,REG,RAW,ENR|185||
+lentil;lentils;red lentils;green lentils;dal;lentilha;lentilhas|^LENTILS,RAW|192||
+chickpea;chickpeas;garbanzo beans;canned chickpeas;grao de bico;grao-de-bico|^CHICKPEAS,MAT SEEDS,CND,DRND SOL|164|240|
+dried chickpeas;dry chickpeas|^CHICKPEAS .*MATURE SEEDS,RAW|200||
+black beans;black bean;feijao preto;feijao-preto|^BEANS,BLACK,MATURE SEEDS,CND|240|400|
+beans;butter beans;butter bean;lima beans;lima bean;great northern beans;great northern bean;cannellini;kidney bean;pinto bean;white bean;refried beans;refried bean;kidney beans;red beans;pinto beans;white beans;cannellini beans;navy beans;feijao;feijao carioca;feijao branco;feijao-branco|^BEANS,KIDNEY,ALL TYPES,MATURE SEEDS,CKD,BLD,WO/ ?SALT|177|400|
+split peas;ervilha seca|^PEAS,GRN,SPLIT,MATURE SEEDS,RAW|197||
+edamame;edamames|^EDAMAME,FRZ,PREP|155||y
+tofu;firm tofu;silken tofu|^TOFU,RAW,FIRM,PREP W/CA|250|350|y
+tempeh|^TEMPEH$|166||y
+soy sauce;soya sauce;ketjap manis;ponzu sauce;shoyu;light soy sauce;dark soy sauce;tamari;molho de soja|^SOY SAU MADE FROM SOY&WHEAT \(SHOYU\)$|255||yg
+miso;miso paste;misso|^MISO|275||y
+peanut butter;pasta de amendoim|^PEANUT BUTTER,SMOOTH STYLE,WO/ ?SALT|258||p
+peanut;peanuts;amendoim;amendoim torrado sem sal|^PEANUTS,ALL TYPES,RAW|146|1|p
+almond;almonds;amendoas;amendoa|^ALMONDS$|143|1.2|n
+walnut;walnuts;pecan;pecans;nozes|^WALNUTS,ENGLISH|100|4|n
+cashew;cashews;cashew nuts;castanha de caju;castanhas|^NUTS,CASHEW NUTS,RAW|137|1.6|n
+nuts;pistachio;pistachio nut;macadamia nuts;hazelnut;pine nut;pignolis;hazelnuts;pistachios;pine nuts;brazil nuts;castanha do para|^PISTACHIO NUTS,RAW|123|1|n
+chia;chia seeds;chia seed;semente de chia|^CHIA SEEDS,DRIED|165||
+flaxseed;flax seed;flax seed meal;flax seeds;flax seeds;ground flaxseed;flaxseed meal;linhaca|^SEEDS,FLAXSEED|140||
+sesame seeds;sesame seed;gergelim|^SESAME SEEDS,WHOLE,DRIED|144||
+tahini|^SESAME BUTTER,TAHINI|240||
+sunflower seeds;semente de girassol|^SUNFLOWER SD KRNLS,DRIED|140||
+pumpkin seeds;pepitas;semente de abobora|^PUMPKIN&SQUASH SD KRNLS,DRIED|129||
+sugar;white sugar;granulated sugar;caster sugar;powdered sugar;icing sugar;confectioners sugar;acucar|^SUGARS,GRANULATED|200|4|z
+brown sugar;palm sugar;jaggery;acucar mascavo|^SUGARS,BROWN|213||z
+honey;mel|^HONEY$|339||hz
+maple syrup;agave;agave syrup;golden syrup;corn syrup;xarope de bordo|^SYRUPS,MAPLE|315||z
+molasses;melado|^MOLASSES|337||z
+jam;jelly;geleia|^JAMS AND PRESERVES|320||z
+chocolate;chocolate chips;dark chocolate;semisweet chocolate;chocolate amargo|^CHOCOLATE,DK,70-85% CACAO|170|28|z
+cocoa;cocoa powder;unsweetened cocoa powder;cacau;cacau em po|^COCOA,DRY PDR,UNSWTND$|86||
+sweetener;sugar substitute;artificial sweetener;splenda sugar substitute;splenda granular;stevia;erythritol;splenda;adocante;eritritol|^SWEETENERS,.*SUCRALOSE|100|1|
+onion;onions;yellow onion;red onion;white onion;shallot;shallots;cebola;cebola roxa|^ONIONS,RAW|160|110|
+green onion;green onions;scallion;scallions;spring onion;spring onions;chives;leek;leeks;cebolinha;alho poro|^ONIONS,SPRING OR SCALLIONS|100|15|
+garlic;garlic clove;garlic cloves;cloves garlic;clove garlic;cloves of garlic;clove of garlic;alho;dente de alho;dentes de alho|^GARLIC,RAW|136|3|
+ginger;gingerroot;galangal;fresh ginger;ginger root;gengibre|^GINGER ROOT,RAW|96|15|
+tomato;tomatoes;fresh tomatoes;plum tomatoes;tomate;tomates|^TOMATOES,RED,RIPE,RAW,YEAR RND AVERAGE|180|123|
+cherry tomatoes;grape tomatoes;tomate cereja;tomates cereja|^TOMATOES,RED,RIPE,RAW,YEAR RND AVERAGE|149|17|
+canned tomatoes;stewed tomatoes;rotel;spaghetti sauce;marinara sauce;pasta sauce;v8;rotel tomatoes;crushed tomatoes;diced tomatoes;tomato sauce;tomato puree;passata;molho de tomate;tomate pelado;tomates pelados|^TOMATO PRODUCTS,CND,SAU$|245|400|
+tomato paste;extrato de tomate|^TOMATO PRODUCTS,CND,PASTE,WO/ ?SALT|262||
+ketchup;catsup;barbecue sauce;chili sauce;hoisin sauce;plum sauce;chutney;cranberry sauce|^CATSUP|240||z
+carrot;parsnip;parsnips;carrots;cenoura;cenouras|^CARROTS,RAW|128|61|
+celery;artichoke;artichokes;artichoke hearts;artichoke heart;bamboo shoots;bamboo shoot;water chestnuts;water chestnut;jicama;celeriac;rhubarb;fennel bulb;celery stalk;celery stalks;celery rib;salsao;aipo|^CELERY,RAW|101|40|
+bell pepper;green peppers;red peppers;sweet peppers;sweet pepper;peppers;red capsicums;capsicums;pimiento;pimientos;pimento;pimentos;roasted red peppers;poblano;poblano chile;bell peppers;red bell pepper;green bell pepper;green pepper;red pepper;capsicum;pimentao|^PEPPERS,SWT,RED,RAW|149|119|
+chili;chipotle chiles;green chili;green chilis;chipotle chile;anaheim chilies;chile;chillies;chilies;green chilies;green chile;red chile;jalapeno;jalapenos;chili pepper;chile pepper;serrano;habanero;pimenta;pimenta dedo de moca|^PEPPERS,HOT CHILI,RED,RAW|150|15|
+potato;frozen hash browns;hash browns;red potatoes;new potatoes;potatoes;batata;batatas;batata inglesa|^POTATOES,FLESH & SKN,RAW|150|170|
+sweet potato;sweet potatoes;yam;yams;batata doce;batata-doce|^SWEET POTATO,RAW|133|130|
+cassava;yuca;manioc;mandioca;aipim;macaxeira|^CASSAVA,RAW|206|400|
+broccoli;broccoli florets;brocolis|^BROCCOLI,RAW|91|300|
+cauliflower;cauliflower florets;couve-flor;couve flor|^CAULIFLOWER,RAW|107|575|
+cabbage;sauerkraut;brussels sprouts;brussels sprout;coleslaw mix;red cabbage;bok choy;napa cabbage;repolho;acelga|^CABBAGE,RAW|89|900|
+kale;collard greens;swiss chard;couve;couve manteiga|^KALE,RAW|67|15|
+spinach;baby spinach;espinafre|^SPINACH,RAW|30|250|
+lettuce;escarole;radicchio;endive;belgian endive;mesclun;alfalfa sprouts;alfalfa sprout;greens;sprouts;romaine;romaine lettuce;arugula;rocket;watercress;salad greens;mixed greens;alface;rucula;agriao;folhas verdes|^LETTUCE,COS OR ROMAINE,RAW|47|300|
+cucumber;pickle;pickles;dill pickle;dill pickles;sweet pickles;pickle juice;pickle relish;cucumbers;pepino|^CUCUMBER,WITH PEEL,RAW|119|250|
+zucchini;courgette;courgettes;summer squash;abobrinha;abobrinhas|^SQUASH,SMMR,ZUCCHINI,INCL SKN,RAW|124|196|
+pumpkin;acorn squash;squash;cantaloupe;watermelon;melon;butternut squash;winter squash;pumpkin puree;abobora;abobora cabotia|^PUMPKIN,RAW|116|1000|
+eggplant;eggplants;aubergine;aubergines;berinjela|^EGGPLANT,RAW|82|458|
+mushroom;mushrooms;button mushrooms;shiitake;cogumelo;cogumelos;champignon|^MUSHROOMS,WHITE,RAW|70|18|
+green beans;string beans;vagem|^BEANS,SNAP,GREEN,RAW|100|5|
+peas;green pea;snow pea;sugar snap peas;green peas;frozen peas;snow peas;ervilha;ervilhas|^PEAS,GREEN,RAW|145||
+corn;hominy;baby corn;sweetcorn;corn kernels;sweet corn;milho;milho verde|^CORN,SWT,YEL,RAW|145|90|
+asparagus;aspargos|^ASPARAGUS,RAW|134|16|
+beet;beets;beetroot;beterraba|^BEETS,RAW|136|82|
+okra;quiabo|^OKRA,RAW|100|12|
+radish;radishes;daikon;turnip;turnips;rabanete;nabo|^RADISHES,RAW|116|20|
+hearts of palm;palmito|^HEARTS OF PALM,CANNED|146|33|
+bean sprouts;broto de feijao|^MUNG BNS,MATURE SEEDS,SPROUTED,RAW|104||
+seaweed;nori;kombu;wakame;alga|^SEAWEED,WAKAME,RAW|80|3|
+olive;olives;black olives;kalamata olives;green olives;azeitona;azeitonas|^OLIVES,RIPE,CND|135|4|
+capers;alcaparras|^CAPERS,CANNED|137||
+avocado;avocados;abacate;avocado hass|^AVOCADOS,RAW,ALL COMM VAR|150|150|
+lemon;lemons;lime;limes;limao;limoes|^LEMONS,RAW,WITHOUT PEEL|212|60|
+lemon juice;lime juice;juice of lemon;juice of lime;juice of 1 lemon;juice of 1 lime;suco de limao|^LEMON JUICE,RAW|244|45|
+orange juice;cranberry juice;apple juice;pineapple juice;grapefruit juice;pomegranate juice;apple cider;tomato juice;v8 vegetable juice;suco de laranja|^ORANGE JUICE,RAW|248||
+lemon zest;lemon peel;orange zest;lime zest;raspas de limao;raspas de laranja|^LEMON PEEL,RAW|96|6|
+orange;grapefruit;tangerine;mandarin oranges;mandarin orange;clementine;oranges;laranja;laranjas|^ORANGES,RAW,ALL COMM VAR|180|131|
+banana;bananas;ripe banana;banana prata;banana nanica|^BANANAS,RAW|150|118|
+apple;apples;maca;macas|^APPLES,RAW,WITH SKIN|125|182|
+applesauce;pure de maca|^APPLESAUCE,CND,UNSWTND,WO/ ?ADDED VIT C|244||
+strawberry;kiwi;kiwis;pomegranate;pomegranate seeds;strawberries;morango;morangos|^STRAWBERRIES,RAW|152|12|
+blueberry;raspberry;blackberry;cranberries;cranberry;cherries;cherry;fresh raspberry;blueberries;berries;mixed berries;raspberries;blackberries;mirtilo;mirtilos;frutas vermelhas|^BLUEBERRIES,RAW|148|1|
+mango;mangoes;manga|^MANGOS,RAW|165|336|
+pineapple;abacaxi|^PINEAPPLE,RAW,ALL VAR|165|900|
+papaya;mamao|^PAPAYAS,RAW|145|500|
+grape;grapes;uva;uvas|^GRAPES,RED OR GRN|151|5|
+pear;pears;pera;peras|^PEARS,RAW$|140|178|
+peach;plums;plum;apricots;apricot;persimmon;quince;peaches;nectarine;pessego|^PEACHES,YEL,RAW|154|150|
+raisin;dried cherries;dried cherry;craisins;currant;dried currant;sultana;dried sweetened cranberries;raisins;currants;sultanas;dried cranberries;uva passa;uvas passas;passas;uva-passa;uvas-passas|^RAISINS,SEEDLESS|145|1|
+date;dates;medjool dates;prunes;dried apricots;figs;tamara;tamaras;ameixa seca|^DATES,MEDJOOL|147|24|
+acai;polpa de acai|^BLACKBERRIES,RAW|144|100|
+mayonnaise;miracle whip;light mayonnaise;mayo;maionese|^SALAD DRSNG,MAYO,REG|220||e
+mustard;dijon mustard;yellow mustard;mostarda|^MUSTARD,PREPARED,YELLOW|249||
+vinegar;white vinegar;apple cider vinegar;cider vinegar;rice vinegar;balsamic vinegar;red wine vinegar;white wine vinegar;vinagre|^VINEGAR,CIDER|239||
+wine;brandy;bourbon;vodka;rum;dark rum;vermouth;dry vermouth;cognac;marsala;port wine;dry sherry;marsala wine;white wine;red wine;sake;sherry;rice wine;mirin;vinho branco;vinho tinto|^ALCOHOLIC BEV,WINE,TABLE,WHITE$|240||
+beer;cerveja|^ALCOHOLIC BEV,BEER,REG,ALL|240||g
+coffee;espresso;espresso powder;cafe|^BEVERAGES,COFFEE,BREWED,PREP W/ TAP H2O$|240||
+worcestershire sauce;worcestershire;molho ingles|^SAUCE,WORCESTERSHIRE|275||f
+hot sauce;adobo sauce;chipotle chile in adobo;chipotle chiles in adobo;harissa;tabasco sauce;tabasco;sriracha;sambal;molho de pimenta|^SAUCE,HOT CHILE,SRIRACHA$|240||
+salsa;pico de gallo|^SAUCE,SALSA,RTS|259||
+baking powder;baking soda;bicarbonate of soda;bicarbonato;fermento em po;fermento quimico;cream of tartar;fermento|^LEAVENING AGENTS,BAKING PDR,DOUBLE-ACTING,NA AL|220|4|
+yeast;active dry yeast;dry yeast;instant yeast;fermento biologico;nutritional yeast;levedura nutricional|^LEAVENING AGENTS,YEAST,BAKER'S,ACTIVE DRY|150|7|
+vanilla;vanilla extract;vanilla essence;baunilha;essencia de baunilha|^VANILLA EXTRACT|208|4|
+salt;kosher salt;sea salt;table salt;sal|^SALT,TABLE|292|1|
+water;boiling water;warm water;cold water;hot water;ice;ice cubes;agua;gelo|^WATER,BTLD,GENERIC|237|20|
+parsley;epazote;sorrel;fresh herb;herb;chervil;fresh dill;watercress leaves;cilantro;basil;mint;dill;coriander leaves;fresh coriander;fresh basil;fresh parsley;fresh cilantro;fresh mint;tarragon;fresh herbs;salsinha;coentro;manjericao;hortela;cheiro verde;cheiro-verde|^PARSLEY,FRSH|45|15|
+black pepper;pepper;ground black pepper;white pepper;peppercorn;peppercorns;pimenta do reino;pimenta-do-reino|^PEPPER,BLACK|110|0.1|
+cinnamon;ground cinnamon;cinnamon stick;canela|^CINNAMON,GROUND|125|2.6|
+spice;paprika;paprica;paprica defumada;paprica doce;smoked paprika;sweet paprika;caraway seed;caraway seeds;poppy seed;poppy seeds;anise seed;cardamom seed;cardamoms;garlic salt;onion salt;celery seed;celery salt;paprica;paprica defumada;paprica doce;wasabi;wasabi powder;wasabi paste;horseradish;msg;liquid smoke;crushed red pepper;pepper flakes;chat masala;tamarind;tamarind paste;spices;cumin;cumin seeds;coriander;ground coriander;coriander seeds;turmeric;paprika;smoked paprika;chili powder;chile powder;chilli powder;curry powder;garam masala;cayenne;cayenne pepper;nutmeg;cloves;clove;cardamom;allspice;ground ginger;garlic powder;onion powder;mustard seeds;mustard seed;fennel;fennel seeds;fenugreek;saffron;star anise;asafoetida;red pepper flakes;chili flakes;five-spice powder;taco seasoning;seasoning;curry leaves;mace;sumac;za'atar;cominho;curcuma;acafrao;colorau;curry;noz moscada;cravo;cardamomo;cravo-da-india;cravos-da-india;feno-grego;coentro em po;alho em po|^CUMIN SEED|100|0.5|
+oregano;savory;dried savory;bouquet garni;herbes de provence;poultry seasoning;thyme;rosemary;sage;marjoram;bay leaf;bay leaves;dried basil;dried parsley;italian seasoning;herbs;dried thyme;dried oregano;lemongrass;lemon grass;tomilho;alecrim;louro;folha de louro;ervas;ervas finas|^SPICES,OREGANO,DRIED|50|0.5|
+cooking spray;nonstick cooking spray;spray de oleo|^OIL,CANOLA$|218|1|
+stock;broth;bouillon;bouillon cube;bouillon cubes;caldo;fish stock|^SOUP,CHICK BROTH,RTS|240|6|m
+half-and-half;half and half|^CREAM,HALF & HALF|242||d
+reduced-fat milk;reduced fat milk|^MILK,RED FAT,FLUID,2% MILKFAT|244||d
+plantain;plantains;banana da terra|^PLANTAINS,RAW|148|180|
+# alimentos de outras cozinhas
+kefir;quefir|^KEFIR,LOWFAT,PLN,LIFEWAY|243||d
+buckwheat;buckwheat groats;kasha;trigo sarraceno|^BUCKWHEAT GROATS,RSTD,DRY|164||
+millet;painco|^MILLET,RAW|200||
+teff;teff flour|^TEFF,UNCKD|193||
+amaranth;amaranto|^AMARANTH GRAIN,UNCKD|193||
+chicken liver;chicken livers;figado de frango|^CHICKEN,LIVER,ALL CLASSES,RAW|140|44|m
+beef liver;liver;calf liver;figado bovino|^BEEF,VAR MEATS&BY-PRODUCTS,LIVER,RAW|140|100|m
+chicken hearts;chicken heart;coracao de frango|^CHICKEN,HEART,ALL CLASSES,RAW|145|6|m
+pollock;hake;whiting;alaska pollock|^WHITING,MIXED SPECIES,RAW|140|120|f
+kimchi;kimchee|^CABBAGE,KIMCHI|150||
+natto|^NATTO$|175||y
+rabbit;coelho|^GAME MEAT,RABBIT,DOMESTICATED,COMP OF CUTS,RAW|140|900|m
+nopales;nopal;cactus paddles|^NOPALES,RAW|86||
+tomatillos;tomatillo|^TOMATILLOS,RAW|132|34|
+textured vegetable protein;textured soy protein;tvp;soya chunks;proteina de soja texturizada|^SOY FLOUR,DEFATTED|100||y
+crab sticks;surimi;imitation crab;kani|^CRAB,ALASKA KING,IMITN|100|16|s
+herring;herrings;saury;sprats;capelin;arenque|^HERRING,ATLANTIC,RAW|140|100|f
+mackerel;cavala;cavalinha|^MACKEREL,ATLANTIC,RAW|140|120|f
+beef heart;coracao bovino|^BEEF,VAR MEATS&BY-PRODUCTS,HEART,RAW|145|900|m
+chicken gizzards;moela de frango;moela|^CHICKEN,GIZZARD,ALL CLASSES,RAW|145|37|m
+beef tongue;lingua bovina|^BEEF,VAR MEATS&BY-PRODUCTS,TONGUE,RAW|145|1200|m
+puff pastry;massa folhada|^PUFF PASTRY,FRZ,RTB,BKD|100||g

@@ -1,0 +1,13 @@
+.git
+.venv
+.env
+.cache
+**/__pycache__
+*.egg-info
+data/raw
+data/normalized
+docs
+scripts/mt
+data/recipes.db
+data/accounts.db*
+.github

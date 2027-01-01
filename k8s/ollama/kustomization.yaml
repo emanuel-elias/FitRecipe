@@ -1,0 +1,11 @@
+# O site com IA gratuita dentro do cluster: kubectl apply -k k8s/ollama
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: fitrecipe
+resources: [../base, ollama.yaml]
+configMapGenerator:
+  - name: fitrecipe
+    behavior: merge
+    literals:
+      - FIT_PROFILE=ollama
+      - OLLAMA_BASE_URL=http://ollama:11434/v1

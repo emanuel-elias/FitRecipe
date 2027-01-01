@@ -1,0 +1,68 @@
+{
+ "id": "/",
+ "name": "FitRecipe: fitness recipes",
+ "short_name": "FitRecipe",
+ "description": "Recipes from all over the world with servings, calories and macros, and a chat with the one you pick.",
+ "lang": "en",
+ "start_url": "/en",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#ffffff",
+ "theme_color": "#33132f",
+ "categories": [
+  "food",
+  "health",
+  "fitness"
+ ],
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Search",
+   "url": "/en/search",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Saved",
+   "url": "/en/saved",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Ask the AI",
+   "url": "/en/ai",
+   "icons": [
+    {
+     "src": "/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

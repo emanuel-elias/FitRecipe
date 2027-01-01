@@ -1,0 +1,5234 @@
+{
+"photos": [
+{
+"author": "monoprixgourmet",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/54383933@N03/16643373048",
+"turn": 0.0,
+"id": 1,
+"key": "train/6d0dfeac09f2ff7f",
+"file": "moqueca-f2ff7f.webp",
+"dish_en": "Moqueca",
+"dish_pt": "Moqueca"
+},
+{
+"author": "Reedz Malik",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/anakbrunei/6216569615",
+"turn": 0.0,
+"id": 2,
+"key": "train/5106035bfcf5c831",
+"file": "beef-stroganoff-f5c831.webp",
+"dish_en": "Beef stroganoff",
+"dish_pt": "Estrogonofe"
+},
+{
+"author": "mike germany",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bestgermanfood/4149912860",
+"turn": 0.0,
+"id": 3,
+"key": "test/b0de50a312cbed0a",
+"file": "goulash-cbed0a.webp",
+"dish_en": "Goulash",
+"dish_pt": "Goulash"
+},
+{
+"author": "David Jackmanson",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/djackmanson/9170721203",
+"turn": 0.0,
+"id": 4,
+"key": "test/5623fc0a9e8b5aa3",
+"file": "pierogi-8b5aa3.webp",
+"dish_en": "Pierogi",
+"dish_pt": "Pierogi"
+},
+{
+"author": "Tess Watson",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/tessawatson/369389063",
+"turn": 0.0,
+"id": 5,
+"key": "train/d2f90ee593f9274f",
+"file": "haggis-f9274f.webp",
+"dish_en": "Haggis",
+"dish_pt": "Haggis"
+},
+{
+"author": "André  Ribeiro",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/albumdobruto/5523746911",
+"turn": 0.0,
+"id": 6,
+"key": "test/671e0cd5bfc59b31",
+"file": "shepherd-s-pie-c59b31.webp",
+"dish_en": "Shepherd's pie",
+"dish_pt": "Torta de carne com purê"
+},
+{
+"author": "Beck",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/beckayork/5163831116",
+"turn": 0.0,
+"id": 7,
+"key": "test/21cfad0a4b7a420c",
+"file": "pot-pie-7a420c.webp",
+"dish_en": "Pot pie",
+"dish_pt": "Torta de frango cremosa"
+},
+{
+"author": "David Blaine",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/39718079@N00/5028594916",
+"turn": 0.0,
+"id": 8,
+"key": "train/0041b4e32439c9b9",
+"file": "irish-stew-39c9b9.webp",
+"dish_en": "Irish stew",
+"dish_pt": "Ensopado irlandês"
+},
+{
+"author": "snowpea&amp;bokchoi",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bokchoi-snowpea/4560722732",
+"turn": 0.0,
+"id": 9,
+"key": "validation/97a501e4c98e8333",
+"file": "gumbo-8e8333.webp",
+"dish_en": "Gumbo",
+"dish_pt": "Gumbo"
+},
+{
+"author": "Scott Riggle",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/scottriggle/11438755915/",
+"turn": 0.0,
+"id": 10,
+"key": "test/119cee3343b36e7b",
+"file": "jambalaya-b36e7b.webp",
+"dish_en": "Jambalaya",
+"dish_pt": "Jambalaya"
+},
+{
+"author": "kae71463",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/75231152@N00/5136837457",
+"turn": 0.0,
+"id": 11,
+"key": "train/03c0bb6ec8ba64c0",
+"file": "etouffee-ba64c0.webp",
+"dish_en": "Étouffée",
+"dish_pt": "Étouffée"
+},
+{
+"author": "Maria Keays",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/maria_keays/5974027020",
+"turn": 0.0,
+"id": 12,
+"key": "test/05af1f49b30b38a9",
+"file": "paella-0b38a9.webp",
+"dish_en": "Paella",
+"dish_pt": "Paella"
+},
+{
+"author": "watchsmart",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/watchsmart/3843055584",
+"turn": 0.0,
+"id": 13,
+"key": "test/42ac84dffe98c484",
+"file": "ratatouille-98c484.webp",
+"dish_en": "Ratatouille",
+"dish_pt": "Ratatouille"
+},
+{
+"author": "Maurina Rara",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/maurina/8550256253",
+"turn": 0.0,
+"id": 14,
+"key": "test/d3fbe39546d761b7",
+"file": "coq-au-vin-d761b7.webp",
+"dish_en": "Coq au vin",
+"dish_pt": "Coq au vin"
+},
+{
+"author": "Brian Fagan",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/diamondace/5935017256",
+"turn": 0.0,
+"id": 15,
+"key": "test/676155883e71a41f",
+"file": "beef-bourguignon-71a41f.webp",
+"dish_en": "Beef bourguignon",
+"dish_pt": "Bœuf bourguignon"
+},
+{
+"author": "syvwlch",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/27164521@N00/5275997356",
+"turn": 0.0,
+"id": 16,
+"key": "train/1bd69f4391958251",
+"file": "cassoulet-958251.webp",
+"dish_en": "Cassoulet",
+"dish_pt": "Cassoulet"
+},
+{
+"author": "Mark Krynsky",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/krynsky/5538980550",
+"turn": 0.0,
+"id": 17,
+"key": "test/61790cf915727b84",
+"file": "fish-stew-727b84.webp",
+"dish_en": "Fish stew",
+"dish_pt": "Caldeirada de peixe"
+},
+{
+"author": "Clotee Allochuku",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/clotee_allochuku/5319350198/",
+"turn": 0.0,
+"id": 18,
+"key": "test/4ecf05ca66c452eb",
+"file": "quiche-c452eb.webp",
+"dish_en": "Quiche",
+"dish_pt": "Quiche"
+},
+{
+"author": "t-mizo",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/tmizo/7430511714",
+"turn": 0.0,
+"id": 19,
+"key": "validation/49af239b37fe6cd0",
+"file": "souffle-fe6cd0.webp",
+"dish_en": "Soufflé",
+"dish_pt": "Suflê"
+},
+{
+"author": "David Pursehouse",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/mdid/3278835124",
+"turn": 0.0,
+"id": 20,
+"key": "test/a471bd7b80ab3741",
+"file": "frittata-ab3741.webp",
+"dish_en": "Frittata",
+"dish_pt": "Frittata"
+},
+{
+"author": "Jun Seita",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jseita/7382742850",
+"turn": 0.0,
+"id": 21,
+"key": "validation/e9e0dd412f7a3c22",
+"file": "omelette-7a3c22.webp",
+"dish_en": "Omelette",
+"dish_pt": "Omelete"
+},
+{
+"author": "bioxzers",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bioxzers/5792778555",
+"turn": 0.0,
+"id": 22,
+"key": "test/3b481f7bf1be9c11",
+"file": "scrambled-eggs-be9c11.webp",
+"dish_en": "Scrambled eggs",
+"dish_pt": "Ovos mexidos"
+},
+{
+"author": "jeffreyw",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jeffreyww/5291277352",
+"turn": 0.0,
+"id": 23,
+"key": "train/019c21a609f8f70f",
+"file": "deviled-eggs-f8f70f.webp",
+"dish_en": "Deviled eggs",
+"dish_pt": "Ovos recheados"
+},
+{
+"author": "South African Tourism",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/south-african-tourism/20333395319",
+"turn": 0.0,
+"id": 24,
+"key": "test/12da83ea3862eb2e",
+"file": "poached-eggs-62eb2e.webp",
+"dish_en": "Poached eggs",
+"dish_pt": "Ovos pochê"
+},
+{
+"author": "Perla Sugey Lopez",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/55844740@N08/8606201105",
+"turn": 0.0,
+"id": 25,
+"key": "train/00b7f13d430bf316",
+"file": "pancakes-0bf316.webp",
+"dish_en": "Pancakes",
+"dish_pt": "Panquecas"
+},
+{
+"author": "kae71463",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/75231152@N00/6717411537",
+"turn": 0.0,
+"id": 26,
+"key": "train/3da7cd59972b69fd",
+"file": "waffles-2b69fd.webp",
+"dish_en": "Waffles",
+"dish_pt": "Waffles"
+},
+{
+"author": "Ralph Daily",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ralphandjenny/16251867289",
+"turn": 0.0,
+"id": 27,
+"key": "validation/953f7d940162ee47",
+"file": "french-toast-62ee47.webp",
+"dish_en": "French toast",
+"dish_pt": "Rabanada"
+},
+{
+"author": "Frédérique Voisin-Demery",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/vialbost/8192106303",
+"turn": 0.0,
+"id": 28,
+"key": "test/124462f732a5aa2c",
+"file": "crepes-a5aa2c.webp",
+"dish_en": "Crêpes",
+"dish_pt": "Crepes"
+},
+{
+"author": "Whitney",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/whitneyinchicago/4825053226",
+"turn": 0.0,
+"id": 29,
+"key": "train/04400025c1ae11a3",
+"file": "granola-ae11a3.webp",
+"dish_en": "Granola",
+"dish_pt": "Granola"
+},
+{
+"author": "Ray Bouknight",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/raybouk/16900073035",
+"turn": 0.0,
+"id": 30,
+"key": "test/4571946d5499d8f9",
+"file": "smoothie-99d8f9.webp",
+"dish_en": "Smoothie",
+"dish_pt": "Smoothie"
+},
+{
+"author": "Alex Onkelix",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/onkelix/21025989492",
+"turn": 0.0,
+"id": 31,
+"key": "test/3ae5946dec5d5f14",
+"file": "protein-shake-5d5f14.webp",
+"dish_en": "Protein shake",
+"dish_pt": "Vitamina"
+},
+{
+"author": "apasciuto",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/apasciuto/4658374256",
+"turn": 0.0,
+"id": 32,
+"key": "train/006f4c2652b33b37",
+"file": "lemonade-b33b37.webp",
+"dish_en": "Lemonade",
+"dish_pt": "Limonada"
+},
+{
+"author": "Vee Satayamas",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/vscript/8966672053",
+"turn": 0.0,
+"id": 33,
+"key": "test/7275612648cab9b4",
+"file": "juice-cab9b4.webp",
+"dish_en": "Juice",
+"dish_pt": "Suco"
+},
+{
+"author": "Jeremy Keith",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/adactio/6197018045",
+"turn": 0.0,
+"id": 34,
+"key": "test/3ed80637de3d1a46",
+"file": "coffee-3d1a46.webp",
+"dish_en": "Coffee",
+"dish_pt": "Café"
+},
+{
+"author": "BlueJules",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bluejules/13938861981",
+"turn": 0.0,
+"id": 35,
+"key": "test/8362469fce1d399e",
+"file": "tea-1d399e.webp",
+"dish_en": "Tea",
+"dish_pt": "Chá"
+},
+{
+"author": "Cheryl DeWolfe",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/triviaqueen/14021357727",
+"turn": 270.0,
+"id": 36,
+"key": "test/e064aee1366f5710",
+"file": "pad-thai-6f5710.webp",
+"dish_en": "Pad thai",
+"dish_pt": "Pad thai"
+},
+{
+"author": "pangitaun",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/9870688@N07/2612146682",
+"turn": 0.0,
+"id": 37,
+"key": "train/00a67c79cbce69ea",
+"file": "tom-kha-gai-ce69ea.webp",
+"dish_en": "Tom kha gai",
+"dish_pt": "Tom kha gai"
+},
+{
+"author": "Monica Arellano-Ongpin",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/maong/4448026843",
+"turn": 0.0,
+"id": 38,
+"key": "validation/61df46016c8c9518",
+"file": "satay-8c9518.webp",
+"dish_en": "Satay",
+"dish_pt": "Satay"
+},
+{
+"author": "Toshihiro Gamo",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/dakiny/4655539837",
+"turn": 0.0,
+"id": 39,
+"key": "test/601f3efd96f98e4d",
+"file": "larb-f98e4d.webp",
+"dish_en": "Larb",
+"dish_pt": "Larb"
+},
+{
+"author": "Hungry Dudes",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/twohungrydudes/5304930702",
+"turn": 0.0,
+"id": 40,
+"key": "validation/0b45ddc2b9b8eb9a",
+"file": "thai-red-curry-b8eb9a.webp",
+"dish_en": "Thai red curry",
+"dish_pt": "Curry vermelho tailandês"
+},
+{
+"author": "Charlie Nguyen",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/brainchildvn/16567081026/",
+"turn": 0.0,
+"id": 41,
+"key": "test/20d12c4cb90f6490",
+"file": "pho-0f6490.webp",
+"dish_en": "Pho",
+"dish_pt": "Pho"
+},
+{
+"author": "Zoe Shuttleworth",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/zoeshuttleworth/5584145061",
+"turn": 0.0,
+"id": 42,
+"key": "train/006d7c19fa8aadca",
+"file": "summer-rolls-8aadca.webp",
+"dish_en": "Summer rolls",
+"dish_pt": "Rolinhos de papel de arroz"
+},
+{
+"author": "Erik Totten",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/fsmomaha/2944160837",
+"turn": 0.0,
+"id": 43,
+"key": "test/f2e281d6caec008e",
+"file": "egg-rolls-ec008e.webp",
+"dish_en": "Egg rolls",
+"dish_pt": "Rolinhos fritos"
+},
+{
+"author": "Roland Tanglao",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/roland/6854806803",
+"turn": 0.0,
+"id": 44,
+"key": "test/66d3c5d73ce24bcb",
+"file": "wontons-e24bcb.webp",
+"dish_en": "Wontons",
+"dish_pt": "Wonton"
+},
+{
+"author": "Think YUM!",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/thinkyum/15030917154",
+"turn": 0.0,
+"id": 45,
+"key": "test/6cff77f4d3407708",
+"file": "dumplings-407708.webp",
+"dish_en": "Dumplings",
+"dish_pt": "Guioza"
+},
+{
+"author": "Yosomono",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/preetamrai/1655784",
+"turn": 0.0,
+"id": 46,
+"key": "test/420ec608ad42430e",
+"file": "kung-pao-chicken-42430e.webp",
+"dish_en": "Kung pao chicken",
+"dish_pt": "Frango xadrez"
+},
+{
+"author": "snak",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/zakki/208048725",
+"turn": 0.0,
+"id": 47,
+"key": "test/8227d9ded9f919d4",
+"file": "sweet-and-sour-f919d4.webp",
+"dish_en": "Sweet and sour",
+"dish_pt": "Agridoce"
+},
+{
+"author": "Prince Roy",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/princeroy/2972778814",
+"turn": 0.0,
+"id": 48,
+"key": "test/6fb55f8a4c0a6ee1",
+"file": "general-tso-s-chicken-0a6ee1.webp",
+"dish_en": "General Tso's chicken",
+"dish_pt": "Frango agridoce"
+},
+{
+"author": "Hitoshi Taguchi",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/tagchan_stream/5699825074",
+"turn": 0.0,
+"id": 49,
+"key": "test/f9a67fb13037711f",
+"file": "mapo-tofu-37711f.webp",
+"dish_en": "Mapo tofu",
+"dish_pt": "Mapo tofu"
+},
+{
+"author": "T M",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/tomoth/8556776006",
+"turn": 0.0,
+"id": 50,
+"key": "test/d4c5a1663c319ee2",
+"file": "chow-mein-319ee2.webp",
+"dish_en": "Chow mein",
+"dish_pt": "Chow mein"
+},
+{
+"author": "Kyle Nishioka",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/madmarv/5028588973",
+"turn": 0.0,
+"id": 51,
+"key": "test/b11b7fe3d47caff5",
+"file": "fried-rice-7caff5.webp",
+"dish_en": "Fried rice",
+"dish_pt": "Arroz frito"
+},
+{
+"author": "Kanko*",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/kankan/102547797",
+"turn": 0.0,
+"id": 52,
+"key": "validation/974ae17fb029a956",
+"file": "congee-29a956.webp",
+"dish_en": "Congee",
+"dish_pt": "Canja de arroz"
+},
+{
+"author": "skyseeker",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/skyseeker/407795472",
+"turn": 0.0,
+"id": 53,
+"key": "validation/66e212fc11b5eaaa",
+"file": "bok-choy-b5eaaa.webp",
+"dish_en": "Bok choy",
+"dish_pt": "Acelga chinesa"
+},
+{
+"author": "amanderson2",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/amanderson/14687516687",
+"turn": 0.0,
+"id": 54,
+"key": "test/2c7b789d4a23d46d",
+"file": "ramen-23d46d.webp",
+"dish_en": "Ramen",
+"dish_pt": "Lámen"
+},
+{
+"author": "Daniel Paixão Fontes",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/danielpaixao/4163364511/",
+"turn": 0.0,
+"id": 55,
+"key": "validation/3866289709f96f4d",
+"file": "udon-f96f4d.webp",
+"dish_en": "Udon",
+"dish_pt": "Udon"
+},
+{
+"author": "Alper Çuğun",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/alper/9691191129",
+"turn": 0.0,
+"id": 56,
+"key": "test/eda9edb6108e58b0",
+"file": "soba-noodles-8e58b0.webp",
+"dish_en": "Soba noodles",
+"dish_pt": "Soba"
+},
+{
+"author": "Anderson Mancini",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ektogamat/3278812181",
+"turn": 0.0,
+"id": 57,
+"key": "validation/abcecc75187c9c93",
+"file": "sushi-7c9c93.webp",
+"dish_en": "Sushi",
+"dish_pt": "Sushi"
+},
+{
+"author": "xxHxx",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/43572617@N05/4014329492",
+"turn": 0.0,
+"id": 58,
+"key": "test/0c1e67462f844c81",
+"file": "teriyaki-844c81.webp",
+"dish_en": "Teriyaki",
+"dish_pt": "Teriyaki"
+},
+{
+"author": "Azchael",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/azchael/19309727459",
+"turn": 0.0,
+"id": 59,
+"key": "validation/a9c413ba57792f60",
+"file": "yakitori-792f60.webp",
+"dish_en": "Yakitori",
+"dish_pt": "Yakitori"
+},
+{
+"author": "GoToVan",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/gotovan/4428185693",
+"turn": 0.0,
+"id": 60,
+"key": "test/297d99f8ab22f5b1",
+"file": "bulgogi-22f5b1.webp",
+"dish_en": "Bulgogi",
+"dish_pt": "Bulgogi"
+},
+{
+"author": "Debbie Tingzon",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ilove9and23/17059441879",
+"turn": 0.0,
+"id": 61,
+"key": "test/5f34b6588f79ea63",
+"file": "bibimbap-79ea63.webp",
+"dish_en": "Bibimbap",
+"dish_pt": "Bibimbap"
+},
+{
+"author": "Paul Downey",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/psd/8342368710",
+"turn": 0.0,
+"id": 62,
+"key": "validation/491f5996f5ce6b6f",
+"file": "kimchi-ce6b6f.webp",
+"dish_en": "Kimchi",
+"dish_pt": "Kimchi"
+},
+{
+"author": "Phalinn Ooi",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/phalinn/7714893728",
+"turn": 0.0,
+"id": 63,
+"key": "validation/cbaedfd193a9c977",
+"file": "tandoori-chicken-a9c977.webp",
+"dish_en": "Tandoori chicken",
+"dish_pt": "Frango tandoori"
+},
+{
+"author": "Br3nda",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/taniwha/3509452762",
+"turn": 0.0,
+"id": 64,
+"key": "train/d59a47270c67160c",
+"file": "chicken-tikka-masala-67160c.webp",
+"dish_en": "Chicken tikka masala",
+"dish_pt": "Frango tikka masala"
+},
+{
+"author": "monoprixgourmet",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/54383933@N03/12281657494",
+"turn": 0.0,
+"id": 65,
+"key": "train/3aa32eac6dd29f21",
+"file": "butter-chicken-d29f21.webp",
+"dish_en": "Butter chicken",
+"dish_pt": "Butter chicken"
+},
+{
+"author": "kimubert",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/treevillage/15568557249",
+"turn": 90.0,
+"id": 66,
+"key": "test/af9343a7af68666e",
+"file": "pilaf-68666e.webp",
+"dish_en": "Pilaf",
+"dish_pt": "Arroz pilaf"
+},
+{
+"author": "Lablascovegmenu",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/lablasco/4409819269",
+"turn": 0.0,
+"id": 67,
+"key": "train/014ff5a809aa2ac2",
+"file": "dal-aa2ac2.webp",
+"dish_en": "Dal",
+"dish_pt": "Dal de lentilha"
+},
+{
+"author": "Foodista",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/foodista/3752435001",
+"turn": 0.0,
+"id": 68,
+"key": "train/d4674378657c4443",
+"file": "saag-paneer-7c4443.webp",
+"dish_en": "Saag paneer",
+"dish_pt": "Saag paneer"
+},
+{
+"author": "Kari Sullivan",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ilovemypit/348299737",
+"turn": 0.0,
+"id": 69,
+"key": "test/c3048552e62fe237",
+"file": "chana-masala-2fe237.webp",
+"dish_en": "Chana masala",
+"dish_pt": "Grão-de-bico ao curry"
+},
+{
+"author": "Steven Depolo",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/stevendepolo/7337164494",
+"turn": 0.0,
+"id": 70,
+"key": "validation/7591e9521aec8157",
+"file": "curry-ec8157.webp",
+"dish_en": "Curry",
+"dish_pt": "Curry"
+},
+{
+"author": "Jennifer",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/sweetonveg/4411446668",
+"turn": 0.0,
+"id": 71,
+"key": "validation/b64b82191136fc67",
+"file": "couscous-36fc67.webp",
+"dish_en": "Couscous",
+"dish_pt": "Cuscuz marroquino"
+},
+{
+"author": "Stacy Spensley",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/notahipster/3508818385",
+"turn": 0.0,
+"id": 72,
+"key": "train/0679589ff54efcce",
+"file": "tabbouleh-4efcce.webp",
+"dish_en": "Tabbouleh",
+"dish_pt": "Tabule"
+},
+{
+"author": "Rain Rannu",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/rainrannu/4975692471",
+"turn": 0.0,
+"id": 73,
+"key": "train/aefd3f715cae35a1",
+"file": "hummus-ae35a1.webp",
+"dish_en": "Hummus",
+"dish_pt": "Homus"
+},
+{
+"author": "queennepy",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/57317334@N04/8524110518",
+"turn": 0.0,
+"id": 74,
+"key": "test/107c3faf303363de",
+"file": "falafel-3363de.webp",
+"dish_en": "Falafel",
+"dish_pt": "Falafel"
+},
+{
+"author": "insatiablemunch",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/insatiablemunchies/16430297796",
+"turn": 0.0,
+"id": 75,
+"key": "test/ed302a4cf571241a",
+"file": "kibbeh-71241a.webp",
+"dish_en": "Kibbeh",
+"dish_pt": "Quibe"
+},
+{
+"author": "pastitio",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/baklava/5108293810",
+"turn": 0.0,
+"id": 76,
+"key": "test/3516d9f273681716",
+"file": "souvlaki-681716.webp",
+"dish_en": "Souvlaki",
+"dish_pt": "Souvlaki"
+},
+{
+"author": "Jun Seita",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jseita/15134569033",
+"turn": 0.0,
+"id": 77,
+"key": "test/f602ecc4602f6ce0",
+"file": "moussaka-2f6ce0.webp",
+"dish_en": "Moussaka",
+"dish_pt": "Moussaka"
+},
+{
+"author": "Alexander Baxevanis",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/futureshape/6818284431",
+"turn": 0.0,
+"id": 78,
+"key": "test/a64e0b2dfaef7c54",
+"file": "spanakopita-ef7c54.webp",
+"dish_en": "Spanakopita",
+"dish_pt": "Spanakopita"
+},
+{
+"author": "Karl Baron",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/kalleboo/6700233847",
+"turn": 0.0,
+"id": 79,
+"key": "test/2b3e0f77fe71147a",
+"file": "greek-salad-71147a.webp",
+"dish_en": "Greek salad",
+"dish_pt": "Salada grega"
+},
+{
+"author": "Robert",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/mamonello/3399444978",
+"turn": 0.0,
+"id": 80,
+"key": "validation/0251452642908e43",
+"file": "kebabs-908e43.webp",
+"dish_en": "Kebabs",
+"dish_pt": "Espetinhos"
+},
+{
+"author": "Mover el Bigote",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/moverelbigote/9066570699",
+"turn": 270.0,
+"id": 81,
+"key": "train/002ffe423860a40b",
+"file": "jollof-rice-60a40b.webp",
+"dish_en": "Jollof rice",
+"dish_pt": "Arroz jollof"
+},
+{
+"author": "Debbie Tingzon",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ilove9and23/14117331983",
+"turn": 0.0,
+"id": 82,
+"key": "test/485962746d2bc271",
+"file": "jerk-chicken-2bc271.webp",
+"dish_en": "Jerk chicken",
+"dish_pt": "Frango jerk"
+},
+{
+"author": "hindyg",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/hindyg/8696602843",
+"turn": 0.0,
+"id": 83,
+"key": "train/b8d8fd866b2dcdbb",
+"file": "enchiladas-2dcdbb.webp",
+"dish_en": "Enchiladas",
+"dish_pt": "Enchiladas"
+},
+{
+"author": "Fado Irish Pub",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/fadomarketing/9901935663",
+"turn": 0.0,
+"id": 84,
+"key": "test/051031a7a3d7745d",
+"file": "quesadilla-d7745d.webp",
+"dish_en": "Quesadilla",
+"dish_pt": "Quesadilla"
+},
+{
+"author": "tomatoes and friends",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/tomatoesandfriends/14271347306",
+"turn": 0.0,
+"id": 85,
+"key": "validation/948beaef65c39443",
+"file": "fajitas-c39443.webp",
+"dish_en": "Fajitas",
+"dish_pt": "Fajitas"
+},
+{
+"author": "Bordecia34",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/habesha/2377744123",
+"turn": 0.0,
+"id": 86,
+"key": "validation/a2c23a84ef934a4e",
+"file": "burrito-934a4e.webp",
+"dish_en": "Burrito",
+"dish_pt": "Burrito"
+},
+{
+"author": "Gary Stevens",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/garysoup/14006285566",
+"turn": 0.0,
+"id": 87,
+"key": "test/664c1692f8dd8bf8",
+"file": "fish-tacos-dd8bf8.webp",
+"dish_en": "Fish tacos",
+"dish_pt": "Tacos de peixe"
+},
+{
+"author": "Steve Dunham",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/dunham/5098845132",
+"turn": 0.0,
+"id": 88,
+"key": "test/56304880ae9216fb",
+"file": "tacos-9216fb.webp",
+"dish_en": "Tacos",
+"dish_pt": "Tacos"
+},
+{
+"author": "jeffreyw",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jeffreyww/7746445720",
+"turn": 0.0,
+"id": 89,
+"key": "train/55dd7a55bcf5c652",
+"file": "nachos-f5c652.webp",
+"dish_en": "Nachos",
+"dish_pt": "Nachos"
+},
+{
+"author": "Scott Veg",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/thrivingveg/8485898599",
+"turn": 0.0,
+"id": 90,
+"key": "train/347257a8086076bd",
+"file": "tortilla-soup-6076bd.webp",
+"dish_en": "Tortilla soup",
+"dish_pt": "Sopa de tortilha"
+},
+{
+"author": "Raul Ramirez",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/vuarnet/16371562344",
+"turn": 0.0,
+"id": 91,
+"key": "train/c926a5f0c4ff3b58",
+"file": "pozole-ff3b58.webp",
+"dish_en": "Pozole",
+"dish_pt": "Pozole"
+},
+{
+"author": "Scott Veg",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/thrivingveg/8420938548",
+"turn": 0.0,
+"id": 92,
+"key": "test/8769cc92146c882c",
+"file": "guacamole-6c882c.webp",
+"dish_en": "Guacamole",
+"dish_pt": "Guacamole"
+},
+{
+"author": "Andy Bullock",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/andybullock77/5696817681",
+"turn": 0.0,
+"id": 93,
+"key": "test/6b71493f73453ecc",
+"file": "salsa-453ecc.webp",
+"dish_en": "Salsa",
+"dish_pt": "Salsa mexicana"
+},
+{
+"author": "Monica Wong",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/monica-wong/5405967813",
+"turn": 0.0,
+"id": 94,
+"key": "validation/5844eac2d7e41e8f",
+"file": "ceviche-e41e8f.webp",
+"dish_en": "Ceviche",
+"dish_pt": "Ceviche"
+},
+{
+"author": "M.Peinado",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/mpeinadopa/10386182965",
+"turn": 0.0,
+"id": 95,
+"key": "test/9d138d6fba292fa7",
+"file": "empanadas-292fa7.webp",
+"dish_en": "Empanadas",
+"dish_pt": "Empanadas"
+},
+{
+"author": "Roland Tanglao",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/roland/60671172",
+"turn": 0.0,
+"id": 96,
+"key": "validation/92683a372407ecb1",
+"file": "chimichurri-07ecb1.webp",
+"dish_en": "Chimichurri",
+"dish_pt": "Chimichurri"
+},
+{
+"author": "Scott Veg",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/thrivingveg/8486074459",
+"turn": 0.0,
+"id": 97,
+"key": "train/59c7c7e433c53d51",
+"file": "chili-c53d51.webp",
+"dish_en": "Chili",
+"dish_pt": "Chili"
+},
+{
+"author": "Elin B",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/beckmann/5579612770",
+"turn": 0.0,
+"id": 98,
+"key": "test/614dc59771886b66",
+"file": "lasagna-886b66.webp",
+"dish_en": "Lasagna",
+"dish_pt": "Lasanha"
+},
+{
+"author": "fugzu",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/70253321@N00/5649479510",
+"turn": 0.0,
+"id": 99,
+"key": "train/b7b3aecac750c76d",
+"file": "ravioli-50c76d.webp",
+"dish_en": "Ravioli",
+"dish_pt": "Ravióli"
+},
+{
+"author": "Crystal",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/crystalflickr/472718949",
+"turn": 0.0,
+"id": 100,
+"key": "train/241e754e31686daa",
+"file": "gnocchi-686daa.webp",
+"dish_en": "Gnocchi",
+"dish_pt": "Nhoque"
+},
+{
+"author": "takaokun",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/takaokun/1537719097",
+"turn": 0.0,
+"id": 101,
+"key": "validation/cf9961f512bf466a",
+"file": "risotto-bf466a.webp",
+"dish_en": "Risotto",
+"dish_pt": "Risoto"
+},
+{
+"author": "Blake Winton",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/blakewinton/8281727353/",
+"turn": 0.0,
+"id": 102,
+"key": "train/2503294c2247e3d4",
+"file": "macaroni-and-cheese-47e3d4.webp",
+"dish_en": "Macaroni and cheese",
+"dish_pt": "Macarrão com queijo"
+},
+{
+"author": "Ivy",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ivyodell/8134857855",
+"turn": 0.0,
+"id": 103,
+"key": "test/c7e929306283d2e3",
+"file": "pasta-salad-83d2e3.webp",
+"dish_en": "Pasta salad",
+"dish_pt": "Salada de macarrão"
+},
+{
+"author": "Joselu Blanco",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/silverman68/6654388931/",
+"turn": 0.0,
+"id": 104,
+"key": "train/136bb8a49c86f851",
+"file": "fettuccine-alfredo-86f851.webp",
+"dish_en": "Fettuccine Alfredo",
+"dish_pt": "Fettuccine ao molho branco"
+},
+{
+"author": "Artondra Hall",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/projectart69/8670669994",
+"turn": 0.0,
+"id": 105,
+"key": "test/91b6c81a593a2414",
+"file": "spaghetti-bolognese-3a2414.webp",
+"dish_en": "Spaghetti bolognese",
+"dish_pt": "Espaguete à bolonhesa"
+},
+{
+"author": "jeffreyw",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jeffreyww/9337792820",
+"turn": 0.0,
+"id": 106,
+"key": "train/359d066b8e3e7070",
+"file": "cannelloni-3e7070.webp",
+"dish_en": "Cannelloni",
+"dish_pt": "Canelone"
+},
+{
+"author": "*Debs*",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/duckydebs/4850525537",
+"turn": 0.0,
+"id": 107,
+"key": "test/11c4e02347cb11de",
+"file": "baked-pasta-cb11de.webp",
+"dish_en": "Baked pasta",
+"dish_pt": "Macarrão de forno"
+},
+{
+"author": "RubyGoes",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/rubygoes/5116991786",
+"turn": 0.0,
+"id": 108,
+"key": "test/23e02707233c3cc7",
+"file": "pasta-3c3cc7.webp",
+"dish_en": "Pasta",
+"dish_pt": "Macarrão"
+},
+{
+"author": "Jason Hutchens",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jason_hutchens/193291677",
+"turn": 0.0,
+"id": 109,
+"key": "test/7f08aacf9d8fa4fd",
+"file": "pasta-8fa4fd.webp",
+"dish_en": "Pasta",
+"dish_pt": "Macarrão"
+},
+{
+"author": "Roberto Zingales",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/filicudi/230403389",
+"turn": 0.0,
+"id": 110,
+"key": "validation/a057818aa2412e6a",
+"file": "pasta-412e6a.webp",
+"dish_en": "Pasta",
+"dish_pt": "Macarrão"
+},
+{
+"author": "Stephan Mosel",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/moe/3515442082",
+"turn": 0.0,
+"id": 111,
+"key": "validation/d7727b7fe703cfe9",
+"file": "pizza-03cfe9.webp",
+"dish_en": "Pizza",
+"dish_pt": "Pizza"
+},
+{
+"author": "coneybeare",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/coneybeare/5169979309",
+"turn": 0.0,
+"id": 112,
+"key": "validation/ee3d8add332c8b34",
+"file": "pizza-2c8b34.webp",
+"dish_en": "Pizza",
+"dish_pt": "Pizza"
+},
+{
+"author": "syvwlch",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/27164521@N00/9693749311",
+"turn": 0.0,
+"id": 113,
+"key": "test/40e5111c19ac8e41",
+"file": "caprese-salad-ac8e41.webp",
+"dish_en": "Caprese salad",
+"dish_pt": "Salada caprese"
+},
+{
+"author": "Tristan Kenney",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/tristankenney/4892570672",
+"turn": 0.0,
+"id": 114,
+"key": "test/7b36128659e82f79",
+"file": "bruschetta-e82f79.webp",
+"dish_en": "Bruschetta",
+"dish_pt": "Bruschetta"
+},
+{
+"author": "Lehigh Valley, PA",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/lehighvalleypa/8191198757",
+"turn": 0.0,
+"id": 115,
+"key": "train/15e477e7c4a54e7b",
+"file": "chicken-parmigiana-a54e7b.webp",
+"dish_en": "Chicken parmigiana",
+"dish_pt": "Frango à parmegiana"
+},
+{
+"author": "jules",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/stone-soup/15288400939/",
+"turn": 0.0,
+"id": 116,
+"key": "train/00e39fa42cca2b3b",
+"file": "chicken-piccata-ca2b3b.webp",
+"dish_en": "Chicken piccata",
+"dish_pt": "Piccata de frango"
+},
+{
+"author": "Krista",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/scaredykat/214557551",
+"turn": 0.0,
+"id": 117,
+"key": "train/0082554d87275875",
+"file": "chicken-piccata-275875.webp",
+"dish_en": "Chicken piccata",
+"dish_pt": "Piccata de frango"
+},
+{
+"author": "John Pannell",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/johnpannell/19723887881",
+"turn": 0.0,
+"id": 118,
+"key": "train/00bc838de07b5a81",
+"file": "cordon-bleu-7b5a81.webp",
+"dish_en": "Cordon bleu",
+"dish_pt": "Cordon bleu"
+},
+{
+"author": "skyseeker",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/skyseeker/236862648",
+"turn": 0.0,
+"id": 119,
+"key": "test/2cc8523e95e38277",
+"file": "schnitzel-e38277.webp",
+"dish_en": "Schnitzel",
+"dish_pt": "Schnitzel"
+},
+{
+"author": "Diego",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/dags1974/5114040136",
+"turn": 0.0,
+"id": 120,
+"key": "test/8698c03dbf514db3",
+"file": "meatballs-514db3.webp",
+"dish_en": "Meatballs",
+"dish_pt": "Almôndegas"
+},
+{
+"author": "Maggie Hoffman",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/maggiejane/4512781793",
+"turn": 0.0,
+"id": 121,
+"key": "validation/931434f001780cdd",
+"file": "meatballs-780cdd.webp",
+"dish_en": "Meatballs",
+"dish_pt": "Almôndegas"
+},
+{
+"author": "elizaraxi",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/65186679@N07/8965188080",
+"turn": 0.0,
+"id": 122,
+"key": "test/bce884b6f9db8379",
+"file": "meatloaf-db8379.webp",
+"dish_en": "Meatloaf",
+"dish_pt": "Bolo de carne"
+},
+{
+"author": "Breville USA",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/breville/8735185579",
+"turn": 0.0,
+"id": 123,
+"key": "test/d5b35b354649dcd5",
+"file": "sloppy-joe-49dcd5.webp",
+"dish_en": "Sloppy joe",
+"dish_pt": "Sanduíche de carne moída"
+},
+{
+"author": "idreamlikecrazy",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/purple-lover/6068877619",
+"turn": 0.0,
+"id": 124,
+"key": "test/60e5e99b3321d54e",
+"file": "veggie-burger-21d54e.webp",
+"dish_en": "Veggie burger",
+"dish_pt": "Hambúrguer vegetal"
+},
+{
+"author": "Faruk Ateş",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/kurafire/9338236283",
+"turn": 0.0,
+"id": 125,
+"key": "validation/9e65ecd18cb2be06",
+"file": "burger-b2be06.webp",
+"dish_en": "Burger",
+"dish_pt": "Hambúrguer"
+},
+{
+"author": "L.A. Foodie",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/lafoodie/14060046578",
+"turn": 0.0,
+"id": 126,
+"key": "train/025a2889a6e5e55a",
+"file": "burger-e5e55a.webp",
+"dish_en": "Burger",
+"dish_pt": "Hambúrguer"
+},
+{
+"author": "Keng Susumpow",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/kengz/14771012287",
+"turn": 0.0,
+"id": 127,
+"key": "validation/7f935875e0ea47ec",
+"file": "pot-roast-ea47ec.webp",
+"dish_en": "Pot roast",
+"dish_pt": "Carne assada de panela"
+},
+{
+"author": "David Berkowitz",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/davidberkowitz/20150508355",
+"turn": 0.0,
+"id": 128,
+"key": "test/7030a7e4d37cb1fe",
+"file": "pot-roast-7cb1fe.webp",
+"dish_en": "Pot roast",
+"dish_pt": "Carne assada de panela"
+},
+{
+"author": "Andrew Hyde",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bouldair/5434823720",
+"turn": 0.0,
+"id": 129,
+"key": "test/cd5c9d8cdaf0472f",
+"file": "ribs-f0472f.webp",
+"dish_en": "Ribs",
+"dish_pt": "Costelinha"
+},
+{
+"author": "Ann",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/picturesbyann/11115985745",
+"turn": 0.0,
+"id": 130,
+"key": "test/66f74e747a6448d3",
+"file": "ribs-6448d3.webp",
+"dish_en": "Ribs",
+"dish_pt": "Costelinha"
+},
+{
+"author": "Fiona Henderson",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/fifikins/4867825869",
+"turn": 0.0,
+"id": 131,
+"key": "test/8ae7fe1a5354fc94",
+"file": "brisket-54fc94.webp",
+"dish_en": "Brisket",
+"dish_pt": "Peito bovino assado"
+},
+{
+"author": "Joel Kramer",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/75001512@N00/6694586683",
+"turn": 0.0,
+"id": 132,
+"key": "test/4124225b49942fa7",
+"file": "pulled-pork-942fa7.webp",
+"dish_en": "Pulled pork",
+"dish_pt": "Porco desfiado"
+},
+{
+"author": "Jon Gales",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jongales/391648530",
+"turn": 0.0,
+"id": 133,
+"key": "test/b409a443db4dd5cb",
+"file": "steak-4dd5cb.webp",
+"dish_en": "Steak",
+"dish_pt": "Bife grelhado"
+},
+{
+"author": "Melissa Hillier",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/77423179@N02/15881688621",
+"turn": 0.0,
+"id": 134,
+"key": "test/b45e83b3c247039a",
+"file": "steak-47039a.webp",
+"dish_en": "Steak",
+"dish_pt": "Bife grelhado"
+},
+{
+"author": "jeffreyw",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jeffreyww/14572907662/",
+"turn": 0.0,
+"id": 135,
+"key": "train/555a54773c024a29",
+"file": "pork-chops-024a29.webp",
+"dish_en": "Pork chops",
+"dish_pt": "Bisteca de porco"
+},
+{
+"author": "Tommy Wong",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/gracewong/3046121278",
+"turn": 0.0,
+"id": 136,
+"key": "test/43dfcbb00ad51b59",
+"file": "roast-pork-d51b59.webp",
+"dish_en": "Roast pork",
+"dish_pt": "Lombo de porco assado"
+},
+{
+"author": "Karen",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/56832361@N00/502934155",
+"turn": 0.0,
+"id": 137,
+"key": "train/318fab0e8c3a13c6",
+"file": "roast-lamb-3a13c6.webp",
+"dish_en": "Roast lamb",
+"dish_pt": "Cordeiro assado"
+},
+{
+"author": "David Pursehouse",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/mdid/4011651644",
+"turn": 0.0,
+"id": 138,
+"key": "test/73481f4778331ade",
+"file": "roast-duck-331ade.webp",
+"dish_en": "Roast duck",
+"dish_pt": "Pato assado"
+},
+{
+"author": "Fiona Henderson",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/fifikins/4247856748",
+"turn": 0.0,
+"id": 139,
+"key": "train/000b50bdd1933a36",
+"file": "chicken-salad-933a36.webp",
+"dish_en": "Chicken salad",
+"dish_pt": "Salada de frango"
+},
+{
+"author": "y6y6y6",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/y6y6y6/8451653390",
+"turn": 0.0,
+"id": 140,
+"key": "validation/433de1ce059dc15a",
+"file": "chicken-wings-9dc15a.webp",
+"dish_en": "Chicken wings",
+"dish_pt": "Asas de frango"
+},
+{
+"author": "Emma Forsberg",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/echoforsberg/4672536599",
+"turn": 0.0,
+"id": 141,
+"key": "test/79cb38b6bebf4b2a",
+"file": "crispy-chicken-bf4b2a.webp",
+"dish_en": "Crispy chicken",
+"dish_pt": "Frango crocante"
+},
+{
+"author": "Michael Neel",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/scoregasm/108443240",
+"turn": 0.0,
+"id": 142,
+"key": "validation/e3d2c5b0b750bba1",
+"file": "crispy-chicken-50bba1.webp",
+"dish_en": "Crispy chicken",
+"dish_pt": "Frango crocante"
+},
+{
+"author": "fugzu",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/70253321@N00/5366765942",
+"turn": 0.0,
+"id": 143,
+"key": "test/0e97262d441b7fae",
+"file": "roast-chicken-1b7fae.webp",
+"dish_en": "Roast chicken",
+"dish_pt": "Frango assado"
+},
+{
+"author": "Nathan Borror",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/sketch22/4136653435",
+"turn": 0.0,
+"id": 144,
+"key": "test/6f4a29b022c47ab9",
+"file": "roast-chicken-c47ab9.webp",
+"dish_en": "Roast chicken",
+"dish_pt": "Frango assado"
+},
+{
+"author": "Joy",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/joyosity/3157938331",
+"turn": 0.0,
+"id": 145,
+"key": "test/609ffce05e332ac9",
+"file": "stir-fry-332ac9.webp",
+"dish_en": "Stir-fry",
+"dish_pt": "Refogado oriental"
+},
+{
+"author": "Lorena Cupcake",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/julietbanana/8095581902",
+"turn": 0.0,
+"id": 146,
+"key": "validation/5caf44b69c9472d9",
+"file": "roast-turkey-9472d9.webp",
+"dish_en": "Roast turkey",
+"dish_pt": "Peru assado"
+},
+{
+"author": "dvs",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/dvs/86163827",
+"turn": 0.0,
+"id": 147,
+"key": "validation/02a0f2858f27a7ba",
+"file": "roast-turkey-27a7ba.webp",
+"dish_en": "Roast turkey",
+"dish_pt": "Peru assado"
+},
+{
+"author": "David Berkowitz",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/davidberkowitz/14912354198",
+"turn": 0.0,
+"id": 148,
+"key": "test/771540cf9cea5e33",
+"file": "grilled-chicken-ea5e33.webp",
+"dish_en": "Grilled chicken",
+"dish_pt": "Frango grelhado"
+},
+{
+"author": "Jose Camões Silva",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/josecamoessilva/16319245437",
+"turn": 0.0,
+"id": 149,
+"key": "train/0113a184e34a9d5e",
+"file": "grilled-chicken-4a9d5e.webp",
+"dish_en": "Grilled chicken",
+"dish_pt": "Frango grelhado"
+},
+{
+"author": "Javier Aroche",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/j_aroche/1415494775",
+"turn": 0.0,
+"id": 150,
+"key": "validation/2d9449bca6cc75a2",
+"file": "tuna-salad-cc75a2.webp",
+"dish_en": "Tuna salad",
+"dish_pt": "Salada de atum"
+},
+{
+"author": "Ralph Daily",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ralphandjenny/2366390415/",
+"turn": 0.0,
+"id": 151,
+"key": "train/e63f3be4fa6ad914",
+"file": "salmon-6ad914.webp",
+"dish_en": "Salmon",
+"dish_pt": "Salmão"
+},
+{
+"author": "Karen",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/56832361@N00/2065190856",
+"turn": 0.0,
+"id": 152,
+"key": "test/1994c8c76a7a388a",
+"file": "salmon-7a388a.webp",
+"dish_en": "Salmon",
+"dish_pt": "Salmão"
+},
+{
+"author": "eperales",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/eperales/334648269",
+"turn": 0.0,
+"id": 153,
+"key": "validation/a35a13b5abfb568f",
+"file": "shrimp-fb568f.webp",
+"dish_en": "Shrimp",
+"dish_pt": "Camarão"
+},
+{
+"author": "Rob and Stephanie Levy",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/robandstephanielevy/274835059",
+"turn": 0.0,
+"id": 154,
+"key": "test/1711ea54f37ef649",
+"file": "shrimp-7ef649.webp",
+"dish_en": "Shrimp",
+"dish_pt": "Camarão"
+},
+{
+"author": "Kathy Maister",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/startcooking/2760564944",
+"turn": 0.0,
+"id": 155,
+"key": "validation/13e1d3789059f9d1",
+"file": "shrimp-59f9d1.webp",
+"dish_en": "Shrimp",
+"dish_pt": "Camarão"
+},
+{
+"author": "Naotake Murayama",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/naotakem/20752817464",
+"turn": 0.0,
+"id": 156,
+"key": "train/131b8ba6cd997226",
+"file": "scallops-997226.webp",
+"dish_en": "Scallops",
+"dish_pt": "Vieiras"
+},
+{
+"author": "Kathleen Tyler Conklin",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ktylerconk/244946444",
+"turn": 0.0,
+"id": 157,
+"key": "test/377e82c1713bb7f9",
+"file": "crab-cakes-3bb7f9.webp",
+"dish_en": "Crab cakes",
+"dish_pt": "Bolinhos de siri"
+},
+{
+"author": "PracticalHacks",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/29225844@N05/4696176592",
+"turn": 0.0,
+"id": 158,
+"key": "validation/884d9ee9cf401206",
+"file": "mussels-401206.webp",
+"dish_en": "Mussels",
+"dish_pt": "Mexilhões"
+},
+{
+"author": "Maurina Rara",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/maurina/9390171841",
+"turn": 0.0,
+"id": 159,
+"key": "validation/da8b48b1fd8d0127",
+"file": "chowder-8d0127.webp",
+"dish_en": "Chowder",
+"dish_pt": "Sopa cremosa de frutos do mar"
+},
+{
+"author": "Olga Berrios",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ofernandezberrios/6999862155",
+"turn": 0.0,
+"id": 160,
+"key": "test/45322de1987d2e39",
+"file": "chowder-7d2e39.webp",
+"dish_en": "Chowder",
+"dish_pt": "Sopa cremosa de frutos do mar"
+},
+{
+"author": "gen cartalla",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/gencartalla/12285063485",
+"turn": 0.0,
+"id": 161,
+"key": "test/e40a3cc14484db14",
+"file": "calamari-84db14.webp",
+"dish_en": "Calamari",
+"dish_pt": "Lula"
+},
+{
+"author": "46137",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/wolfworld/229506981",
+"turn": 0.0,
+"id": 162,
+"key": "test/abbcbb7eab86300d",
+"file": "fish-cakes-86300d.webp",
+"dish_en": "Fish cakes",
+"dish_pt": "Bolinhos de peixe"
+},
+{
+"author": "Leon Brocard",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/acme/5908310928",
+"turn": 0.0,
+"id": 163,
+"key": "test/303af8e278171429",
+"file": "sardines-171429.webp",
+"dish_en": "Sardines",
+"dish_pt": "Sardinhas"
+},
+{
+"author": "Marty the Adventurer",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/126177444@N02/16228821050",
+"turn": 0.0,
+"id": 164,
+"key": "train/110828b1f61716ae",
+"file": "baked-fish-1716ae.webp",
+"dish_en": "Baked fish",
+"dish_pt": "Peixe assado"
+},
+{
+"author": "kae71463",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/75231152@N00/5415666315",
+"turn": 0.0,
+"id": 165,
+"key": "test/cd874f568d5f7e6a",
+"file": "baked-fish-5f7e6a.webp",
+"dish_en": "Baked fish",
+"dish_pt": "Peixe assado"
+},
+{
+"author": "Raffaele Diomede",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/diomedenet/4908053213",
+"turn": 0.0,
+"id": 166,
+"key": "train/a7e39928c163bfde",
+"file": "lentils-63bfde.webp",
+"dish_en": "Lentils",
+"dish_pt": "Lentilha"
+},
+{
+"author": "Katrine Thielke",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/emme-dk/6742582939",
+"turn": 270.0,
+"id": 167,
+"key": "train/0113980311b4155c",
+"file": "pea-soup-b4155c.webp",
+"dish_en": "Pea soup",
+"dish_pt": "Sopa de ervilha"
+},
+{
+"author": "Stacy Spensley",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/notahipster/4386813348",
+"turn": 0.0,
+"id": 168,
+"key": "train/0099c2d8335b32c6",
+"file": "black-beans-5b32c6.webp",
+"dish_en": "Black beans",
+"dish_pt": "Feijão preto"
+},
+{
+"author": "Alice Henneman",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/alicehenneman/6279751133",
+"turn": 0.0,
+"id": 169,
+"key": "test/58326ae09b461ea9",
+"file": "bean-soup-461ea9.webp",
+"dish_en": "Bean soup",
+"dish_pt": "Sopa de feijão"
+},
+{
+"author": "Joel Kramer",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/75001512@N00/4103771421",
+"turn": 0.0,
+"id": 170,
+"key": "test/522f9f221b963079",
+"file": "chickpeas-963079.webp",
+"dish_en": "Chickpeas",
+"dish_pt": "Grão-de-bico"
+},
+{
+"author": "Krista",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/scaredykat/2318132182",
+"turn": 0.0,
+"id": 171,
+"key": "test/90c3eff5c0ce6090",
+"file": "green-beans-ce6090.webp",
+"dish_en": "Green beans",
+"dish_pt": "Vagem"
+},
+{
+"author": "Kelly Cree",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/kellycree/4189151300",
+"turn": 0.0,
+"id": 172,
+"key": "test/e86637adb6fe31ab",
+"file": "beans-fe31ab.webp",
+"dish_en": "Beans",
+"dish_pt": "Feijão"
+},
+{
+"author": "Micah Sittig",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/msittig/8688009707",
+"turn": 0.0,
+"id": 173,
+"key": "test/682fc58fe004eff9",
+"file": "tofu-04eff9.webp",
+"dish_en": "Tofu",
+"dish_pt": "Tofu"
+},
+{
+"author": "Courtney Boyd Myers",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/courtbean/9550526338",
+"turn": 0.0,
+"id": 174,
+"key": "train/7225708df234a306",
+"file": "quinoa-salad-34a306.webp",
+"dish_en": "Quinoa salad",
+"dish_pt": "Salada de quinoa"
+},
+{
+"author": "Stacy Spensley",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/notahipster/4823172394",
+"turn": 0.0,
+"id": 175,
+"key": "validation/f9e12fb564fae60e",
+"file": "potato-salad-fae60e.webp",
+"dish_en": "Potato salad",
+"dish_pt": "Salada de batata"
+},
+{
+"author": "Luca Nebuloni",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/nebulux/6158867156",
+"turn": 0.0,
+"id": 176,
+"key": "test/036d873ab480ed03",
+"file": "potato-salad-80ed03.webp",
+"dish_en": "Potato salad",
+"dish_pt": "Salada de batata"
+},
+{
+"author": "Ivana Sokolović",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/105392694@N02/10331090973",
+"turn": 0.0,
+"id": 177,
+"key": "test/9a0901ae5a7502a9",
+"file": "mashed-potatoes-7502a9.webp",
+"dish_en": "Mashed potatoes",
+"dish_pt": "Purê de batata"
+},
+{
+"author": "Meng He",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/missmeng/8480804394",
+"turn": 0.0,
+"id": 178,
+"key": "train/03d9571528b36611",
+"file": "sweet-potatoes-b36611.webp",
+"dish_en": "Sweet potatoes",
+"dish_pt": "Batata-doce"
+},
+{
+"author": "pointnshoot",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/pointnshoot/1317844769",
+"turn": 0.0,
+"id": 179,
+"key": "test/410d9bcb45a2a243",
+"file": "potato-soup-a2a243.webp",
+"dish_en": "Potato soup",
+"dish_pt": "Sopa de batata"
+},
+{
+"author": "Vesa Linja-aho",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/vesa_linja-aho/15348991069",
+"turn": 0.0,
+"id": 180,
+"key": "test/9823317491597007",
+"file": "roast-potatoes-597007.webp",
+"dish_en": "Roast potatoes",
+"dish_pt": "Batatas assadas"
+},
+{
+"author": "altemark",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/altemark/5293017113",
+"turn": 0.0,
+"id": 181,
+"key": "validation/cdbdcc32d216bf48",
+"file": "roast-potatoes-16bf48.webp",
+"dish_en": "Roast potatoes",
+"dish_pt": "Batatas assadas"
+},
+{
+"author": "Denise Krebs",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/mrsdkrebs/6656435773",
+"turn": 0.0,
+"id": 182,
+"key": "test/8688ff6ddfb01dd5",
+"file": "tomato-soup-b01dd5.webp",
+"dish_en": "Tomato soup",
+"dish_pt": "Sopa de tomate"
+},
+{
+"author": "Lori L. Stalteri",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/llstalteri/7646610784",
+"turn": 0.0,
+"id": 183,
+"key": "test/7ad7ffcf68106046",
+"file": "tomato-soup-106046.webp",
+"dish_en": "Tomato soup",
+"dish_pt": "Sopa de tomate"
+},
+{
+"author": "kei51",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/kei51/7252769946",
+"turn": 0.0,
+"id": 184,
+"key": "test/98efcf2ba1bc27cf",
+"file": "mushroom-soup-bc27cf.webp",
+"dish_en": "Mushroom soup",
+"dish_pt": "Sopa de cogumelos"
+},
+{
+"author": "closari",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/closari/3205875508",
+"turn": 0.0,
+"id": 185,
+"key": "validation/d340afbc2333e3cc",
+"file": "pumpkin-soup-33e3cc.webp",
+"dish_en": "Pumpkin soup",
+"dish_pt": "Sopa de abóbora"
+},
+{
+"author": "Beck",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/beckayork/4644315287",
+"turn": 0.0,
+"id": 186,
+"key": "test/59c6e5be9c8e269f",
+"file": "broccoli-soup-8e269f.webp",
+"dish_en": "Broccoli soup",
+"dish_pt": "Sopa de brócolis"
+},
+{
+"author": "vmiramontes",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/vmiramontes/4749614836",
+"turn": 0.0,
+"id": 187,
+"key": "validation/081c65d396ccea62",
+"file": "vegetable-soup-ccea62.webp",
+"dish_en": "Vegetable soup",
+"dish_pt": "Sopa de legumes"
+},
+{
+"author": "nayrb7",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/nayrb7/458225230",
+"turn": 0.0,
+"id": 188,
+"key": "test/3d10113e04cbbeae",
+"file": "vegetable-soup-cbbeae.webp",
+"dish_en": "Vegetable soup",
+"dish_pt": "Sopa de legumes"
+},
+{
+"author": "pengrin™",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/pengrin/166286799",
+"turn": 0.0,
+"id": 189,
+"key": "test/08df7d98a5062ce9",
+"file": "stew-062ce9.webp",
+"dish_en": "Stew",
+"dish_pt": "Ensopado"
+},
+{
+"author": "perke",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/perke/238952746",
+"turn": 0.0,
+"id": 190,
+"key": "test/dc9bf3d926ae4067",
+"file": "stew-ae4067.webp",
+"dish_en": "Stew",
+"dish_pt": "Ensopado"
+},
+{
+"author": "Chicken Maison",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/chickenmaison/7663855406",
+"turn": 0.0,
+"id": 191,
+"key": "train/1be10452f8e24201",
+"file": "caesar-salad-e24201.webp",
+"dish_en": "Caesar salad",
+"dish_pt": "Salada Caesar"
+},
+{
+"author": "David Pursehouse",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/mdid/3173259085",
+"turn": 0.0,
+"id": 192,
+"key": "validation/f1bf9fe5a04e0cc7",
+"file": "coleslaw-4e0cc7.webp",
+"dish_en": "Coleslaw",
+"dish_pt": "Salada de repolho"
+},
+{
+"author": "Elin Schönfelder",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/eliinsch/16103492804",
+"turn": 0.0,
+"id": 193,
+"key": "train/0035d8640e44585b",
+"file": "fruit-salad-44585b.webp",
+"dish_en": "Fruit salad",
+"dish_pt": "Salada de frutas"
+},
+{
+"author": "Katie",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/61192399@N04/8552468484",
+"turn": 0.0,
+"id": 194,
+"key": "test/c2a32e81d46c3854",
+"file": "cucumber-salad-6c3854.webp",
+"dish_en": "Cucumber salad",
+"dish_pt": "Salada de pepino"
+},
+{
+"author": "Michael Miller",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/millermz/14971499813/",
+"turn": 0.0,
+"id": 195,
+"key": "train/006df68c88745213",
+"file": "beet-salad-745213.webp",
+"dish_en": "Beet salad",
+"dish_pt": "Salada de beterraba"
+},
+{
+"author": "Rachel  Tayse",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/11921146@N03/5197190424",
+"turn": 270.0,
+"id": 196,
+"key": "validation/ff0028c6f75236f1",
+"file": "spinach-salad-5236f1.webp",
+"dish_en": "Spinach salad",
+"dish_pt": "Salada de espinafre"
+},
+{
+"author": "Rooey202",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/rooey/5256486646",
+"turn": 0.0,
+"id": 197,
+"key": "train/3d3fb94feff6f236",
+"file": "cauliflower-f6f236.webp",
+"dish_en": "Cauliflower",
+"dish_pt": "Couve-flor"
+},
+{
+"author": "Rebecca Siegel",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/grongar/6822042472",
+"turn": 0.0,
+"id": 198,
+"key": "train/d39791be300711b4",
+"file": "asparagus-0711b4.webp",
+"dish_en": "Asparagus",
+"dish_pt": "Aspargos"
+},
+{
+"author": "Charles Barilleaux",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bontempscharly/12354564174",
+"turn": 0.0,
+"id": 199,
+"key": "test/6504fb5bf47fa57a",
+"file": "brussels-sprouts-7fa57a.webp",
+"dish_en": "Brussels sprouts",
+"dish_pt": "Couve-de-bruxelas"
+},
+{
+"author": "Arnold Gatilao",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/arndog/11525654994",
+"turn": 0.0,
+"id": 200,
+"key": "train/0ab63e082d1690f8",
+"file": "cabbage-1690f8.webp",
+"dish_en": "Cabbage",
+"dish_pt": "Repolho refogado"
+},
+{
+"author": "Selena N. B. H.",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/moonlightbulb/3069308978",
+"turn": 0.0,
+"id": 201,
+"key": "test/8aedb52061e8d80d",
+"file": "carrots-e8d80d.webp",
+"dish_en": "Carrots",
+"dish_pt": "Cenouras"
+},
+{
+"author": "jules",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/stone-soup/13000458644",
+"turn": 0.0,
+"id": 202,
+"key": "validation/2b1204f0619ca781",
+"file": "eggplant-9ca781.webp",
+"dish_en": "Eggplant",
+"dish_pt": "Berinjela"
+},
+{
+"author": "Jennie Robinson Faber",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jenniewoo/5959216407",
+"turn": 0.0,
+"id": 203,
+"key": "test/daa580de8253987c",
+"file": "zucchini-53987c.webp",
+"dish_en": "Zucchini",
+"dish_pt": "Abobrinha"
+},
+{
+"author": "Rafel Sansó Monserrat",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/therender/16094777764",
+"turn": 0.0,
+"id": 204,
+"key": "test/94e1c3c7b92f801d",
+"file": "mushrooms-2f801d.webp",
+"dish_en": "Mushrooms",
+"dish_pt": "Cogumelos"
+},
+{
+"author": "savagecats",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/savagecats/19424992669",
+"turn": 0.0,
+"id": 205,
+"key": "test/3c5f7e49f6f3df9f",
+"file": "corn-f3df9f.webp",
+"dish_en": "Corn",
+"dish_pt": "Milho"
+},
+{
+"author": "Stiefen Schlingen",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/48819629@N02/4550474708/",
+"turn": 0.0,
+"id": 206,
+"key": "validation/f41bc46dbe16478d",
+"file": "tomatoes-16478d.webp",
+"dish_en": "Tomatoes",
+"dish_pt": "Tomates"
+},
+{
+"author": "Xinzi Rao",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/singzy/5849198413",
+"turn": 0.0,
+"id": 207,
+"key": "test/a99e043160493ea8",
+"file": "cooked-greens-493ea8.webp",
+"dish_en": "Cooked greens",
+"dish_pt": "Couve refogada"
+},
+{
+"author": "cookbookman17",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/cookbookman/6175756923",
+"turn": 0.0,
+"id": 208,
+"key": "train/06d8e93326ee168b",
+"file": "green-salad-ee168b.webp",
+"dish_en": "Green salad",
+"dish_pt": "Salada verde"
+},
+{
+"author": "Nathan",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/gemsling/291404236",
+"turn": 0.0,
+"id": 209,
+"key": "validation/099570f1481ad914",
+"file": "green-salad-1ad914.webp",
+"dish_en": "Green salad",
+"dish_pt": "Salada verde"
+},
+{
+"author": "the great 8",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/great8/7192756790",
+"turn": 0.0,
+"id": 210,
+"key": "test/d90c9f25fd95c435",
+"file": "green-salad-95c435.webp",
+"dish_en": "Green salad",
+"dish_pt": "Salada verde"
+},
+{
+"author": "Health Gauge",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/healthgauge/8166462233",
+"turn": 0.0,
+"id": 211,
+"key": "test/a861a5dfbd509e42",
+"file": "sandwich-509e42.webp",
+"dish_en": "Sandwich",
+"dish_pt": "Sanduíche"
+},
+{
+"author": "Katherine Lim",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ultrakml/7855532294",
+"turn": 0.0,
+"id": 212,
+"key": "test/d131f49d919a22d7",
+"file": "sandwich-9a22d7.webp",
+"dish_en": "Sandwich",
+"dish_pt": "Sanduíche"
+},
+{
+"author": "poolie",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/poolie/2699716960",
+"turn": 0.0,
+"id": 213,
+"key": "test/63d868f5d1ee0437",
+"file": "wrap-ee0437.webp",
+"dish_en": "Wrap",
+"dish_pt": "Wrap"
+},
+{
+"author": "tomatoes and friends",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/tomatoesandfriends/14389555830",
+"turn": 0.0,
+"id": 214,
+"key": "test/8f0c161a66867beb",
+"file": "wrap-867beb.webp",
+"dish_en": "Wrap",
+"dish_pt": "Wrap"
+},
+{
+"author": "Brian Chow",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/free-stuff/20272030271",
+"turn": 0.0,
+"id": 215,
+"key": "test/60e7e837158ce736",
+"file": "rice-8ce736.webp",
+"dish_en": "Rice",
+"dish_pt": "Arroz"
+},
+{
+"author": "taylorandayumi",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/taylorandayumi/2889773717",
+"turn": 0.0,
+"id": 216,
+"key": "validation/9632e47fef7922f6",
+"file": "rice-7922f6.webp",
+"dish_en": "Rice",
+"dish_pt": "Arroz"
+},
+{
+"author": "museinthecity",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/49651178@N00/2120335172",
+"turn": 0.0,
+"id": 217,
+"key": "test/2ac5cdd2ae73083b",
+"file": "noodles-73083b.webp",
+"dish_en": "Noodles",
+"dish_pt": "Macarrão oriental"
+},
+{
+"author": "Shubert Ciencia",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bigberto/2136362853",
+"turn": 0.0,
+"id": 218,
+"key": "test/ccd8b48622ca52c8",
+"file": "noodles-ca52c8.webp",
+"dish_en": "Noodles",
+"dish_pt": "Macarrão oriental"
+},
+{
+"author": "The Integer Club",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/integer_club/5465101420",
+"turn": 0.0,
+"id": 219,
+"key": "test/59941dd00b6c60f9",
+"file": "banana-bread-6c60f9.webp",
+"dish_en": "Banana bread",
+"dish_pt": "Pão de banana"
+},
+{
+"author": "luisito.moon",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/56827593@N07/16252803184",
+"turn": 0.0,
+"id": 220,
+"key": "train/000323390354c939",
+"file": "cornbread-54c939.webp",
+"dish_en": "Cornbread",
+"dish_pt": "Pão de milho"
+},
+{
+"author": "rusvaplauke",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/rusvaplauke/1241256534",
+"turn": 0.0,
+"id": 221,
+"key": "test/f25ae9dde5a5c148",
+"file": "muffins-a5c148.webp",
+"dish_en": "Muffins",
+"dish_pt": "Muffins"
+},
+{
+"author": "Steve Johnson",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/artbystevejohnson/5202256142",
+"turn": 0.0,
+"id": 222,
+"key": "train/00401d95808c459a",
+"file": "muffins-8c459a.webp",
+"dish_en": "Muffins",
+"dish_pt": "Muffins"
+},
+{
+"author": "Annie Mole",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/anniemole/7526202680",
+"turn": 0.0,
+"id": 223,
+"key": "test/4ba0d4a04f4a7e0e",
+"file": "scones-4a7e0e.webp",
+"dish_en": "Scones",
+"dish_pt": "Scones"
+},
+{
+"author": "Linda Hartley",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/lindah/17757923596",
+"turn": 0.0,
+"id": 224,
+"key": "test/8ab6e0dccaeed2ea",
+"file": "bread-eed2ea.webp",
+"dish_en": "Bread",
+"dish_pt": "Pão"
+},
+{
+"author": "dpotera",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/e_calamar/5412326185",
+"turn": 0.0,
+"id": 225,
+"key": "test/2d527bef106f00bc",
+"file": "bread-6f00bc.webp",
+"dish_en": "Bread",
+"dish_pt": "Pão"
+},
+{
+"author": "LisÊckart",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/85118314@N07/7882515644/",
+"turn": 0.0,
+"id": 226,
+"key": "validation/7db5db2dd2d1850d",
+"file": "yogurt-with-fruit-d1850d.webp",
+"dish_en": "Yogurt with fruit",
+"dish_pt": "Iogurte com frutas"
+},
+{
+"author": "Rachel  Tayse",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/11921146@N03/4405791985",
+"turn": 0.0,
+"id": 227,
+"key": "test/05aa63d0810e2ec9",
+"file": "granola-bars-0e2ec9.webp",
+"dish_en": "Granola bars",
+"dish_pt": "Barrinhas de cereal"
+},
+{
+"author": "Alex Bellink",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/zbellink/6551092923",
+"turn": 0.0,
+"id": 228,
+"key": "validation/89f62f42e24f73a9",
+"file": "cookies-4f73a9.webp",
+"dish_en": "Cookies",
+"dish_pt": "Biscoitos"
+},
+{
+"author": "demi",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/vaionnoth/8289128862",
+"turn": 0.0,
+"id": 229,
+"key": "test/39895508c4a05174",
+"file": "brownies-a05174.webp",
+"dish_en": "Brownies",
+"dish_pt": "Brownies"
+},
+{
+"author": "くーさん",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/71738064@N00/6000911143",
+"turn": 0.0,
+"id": 230,
+"key": "test/878512abf088aa0e",
+"file": "cheesecake-88aa0e.webp",
+"dish_en": "Cheesecake",
+"dish_pt": "Cheesecake"
+},
+{
+"author": "Heather",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/verybadlady/2429079068",
+"turn": 0.0,
+"id": 231,
+"key": "test/80e01c565f092cda",
+"file": "cheesecake-092cda.webp",
+"dish_en": "Cheesecake",
+"dish_pt": "Cheesecake"
+},
+{
+"author": "Didriks",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/dinnerseries/7582922714",
+"turn": 0.0,
+"id": 232,
+"key": "train/0001f65de725a864",
+"file": "pudding-25a864.webp",
+"dish_en": "Pudding",
+"dish_pt": "Pudim"
+},
+{
+"author": "Salvatore D&#x27;Alia",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/saldalia/8253455978",
+"turn": 0.0,
+"id": 233,
+"key": "test/88c9fe2cf01523f8",
+"file": "cake-1523f8.webp",
+"dish_en": "Cake",
+"dish_pt": "Bolo"
+},
+{
+"author": "Samuel Cockman",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/samcockman/5494589833",
+"turn": 0.0,
+"id": 234,
+"key": "test/dc85ae90d3aa47c1",
+"file": "cake-aa47c1.webp",
+"dish_en": "Cake",
+"dish_pt": "Bolo"
+},
+{
+"author": "Ryan",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ryanready/6557175433",
+"turn": 0.0,
+"id": 235,
+"key": "test/17e22719b3479ef0",
+"file": "fruit-crisp-479ef0.webp",
+"dish_en": "Fruit crisp",
+"dish_pt": "Torta de frutas"
+},
+{
+"author": "Jennifer Murawski",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jmurawski/347639117",
+"turn": 0.0,
+"id": 236,
+"key": "validation/851baf2930fc04b8",
+"file": "sorbet-fc04b8.webp",
+"dish_en": "Sorbet",
+"dish_pt": "Sorbet"
+},
+{
+"author": "Sonny Abesamis",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/enerva/8364999239",
+"turn": 0.0,
+"id": 237,
+"key": "validation/77054bff912f91ae",
+"file": "sorbet-2f91ae.webp",
+"dish_en": "Sorbet",
+"dish_pt": "Sorbet"
+},
+{
+"author": "David Wagner",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/praxinoscope/5697519394",
+"turn": 0.0,
+"id": 238,
+"key": "test/78ebb106032fd2c3",
+"file": "popcorn-2fd2c3.webp",
+"dish_en": "Popcorn",
+"dish_pt": "Pipoca"
+},
+{
+"author": "Anders Sandberg",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/arenamontanus/2103003911",
+"turn": 0.0,
+"id": 239,
+"key": "test/79836242a54dccf0",
+"file": "nuts-4dccf0.webp",
+"dish_en": "Nuts",
+"dish_pt": "Castanhas"
+},
+{
+"author": "Stephanie",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/sbogdanich/15922536071",
+"turn": 0.0,
+"id": 240,
+"key": "test/28421ba3c0bfe66a",
+"file": "dip-bfe66a.webp",
+"dish_en": "Dip",
+"dish_pt": "Pastinha"
+},
+{
+"author": "Edinburgh Blog",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/theedinburghblog/159855062",
+"turn": 0.0,
+"id": 241,
+"key": "test/231770820ef571db",
+"file": "dip-f571db.webp",
+"dish_en": "Dip",
+"dish_pt": "Pastinha"
+},
+{
+"author": "Joanna Slodownik",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/greensmoothies/8271124318",
+"turn": 0.0,
+"id": 242,
+"key": "train/f387561bfd6c2655",
+"file": "salad-dressing-6c2655.webp",
+"dish_en": "Salad dressing",
+"dish_pt": "Molho de salada"
+},
+{
+"author": "Ryan Snyder",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ryansnyder/7027150843",
+"turn": 0.0,
+"id": 243,
+"key": "test/91127961acb4335b",
+"file": "sauce-b4335b.webp",
+"dish_en": "Sauce",
+"dish_pt": "Molho"
+},
+{
+"author": "Clemson",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/clemson/334888761/",
+"turn": 0.0,
+"id": 244,
+"key": "validation/d0f11f4e96474d29",
+"file": "eggs-474d29.webp",
+"dish_en": "Eggs",
+"dish_pt": "Ovos"
+},
+{
+"author": "with wind",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/withwind/14779959371",
+"turn": 0.0,
+"id": 245,
+"key": "validation/37aa4955abe6f603",
+"file": "eggs-e6f603.webp",
+"dish_en": "Eggs",
+"dish_pt": "Ovos"
+},
+{
+"author": "Jornny Liu",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/for3w/356946476",
+"turn": 0.0,
+"id": 246,
+"key": "test/82add6de271eede8",
+"file": "beef-stew-1eede8.webp",
+"dish_en": "Beef stew",
+"dish_pt": "Carne ensopada"
+},
+{
+"author": "Luke Gilliam",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/58897284@N08/5607983449",
+"turn": 0.0,
+"id": 247,
+"key": "test/2fa45b8b48304374",
+"file": "cheese-304374.webp",
+"dish_en": "Cheese",
+"dish_pt": "Queijo"
+},
+{
+"author": "Your Mildura",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/yourmildura/11702723033",
+"turn": 0.0,
+"id": 248,
+"key": "train/00c157c077b0a3cf",
+"file": "fruit-b0a3cf.webp",
+"dish_en": "Fruit",
+"dish_pt": "Frutas"
+},
+{
+"author": "Zachary Voase",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/zacharyvoase/7589155806",
+"turn": 0.0,
+"id": 249,
+"key": "test/7781992110fc5e0f",
+"file": "sausages-fc5e0f.webp",
+"dish_en": "Sausages",
+"dish_pt": "Linguiça"
+},
+{
+"author": "Elsie Hui",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/elsiehui/15452034117",
+"turn": 0.0,
+"id": 250,
+"key": "train/00842f56a79554c3",
+"file": "casserole-9554c3.webp",
+"dish_en": "Casserole",
+"dish_pt": "Assado de forno"
+},
+{
+"author": "elif ayse",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/elifayse/103579568",
+"turn": 0.0,
+"id": 251,
+"key": "train/0181d6fd195ba33f",
+"file": "home-cooked-meal-5ba33f.webp",
+"dish_en": "Home-cooked meal",
+"dish_pt": "Prato caseiro"
+},
+{
+"author": "Francisco Antunes",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/vilavelosa/4237721025",
+"turn": 0.0,
+"id": 252,
+"key": "test/825d40772f876ba3",
+"file": "sfihas-876ba3.webp",
+"dish_en": "Sfihas",
+"dish_pt": "Esfihas"
+},
+{
+"author": "Bekir Boşnak",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bekirbosnak/6707425515",
+"turn": 0.0,
+"id": 253,
+"key": "test/8a6290c24aa56214",
+"file": "lahmacun-a56214.webp",
+"dish_en": "Lahmacun",
+"dish_pt": "Lahmacun"
+},
+{
+"author": "Gilson Higashi",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/gilsh/11571382274",
+"turn": 0.0,
+"id": 254,
+"key": "test/bd7e40141a798e94",
+"file": "churrasco-798e94.webp",
+"dish_en": "Churrasco",
+"dish_pt": "Churrasco"
+},
+{
+"author": "mpellegr",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/niputaidea/9120962431",
+"turn": 0.0,
+"id": 255,
+"key": "test/2aa169346113ac0f",
+"file": "churrasco-13ac0f.webp",
+"dish_en": "Churrasco",
+"dish_pt": "Churrasco"
+},
+{
+"author": "jeffreyw",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jeffreyww/4998736835",
+"turn": 0.0,
+"id": 256,
+"key": "test/a967fd0afe665cf8",
+"file": "pita-bread-665cf8.webp",
+"dish_en": "Pita bread",
+"dish_pt": "Pão sírio"
+},
+{
+"author": "Brenna",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/brenbot/6251336334",
+"turn": 0.0,
+"id": 257,
+"key": "test/8e4b4c195f4b0c25",
+"file": "tortillas-4b0c25.webp",
+"dish_en": "Tortillas",
+"dish_pt": "Tortilhas"
+},
+{
+"author": "Krista",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/scaredykat/241144159",
+"turn": 0.0,
+"id": 258,
+"key": "test/8b3858e9a6813e5f",
+"file": "tortillas-813e5f.webp",
+"dish_en": "Tortillas",
+"dish_pt": "Tortilhas"
+},
+{
+"author": "cbertel",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/cbertel/2843655865",
+"turn": 0.0,
+"id": 259,
+"key": "test/4ecd85a37f97c6b2",
+"file": "tortillas-97c6b2.webp",
+"dish_en": "Tortillas",
+"dish_pt": "Tortilhas"
+},
+{
+"author": "Annabelle Orozco",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/annabelleorozco/8731809075",
+"turn": 0.0,
+"id": 260,
+"key": "test/a4ee37eb653039af",
+"file": "cold-cuts-3039af.webp",
+"dish_en": "Cold cuts",
+"dish_pt": "Frios fatiados"
+},
+{
+"author": "ilovebutter",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jdickert/1803556045",
+"turn": 0.0,
+"id": 261,
+"key": "test/9ba63b02506fca75",
+"file": "cold-cuts-6fca75.webp",
+"dish_en": "Cold cuts",
+"dish_pt": "Frios fatiados"
+},
+{
+"author": "Ecotrust",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ecotrust/8642284884",
+"turn": 0.0,
+"id": 262,
+"key": "test/2b3942ec39ea728e",
+"file": "pate-ea728e.webp",
+"dish_en": "Pâté",
+"dish_pt": "Patê"
+},
+{
+"author": "USAG- Humphreys",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/usaghumphreys/6381528293",
+"turn": 0.0,
+"id": 263,
+"key": "train/2cb325cab488a806",
+"file": "sukiyaki-88a806.webp",
+"dish_en": "Sukiyaki",
+"dish_pt": "Sukiyaki"
+},
+{
+"author": "Hajime NAKANO",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jetalone/1717364749",
+"turn": 0.0,
+"id": 264,
+"key": "train/806ce4c2c9cd423a",
+"file": "korean-barbecue-cd423a.webp",
+"dish_en": "Korean barbecue",
+"dish_pt": "Churrasco coreano"
+},
+{
+"author": "Bev Sykes",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/basykes/7185548154",
+"turn": 0.0,
+"id": 265,
+"key": "train/3fc911693cc76489",
+"file": "feijoada-c76489.webp",
+"dish_en": "Feijoada",
+"dish_pt": "Feijoada"
+},
+{
+"author": "PortoBay Hotels &amp; Resorts",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/portobaytrade/15472161919",
+"turn": 0.0,
+"id": 266,
+"key": "train/962dd292860f0c00",
+"file": "feijoada-0f0c00.webp",
+"dish_en": "Feijoada",
+"dish_pt": "Feijoada"
+},
+{
+"author": "lix -",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/szipiszopi/14785817523",
+"turn": 0.0,
+"id": 267,
+"key": "train/aff8e41b0729048e",
+"file": "borscht-29048e.webp",
+"dish_en": "Borscht",
+"dish_pt": "Borscht"
+},
+{
+"author": "lns1122",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/minijoegreen/8491358016",
+"turn": 0.0,
+"id": 268,
+"key": "train/85ad88c7018d908d",
+"file": "borscht-8d908d.webp",
+"dish_en": "Borscht",
+"dish_pt": "Borscht"
+},
+{
+"author": "Katherine Lim",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/ultrakml/8647412773",
+"turn": 0.0,
+"id": 269,
+"key": "test/e8bba08e0820854c",
+"file": "shakshuka-20854c.webp",
+"dish_en": "Shakshuka",
+"dish_pt": "Shakshuka"
+},
+{
+"author": "Ali from Riyadh : )",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/rainsong/7186175255",
+"turn": 0.0,
+"id": 270,
+"key": "train/9ae5bc79bffb943e",
+"file": "mandi-fb943e.webp",
+"dish_en": "Mandi",
+"dish_pt": "Mandi (arroz com frango)"
+},
+{
+"author": "Reynosa Blogs",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/bloggers/15673167646",
+"turn": 0.0,
+"id": 271,
+"key": "test/f4e9878ba3ed7fc5",
+"file": "biryani-ed7fc5.webp",
+"dish_en": "Biryani",
+"dish_pt": "Biryani"
+},
+{
+"author": "Rusty Clark - On the Air M-F 8am-noon",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/rusty_clark/20236827906",
+"turn": 0.0,
+"id": 272,
+"key": "test/000e922afca093bd",
+"file": "biryani-a093bd.webp",
+"dish_en": "Biryani",
+"dish_pt": "Biryani"
+},
+{
+"author": "Jacob Sunol",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jasuca/4037797417",
+"turn": 0.0,
+"id": 273,
+"key": "validation/9e2d422d39ec9573",
+"file": "spanish-omelette-ec9573.webp",
+"dish_en": "Spanish omelette",
+"dish_pt": "Tortilha espanhola"
+},
+{
+"author": "Jan Bommes",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/arcanum75/8216452455",
+"turn": 0.0,
+"id": 274,
+"key": "train/95f6b161cf181f1f",
+"file": "gazpacho-181f1f.webp",
+"dish_en": "Gazpacho",
+"dish_pt": "Gaspacho"
+},
+{
+"author": "EvelynGiggles",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/evelynishere/2840297823",
+"turn": 0.0,
+"id": 275,
+"key": "train/02096b2fcc3b9869",
+"file": "syrniki-3b9869.webp",
+"dish_en": "Syrniki",
+"dish_pt": "Syrniki (panquecas de ricota)"
+},
+{
+"author": "Two Helmets Cooking",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/34338566@N08/3189698720",
+"turn": 0.0,
+"id": 276,
+"key": "test/701be110f39253c6",
+"file": "cheese-bread-9253c6.webp",
+"dish_en": "Cheese bread",
+"dish_pt": "Pão de queijo"
+},
+{
+"author": "Roland Tanglao",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/roland/3476899008/",
+"turn": 0.0,
+"id": 277,
+"key": "train/003640409fa9783a",
+"file": "cheese-bread-a9783a.webp",
+"dish_en": "Cheese bread",
+"dish_pt": "Pão de queijo"
+},
+{
+"author": "Mark",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/eggrole/5385953622/in/photolist-9cWqnm-cVkNDL-42PFxB-996gq7-8jZcAe-6RsQ25-e97KWh-6esxGx-e9bETu-e97L1w-ebV9tq-ebV9yJ-e97KZ5-7ZMegw-a8zxxV-bMVr8r-8YecRd-5x8gh6-95K9FD-5FzQon-e8nSDP-9sVFcj-e9oCxZ-e9bDNq-e939tn-ebP5cV-9BcDX7-ebV9wf-e96yyZ-ebPu6P-e9cmLo-cVkNLA-e961k2-e92YNc-c67Xwm-5pV8zZ-s7CjbV-5FzQUZ-4VPU2w-2gcmYE-diPbUB-aFUqoD-cNhE67-dUWGeZ-e6yLRz-dFQgmK-7qeEyj-rQ6c6s-rQ6bLE-rNmCsF",
+"turn": 0.0,
+"id": 278,
+"key": "test/6c99bdd3b87a0ba4",
+"file": "chocolate-truffles-7a0ba4.webp",
+"dish_en": "Chocolate truffles",
+"dish_pt": "Brigadeiro e trufas"
+},
+{
+"author": "Wen Tong Neo",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/wentongg/2791433119",
+"turn": 0.0,
+"id": 279,
+"key": "validation/0ab7e9447e130e75",
+"file": "dulce-de-leche-130e75.webp",
+"dish_en": "Dulce de leche",
+"dish_pt": "Doce de leite"
+},
+{
+"author": "Joy",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/joyosity/14810718604",
+"turn": 0.0,
+"id": 280,
+"key": "train/1e61567cb26ed593",
+"file": "fudge-6ed593.webp",
+"dish_en": "Fudge",
+"dish_pt": "Doce em cubos"
+},
+{
+"author": "ella",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/cookylida/3758682596",
+"turn": 0.0,
+"id": 281,
+"key": "test/00813d1919deffd2",
+"file": "chocolate-mousse-deffd2.webp",
+"dish_en": "Chocolate mousse",
+"dish_pt": "Mousse de chocolate"
+},
+{
+"author": "Kimberly Vardeman",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/kimberlykv/3783102750",
+"turn": 0.0,
+"id": 282,
+"key": "test/9ffc381434e72178",
+"file": "panna-cotta-e72178.webp",
+"dish_en": "Panna cotta",
+"dish_pt": "Panna cotta"
+},
+{
+"author": "Pille",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/naminami/2495589342",
+"turn": 0.0,
+"id": 283,
+"key": "test/91dc1d1c12837e74",
+"file": "panna-cotta-837e74.webp",
+"dish_en": "Panna cotta",
+"dish_pt": "Panna cotta"
+},
+{
+"author": "Jellaluna",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/90859240@N00/5784934638",
+"turn": 0.0,
+"id": 284,
+"key": "train/57f6fd80334c50c6",
+"file": "rice-pudding-4c50c6.webp",
+"dish_en": "Rice pudding",
+"dish_pt": "Arroz-doce"
+},
+{
+"author": "Kimberly Vardeman",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/kimberlykv/2858139997",
+"turn": 0.0,
+"id": 285,
+"key": "test/0fb9565496fabe4e",
+"file": "rice-pudding-fabe4e.webp",
+"dish_en": "Rice pudding",
+"dish_pt": "Arroz-doce"
+},
+{
+"author": "Jirka Matousek",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/jirka_matousek/10266718513",
+"turn": 0.0,
+"id": 286,
+"key": "test/0063aa6e11e3c81d",
+"file": "flan-e3c81d.webp",
+"dish_en": "Flan",
+"dish_pt": "Pudim de leite"
+},
+{
+"author": "Steven Depolo",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/stevendepolo/16612124152",
+"turn": 0.0,
+"id": 287,
+"key": "train/516c03f23af74c58",
+"file": "flan-f74c58.webp",
+"dish_en": "Flan",
+"dish_pt": "Pudim de leite"
+},
+{
+"author": "~crystalina~",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/crystalina/3942841",
+"turn": 0.0,
+"id": 288,
+"key": "validation/02f799c1a430907e",
+"file": "ice-cream-30907e.webp",
+"dish_en": "Ice cream",
+"dish_pt": "Sorvete"
+},
+{
+"author": "Arnold Gatilao",
+"license": "CC BY 2.0",
+"license_url": "https://creativecommons.org/licenses/by/2.0/",
+"page": "https://www.flickr.com/photos/arndog/21130511153",
+"turn": 0.0,
+"id": 289,
+"key": "train/273c27823d47fde8",
+"file": "ice-cream-47fde8.webp",
+"dish_en": "Ice cream",
+"dish_pt": "Sorvete"
+}
+],
+"dishes": [
+[
+"\\b(?:sukiyaki)\\b",
+"Sukiyaki",
+[
+263
+]
+],
+[
+"\\b(?:korean (?:bbq|barbecue)|samgyeopsal|galbi|kalbi|dak ?galbi)\\b",
+"Korean barbecue",
+[
+264
+]
+],
+[
+"\\b(?:feijoada)\\b",
+"Feijoada",
+[
+265,
+266
+]
+],
+[
+"\\b(?:borscht?)\\b",
+"Borscht",
+[
+267,
+268
+]
+],
+[
+"\\b(?:shakshuka)\\b",
+"Shakshuka",
+[
+269
+]
+],
+[
+"\\b(?:mandi|kabsa|kabseh|machboos|majboos|maqluba|zurbian)\\b",
+"Mandi",
+[
+270
+]
+],
+[
+"\\b(?:biryani|biriyani|briyani)\\b",
+"Biryani",
+[
+271,
+272
+]
+],
+[
+"\\b(?:spanish (?:potato )?(?:omelett?e|tortilla)|tortilla de patatas?|tortilla espanola)\\b",
+"Spanish omelette",
+[
+273
+]
+],
+[
+"\\b(?:gazpacho)\\b",
+"Gazpacho",
+[
+274
+]
+],
+[
+"\\b(?:syrniki|cottage cheese pancakes?|curd cheese pancakes?)\\b",
+"Syrniki",
+[
+275
+]
+],
+[
+"\\b(?:pao de queijo|cheese breads?|cheese puffs?|cheese balls?|gougeres?)\\b",
+"Cheese bread",
+[
+276,
+277
+]
+],
+[
+"\\b(?:brigadeiros?|chocolate truffles?|truffles|rum balls?|energy (?:balls?|bites?)|protein balls?|bourbon balls?)\\b",
+"Chocolate truffles",
+[
+278
+]
+],
+[
+"\\b(?:dulce de leche|doce de leite|milk caramel)\\b",
+"Dulce de leche",
+[
+279
+]
+],
+[
+"\\b(?:pacocas?|pacoquinhas?|fudge|peanut candy)\\b",
+"Fudge",
+[
+280
+]
+],
+[
+"\\b(?:chocolate mousse)\\b",
+"Chocolate mousse",
+[
+281
+]
+],
+[
+"\\b(?:panna ?cotta)\\b",
+"Panna cotta",
+[
+282,
+283
+]
+],
+[
+"\\b(?:rice pudding|arroz con leche|kheer)\\b",
+"Rice pudding",
+[
+284,
+285
+]
+],
+[
+"\\b(?:flans?|creme caramel|caramel custard)\\b",
+"Flan",
+[
+286,
+287
+]
+],
+[
+"\\b(?:ice[- ]?creams?|frozen yogh?urt|gelato)\\b",
+"Ice cream",
+[
+288,
+289
+]
+],
+[
+"\\b(?:e?sfihas?|sfeeha|fatayer)\\b",
+"Sfihas",
+[
+252
+]
+],
+[
+"\\b(?:lahmacun|lahmajoun|turkish pizza)\\b",
+"Lahmacun",
+[
+253
+]
+],
+[
+"\\b(?:churrasco|brazilian barbecue|picanha|asado|parrillada|grilled tri-tip)\\b",
+"Churrasco",
+[
+254,
+255
+]
+],
+[
+"\\b(?:pita breads?|(?:homemade|wheat|white) pitas?)\\b",
+"Pita bread",
+[
+256
+]
+],
+[
+"\\b(?:(?:corn|flour|wheat|homemade|protein) tortillas?)\\b",
+"Tortillas",
+[
+257,
+258,
+259
+]
+],
+[
+"\\b(?:charcuterie|cold cuts|bresaola|salami|pastrami)\\b",
+"Cold cuts",
+[
+260,
+261
+]
+],
+[
+"\\b(?:terrine|p[aâ]t[eé])\\b",
+"Pâté",
+[
+262
+]
+],
+[
+"\\b(?:moqueca)\\b",
+"Moqueca",
+[
+1
+]
+],
+[
+"\\b(?:stroganoff)\\b",
+"Beef stroganoff",
+[
+2
+]
+],
+[
+"\\b(?:goulash)\\b",
+"Goulash",
+[
+3
+]
+],
+[
+"\\b(?:pierogi)\\b",
+"Pierogi",
+[
+4
+]
+],
+[
+"\\b(?:haggis)\\b",
+"Haggis",
+[
+5
+]
+],
+[
+"\\b(?:shepherd'?s pie|cottage pie)\\b",
+"Shepherd's pie",
+[
+6
+]
+],
+[
+"\\b(?:pot pie)\\b",
+"Pot pie",
+[
+7
+]
+],
+[
+"\\b(?:irish stew)\\b",
+"Irish stew",
+[
+8
+]
+],
+[
+"\\b(?:gumbo)\\b",
+"Gumbo",
+[
+9
+]
+],
+[
+"\\b(?:jambalaya)\\b",
+"Jambalaya",
+[
+10
+]
+],
+[
+"\\b(?:etouffee)\\b",
+"Étouffée",
+[
+11
+]
+],
+[
+"\\b(?:paella)\\b",
+"Paella",
+[
+12
+]
+],
+[
+"\\b(?:ratatouille)\\b",
+"Ratatouille",
+[
+13
+]
+],
+[
+"\\b(?:coq au vin)\\b",
+"Coq au vin",
+[
+14
+]
+],
+[
+"\\b(?:bourguignon)\\b",
+"Beef bourguignon",
+[
+15
+]
+],
+[
+"\\b(?:cassoulet)\\b",
+"Cassoulet",
+[
+16
+]
+],
+[
+"\\b(?:bouillabaisse|cioppino)\\b",
+"Fish stew",
+[
+17
+]
+],
+[
+"\\b(?:quiche)\\b",
+"Quiche",
+[
+18
+]
+],
+[
+"\\b(?:souffle)\\b",
+"Soufflé",
+[
+19
+]
+],
+[
+"\\b(?:frittata)\\b",
+"Frittata",
+[
+20
+]
+],
+[
+"\\b(?:omelett?e?s?)\\b",
+"Omelette",
+[
+21
+]
+],
+[
+"\\b(?:scrambled)\\b",
+"Scrambled eggs",
+[
+22
+]
+],
+[
+"\\b(?:deviled eggs?)\\b",
+"Deviled eggs",
+[
+23
+]
+],
+[
+"\\b(?:poached eggs?|eggs benedict)\\b",
+"Poached eggs",
+[
+24
+]
+],
+[
+"\\b(?:pancakes?|flapjacks?)\\b",
+"Pancakes",
+[
+25
+]
+],
+[
+"\\b(?:waffles?)\\b",
+"Waffles",
+[
+26
+]
+],
+[
+"\\b(?:french toast)\\b",
+"French toast",
+[
+27
+]
+],
+[
+"\\b(?:crepes?|blintz\\w*)\\b",
+"Crêpes",
+[
+28
+]
+],
+[
+"\\b(?:granola|muesli)\\b",
+"Granola",
+[
+29
+]
+],
+[
+"\\b(?:smoothies?)\\b",
+"Smoothie",
+[
+30
+]
+],
+[
+"\\b(?:shakes?)\\b",
+"Protein shake",
+[
+31
+]
+],
+[
+"\\b(?:lemonade)\\b",
+"Lemonade",
+[
+32
+]
+],
+[
+"\\b(?:juice|punch)\\b",
+"Juice",
+[
+33
+]
+],
+[
+"\\b(?:coffee|latte)\\b",
+"Coffee",
+[
+34
+]
+],
+[
+"\\b(?:tea)\\b",
+"Tea",
+[
+35
+]
+],
+[
+"\\b(?:pad thai)\\b",
+"Pad thai",
+[
+36
+]
+],
+[
+"\\b(?:tom kha)\\b",
+"Tom kha gai",
+[
+37
+]
+],
+[
+"\\b(?:satay)\\b",
+"Satay",
+[
+38
+]
+],
+[
+"\\b(?:larb)\\b",
+"Larb",
+[
+39
+]
+],
+[
+"\\b(?:red curry|panang|massaman)\\b",
+"Thai red curry",
+[
+40
+]
+],
+[
+"\\b(?:pho\\b)\\b",
+"Pho",
+[
+41
+]
+],
+[
+"\\b(?:spring rolls?|summer rolls?)\\b",
+"Summer rolls",
+[
+42
+]
+],
+[
+"\\b(?:egg rolls?|lumpia)\\b",
+"Egg rolls",
+[
+43
+]
+],
+[
+"\\b(?:wontons?)\\b",
+"Wontons",
+[
+44
+]
+],
+[
+"\\b(?:dumplings?|potstickers?|gyoza)\\b",
+"Dumplings",
+[
+45
+]
+],
+[
+"\\b(?:kung pao)\\b",
+"Kung pao chicken",
+[
+46
+]
+],
+[
+"\\b(?:sweet (?:and|&|n'?) sour)\\b",
+"Sweet and sour",
+[
+47
+]
+],
+[
+"\\b(?:general tso|orange chicken)\\b",
+"General Tso's chicken",
+[
+48
+]
+],
+[
+"\\b(?:mapo)\\b",
+"Mapo tofu",
+[
+49
+]
+],
+[
+"\\b(?:chow mein|lo mein)\\b",
+"Chow mein",
+[
+50
+]
+],
+[
+"\\b(?:fried rice)\\b",
+"Fried rice",
+[
+51
+]
+],
+[
+"\\b(?:congee)\\b",
+"Congee",
+[
+52
+]
+],
+[
+"\\b(?:bok choy)\\b",
+"Bok choy",
+[
+53
+]
+],
+[
+"\\b(?:ramen)\\b",
+"Ramen",
+[
+54
+]
+],
+[
+"\\b(?:udon)\\b",
+"Udon",
+[
+55
+]
+],
+[
+"\\b(?:soba)\\b",
+"Soba noodles",
+[
+56
+]
+],
+[
+"\\b(?:sushi)\\b",
+"Sushi",
+[
+57
+]
+],
+[
+"\\b(?:teriyaki)\\b",
+"Teriyaki",
+[
+58
+]
+],
+[
+"\\b(?:yakitori)\\b",
+"Yakitori",
+[
+59
+]
+],
+[
+"\\b(?:bulgogi)\\b",
+"Bulgogi",
+[
+60
+]
+],
+[
+"\\b(?:bibimbap)\\b",
+"Bibimbap",
+[
+61
+]
+],
+[
+"\\b(?:kimchi)\\b",
+"Kimchi",
+[
+62
+]
+],
+[
+"\\b(?:tandoori)\\b",
+"Tandoori chicken",
+[
+63
+]
+],
+[
+"\\b(?:tikka)\\b",
+"Chicken tikka masala",
+[
+64
+]
+],
+[
+"\\b(?:butter chicken)\\b",
+"Butter chicken",
+[
+65
+]
+],
+[
+"\\b(?:biryani|pilaf|pulao|pilau)\\b",
+"Pilaf",
+[
+66
+]
+],
+[
+"\\b(?:dal\\b|dahl|daal)\\b",
+"Dal",
+[
+67
+]
+],
+[
+"\\b(?:saag|palak)\\b",
+"Saag paneer",
+[
+68
+]
+],
+[
+"\\b(?:chana)\\b",
+"Chana masala",
+[
+69
+]
+],
+[
+"\\b(?:curr(?:y|ied|ies))\\b",
+"Curry",
+[
+70
+]
+],
+[
+"\\b(?:couscous)\\b",
+"Couscous",
+[
+71
+]
+],
+[
+"\\b(?:tabb?ou\\w+)\\b",
+"Tabbouleh",
+[
+72
+]
+],
+[
+"\\b(?:hummus|houmous)\\b",
+"Hummus",
+[
+73
+]
+],
+[
+"\\b(?:falafel)\\b",
+"Falafel",
+[
+74
+]
+],
+[
+"\\b(?:kibbeh)\\b",
+"Kibbeh",
+[
+75
+]
+],
+[
+"\\b(?:souvlaki)\\b",
+"Souvlaki",
+[
+76
+]
+],
+[
+"\\b(?:moussaka)\\b",
+"Moussaka",
+[
+77
+]
+],
+[
+"\\b(?:spanakopita)\\b",
+"Spanakopita",
+[
+78
+]
+],
+[
+"\\b(?:greek salad)\\b",
+"Greek salad",
+[
+79
+]
+],
+[
+"\\b(?:ke?a?bab?s?|kebobs?|skewers?)\\b",
+"Kebabs",
+[
+80
+]
+],
+[
+"\\b(?:jollof)\\b",
+"Jollof rice",
+[
+81
+]
+],
+[
+"\\b(?:jerk)\\b",
+"Jerk chicken",
+[
+82
+]
+],
+[
+"\\b(?:enchiladas?)\\b",
+"Enchiladas",
+[
+83
+]
+],
+[
+"\\b(?:quesadillas?)\\b",
+"Quesadilla",
+[
+84
+]
+],
+[
+"\\b(?:fajitas?)\\b",
+"Fajitas",
+[
+85
+]
+],
+[
+"\\b(?:burritos?)\\b",
+"Burrito",
+[
+86
+]
+],
+[
+"\\b(?:fish tacos?)\\b",
+"Fish tacos",
+[
+87
+]
+],
+[
+"\\b(?:tacos?|tostadas?)\\b",
+"Tacos",
+[
+88
+]
+],
+[
+"\\b(?:nachos?)\\b",
+"Nachos",
+[
+89
+]
+],
+[
+"\\b(?:tortilla soup)\\b",
+"Tortilla soup",
+[
+90
+]
+],
+[
+"\\b(?:pozole|posole)\\b",
+"Pozole",
+[
+91
+]
+],
+[
+"\\b(?:guacamole|avocado dip)\\b",
+"Guacamole",
+[
+92
+]
+],
+[
+"\\b(?:pico de gallo|salsa)\\b",
+"Salsa",
+[
+93
+]
+],
+[
+"\\b(?:ceviche)\\b",
+"Ceviche",
+[
+94
+]
+],
+[
+"\\b(?:empanadas?)\\b",
+"Empanadas",
+[
+95
+]
+],
+[
+"\\b(?:chimichurri)\\b",
+"Chimichurri",
+[
+96
+]
+],
+[
+"\\b(?:chili)\\b",
+"Chili",
+[
+97
+]
+],
+[
+"\\b(?:lasagn[ae]s?)\\b",
+"Lasagna",
+[
+98
+]
+],
+[
+"\\b(?:ravioli|tortellini)\\b",
+"Ravioli",
+[
+99
+]
+],
+[
+"\\b(?:gnocchi)\\b",
+"Gnocchi",
+[
+100
+]
+],
+[
+"\\b(?:risotto)\\b",
+"Risotto",
+[
+101
+]
+],
+[
+"\\b(?:mac(?:aroni)? (?:and|&|n'?) cheese|macaroni)\\b",
+"Macaroni and cheese",
+[
+102
+]
+],
+[
+"\\b(?:pasta salad|orzo)\\b",
+"Pasta salad",
+[
+103
+]
+],
+[
+"\\b(?:carbonara|alfredo)\\b",
+"Fettuccine Alfredo",
+[
+104
+]
+],
+[
+"\\b(?:bolognese|meat sauce)\\b",
+"Spaghetti bolognese",
+[
+105
+]
+],
+[
+"\\b(?:stuffed shells|manicotti|cannelloni)\\b",
+"Cannelloni",
+[
+106
+]
+],
+[
+"\\b(?:ziti|baked pasta)\\b",
+"Baked pasta",
+[
+107
+]
+],
+[
+"\\b(?:pasta|penne|spaghetti|linguine|fettuccine|angel hair|rigatoni|rotini|farfalle|fusilli)\\b",
+"Pasta",
+[
+108,
+109,
+110
+]
+],
+[
+"\\b(?:pizzas?)\\b",
+"Pizza",
+[
+111,
+112
+]
+],
+[
+"\\b(?:caprese)\\b",
+"Caprese salad",
+[
+113
+]
+],
+[
+"\\b(?:bruschetta|crostini)\\b",
+"Bruschetta",
+[
+114
+]
+],
+[
+"\\b(?:parmigiana|parmesan chicken|chicken parm\\w*)\\b",
+"Chicken parmigiana",
+[
+115
+]
+],
+[
+"\\b(?:piccata|marsala|scall?opp?ini)\\b",
+"Chicken piccata",
+[
+116,
+117
+]
+],
+[
+"\\b(?:cordon bleu)\\b",
+"Cordon bleu",
+[
+118
+]
+],
+[
+"\\b(?:schnitzel)\\b",
+"Schnitzel",
+[
+119
+]
+],
+[
+"\\b(?:meatballs?|kofta|kofte|frikadeller)\\b",
+"Meatballs",
+[
+120,
+121
+]
+],
+[
+"\\b(?:meatloaf|meat loaf)\\b",
+"Meatloaf",
+[
+122
+]
+],
+[
+"\\b(?:sloppy joes?)\\b",
+"Sloppy joe",
+[
+123
+]
+],
+[
+"\\b(?:turkey burgers?|veg\\w* burgers?|bean burgers?)\\b",
+"Veggie burger",
+[
+124
+]
+],
+[
+"\\b(?:burgers?|hamburgers?)\\b",
+"Burger",
+[
+125,
+126
+]
+],
+[
+"\\b(?:pot roast|roast beef)\\b",
+"Pot roast",
+[
+127,
+128
+]
+],
+[
+"\\b(?:ribs)\\b",
+"Ribs",
+[
+129,
+130
+]
+],
+[
+"\\b(?:brisket)\\b",
+"Brisket",
+[
+131
+]
+],
+[
+"\\b(?:pulled (?:pork|chicken))\\b",
+"Pulled pork",
+[
+132
+]
+],
+[
+"\\b(?:steaks?|sirloin|flank|tenderloin of beef|beef tenderloin)\\b",
+"Steak",
+[
+133,
+134
+]
+],
+[
+"\\b(?:pork chops?)\\b",
+"Pork chops",
+[
+135
+]
+],
+[
+"\\b(?:pork|ham\\b)\\b",
+"Roast pork",
+[
+136
+]
+],
+[
+"\\b(?:lamb|mutton)\\b",
+"Roast lamb",
+[
+137
+]
+],
+[
+"\\b(?:duck|goose)\\b",
+"Roast duck",
+[
+138
+]
+],
+[
+"\\b(?:chicken salad)\\b",
+"Chicken salad",
+[
+139
+]
+],
+[
+"\\b(?:chicken wings?|wings)\\b",
+"Chicken wings",
+[
+140
+]
+],
+[
+"\\b(?:fried chicken|nuggets?|chicken (?:fingers|strips|tenders))\\b",
+"Crispy chicken",
+[
+141,
+142
+]
+],
+[
+"\\b(?:(?:roast|whole)\\w* chicken)\\b",
+"Roast chicken",
+[
+143,
+144
+]
+],
+[
+"\\b(?:stir[- ]?fr(?:y|ied))\\b",
+"Stir-fry",
+[
+145
+]
+],
+[
+"\\b(?:turkey)\\b",
+"Roast turkey",
+[
+146,
+147
+]
+],
+[
+"\\b(?:chicken)\\b",
+"Grilled chicken",
+[
+148,
+116,
+117,
+149
+]
+],
+[
+"\\b(?:tuna salad|nicoise)\\b",
+"Tuna salad",
+[
+150
+]
+],
+[
+"\\b(?:salmon)\\b",
+"Salmon",
+[
+151,
+152
+]
+],
+[
+"\\b(?:shrimp|prawns?|scampi)\\b",
+"Shrimp",
+[
+153,
+154,
+11,
+155
+]
+],
+[
+"\\b(?:scallops?)\\b",
+"Scallops",
+[
+156
+]
+],
+[
+"\\b(?:crab|lobster)\\b",
+"Crab cakes",
+[
+157
+]
+],
+[
+"\\b(?:clams?|mussels?|oysters?)\\b",
+"Mussels",
+[
+158
+]
+],
+[
+"\\b(?:chowder)\\b",
+"Chowder",
+[
+159,
+160
+]
+],
+[
+"\\b(?:squid|calamari|octopus)\\b",
+"Calamari",
+[
+161
+]
+],
+[
+"\\b(?:fish cakes?)\\b",
+"Fish cakes",
+[
+162
+]
+],
+[
+"\\b(?:sardines?|herring|mackerel|anchov\\w+)\\b",
+"Sardines",
+[
+163
+]
+],
+[
+"\\b(?:fish|cod|halibut|tilapia|trout|snapper|haddock|sole|flounder|catfish|sea bass|mahi[- ]?mahi|orange roughy|swordfish)\\b",
+"Baked fish",
+[
+164,
+165
+]
+],
+[
+"\\b(?:lentil soup)\\b",
+"Lentil soup",
+[
+67
+]
+],
+[
+"\\b(?:lentils?)\\b",
+"Lentils",
+[
+166
+]
+],
+[
+"\\b(?:split pea|pea soup)\\b",
+"Pea soup",
+[
+167
+]
+],
+[
+"\\b(?:black beans?)\\b",
+"Black beans",
+[
+168
+]
+],
+[
+"\\b(?:bean soup)\\b",
+"Bean soup",
+[
+169
+]
+],
+[
+"\\b(?:chickpeas?|garbanzo)\\b",
+"Chickpeas",
+[
+170
+]
+],
+[
+"\\b(?:green beans?)\\b",
+"Green beans",
+[
+171
+]
+],
+[
+"\\b(?:beans?)\\b",
+"Beans",
+[
+172
+]
+],
+[
+"\\b(?:tofu|tempeh|seitan)\\b",
+"Tofu",
+[
+173
+]
+],
+[
+"\\b(?:quinoa)\\b",
+"Quinoa salad",
+[
+174
+]
+],
+[
+"\\b(?:potato salad)\\b",
+"Potato salad",
+[
+175,
+176
+]
+],
+[
+"\\b(?:mashed potato\\w*|mashed)\\b",
+"Mashed potatoes",
+[
+177
+]
+],
+[
+"\\b(?:sweet potato\\w*|yams?)\\b",
+"Sweet potatoes",
+[
+178
+]
+],
+[
+"\\b(?:potato soup)\\b",
+"Potato soup",
+[
+179
+]
+],
+[
+"\\b(?:potato\\w*|hash browns?|fries)\\b",
+"Roast potatoes",
+[
+180,
+181
+]
+],
+[
+"\\b(?:tomato soup)\\b",
+"Tomato soup",
+[
+182,
+183
+]
+],
+[
+"\\b(?:mushroom soup)\\b",
+"Mushroom soup",
+[
+184
+]
+],
+[
+"\\b(?:(?:pumpkin|squash|carrot) soup)\\b",
+"Pumpkin soup",
+[
+185
+]
+],
+[
+"\\b(?:broccoli soup)\\b",
+"Broccoli soup",
+[
+186
+]
+],
+[
+"\\b(?:soups?|bisque)\\b",
+"Vegetable soup",
+[
+187,
+188
+]
+],
+[
+"\\b(?:stews?|ragout)\\b",
+"Stew",
+[
+189,
+190
+]
+],
+[
+"\\b(?:caesar)\\b",
+"Caesar salad",
+[
+191
+]
+],
+[
+"\\b(?:coleslaw|slaw)\\b",
+"Coleslaw",
+[
+192
+]
+],
+[
+"\\b(?:fruit salad)\\b",
+"Fruit salad",
+[
+193
+]
+],
+[
+"\\b(?:cucumber)\\b",
+"Cucumber salad",
+[
+194
+]
+],
+[
+"\\b(?:beets?)\\b",
+"Beet salad",
+[
+195
+]
+],
+[
+"\\b(?:spinach)\\b",
+"Spinach salad",
+[
+196
+]
+],
+[
+"\\b(?:broccoli)\\b",
+"Broccoli",
+[
+145
+]
+],
+[
+"\\b(?:cauliflower)\\b",
+"Cauliflower",
+[
+197
+]
+],
+[
+"\\b(?:asparagus)\\b",
+"Asparagus",
+[
+198
+]
+],
+[
+"\\b(?:brussels?)\\b",
+"Brussels sprouts",
+[
+199
+]
+],
+[
+"\\b(?:cabbage)\\b",
+"Cabbage",
+[
+200
+]
+],
+[
+"\\b(?:carrots?)\\b",
+"Carrots",
+[
+201
+]
+],
+[
+"\\b(?:eggplant|aubergine)\\b",
+"Eggplant",
+[
+202
+]
+],
+[
+"\\b(?:zucchini|courgette)\\b",
+"Zucchini",
+[
+203
+]
+],
+[
+"\\b(?:mushrooms?)\\b",
+"Mushrooms",
+[
+204
+]
+],
+[
+"\\b(?:corn)\\b",
+"Corn",
+[
+205
+]
+],
+[
+"\\b(?:tomato\\w*)\\b",
+"Tomatoes",
+[
+206
+]
+],
+[
+"\\b(?:kale|collards?|greens|chard)\\b",
+"Cooked greens",
+[
+207
+]
+],
+[
+"\\b(?:salads?)\\b",
+"Green salad",
+[
+208,
+209,
+210
+]
+],
+[
+"\\b(?:sandwich\\w*|subs?|panini)\\b",
+"Sandwich",
+[
+211,
+212
+]
+],
+[
+"\\b(?:wraps?|pitas?)\\b",
+"Wrap",
+[
+213,
+214
+]
+],
+[
+"\\b(?:rice)\\b",
+"Rice",
+[
+215,
+216
+]
+],
+[
+"\\b(?:noodles?)\\b",
+"Noodles",
+[
+217,
+218
+]
+],
+[
+"\\b(?:banana bread)\\b",
+"Banana bread",
+[
+219
+]
+],
+[
+"\\b(?:cornbread|corn bread)\\b",
+"Cornbread",
+[
+220
+]
+],
+[
+"\\b(?:muffins?)\\b",
+"Muffins",
+[
+221,
+222
+]
+],
+[
+"\\b(?:scones?|biscuits?)\\b",
+"Scones",
+[
+223
+]
+],
+[
+"\\b(?:breads?|rolls?|loaf)\\b",
+"Bread",
+[
+224,
+225
+]
+],
+[
+"\\b(?:yogh?urt|parfait)\\b",
+"Yogurt with fruit",
+[
+226
+]
+],
+[
+"\\b(?:energy b\\w+|granola bars?|protein bars?|bars?)\\b",
+"Granola bars",
+[
+227
+]
+],
+[
+"\\b(?:cookies?)\\b",
+"Cookies",
+[
+228
+]
+],
+[
+"\\b(?:brownies?)\\b",
+"Brownies",
+[
+229
+]
+],
+[
+"\\b(?:cheesecake)\\b",
+"Cheesecake",
+[
+230,
+231
+]
+],
+[
+"\\b(?:pudding|custard|mousse)\\b",
+"Pudding",
+[
+232
+]
+],
+[
+"\\b(?:cakes?|cupcakes?)\\b",
+"Cake",
+[
+233,
+234
+]
+],
+[
+"\\b(?:pies?|tarts?|cobbler|crisp)\\b",
+"Fruit crisp",
+[
+235
+]
+],
+[
+"\\b(?:ice cream|sorbet|popsicles?|sherbet)\\b",
+"Sorbet",
+[
+236,
+237
+]
+],
+[
+"\\b(?:popcorn)\\b",
+"Popcorn",
+[
+238
+]
+],
+[
+"\\b(?:nuts|almonds|trail mix)\\b",
+"Nuts",
+[
+239
+]
+],
+[
+"\\b(?:dips?|spreads?)\\b",
+"Dip",
+[
+240,
+241
+]
+],
+[
+"\\b(?:dressings?|vinaigrette)\\b",
+"Salad dressing",
+[
+242
+]
+],
+[
+"\\b(?:sauces?|gravy|relish|chutney)\\b",
+"Sauce",
+[
+243
+]
+],
+[
+"\\b(?:eggs?)\\b",
+"Eggs",
+[
+244,
+245
+]
+],
+[
+"\\b(?:beef|veal|venison)\\b",
+"Beef stew",
+[
+15,
+246
+]
+],
+[
+"\\b(?:cheese)\\b",
+"Cheese",
+[
+247
+]
+],
+[
+"\\b(?:fruit|berr\\w+|strawberr\\w+|mango|pineapple|melon|watermelon|peach\\w*|banana\\w*|orange)\\b",
+"Fruit",
+[
+248
+]
+],
+[
+"\\b(?:sausages?)\\b",
+"Sausages",
+[
+249
+]
+],
+[
+"\\b(?:casserole|bake)\\b",
+"Casserole",
+[
+250
+]
+],
+[
+"\\b(?:vegetables?|veggies?|veg)\\b",
+"Roasted vegetables",
+[
+181
+]
+],
+[
+".",
+"Home-cooked meal",
+[
+251
+]
+]
+]
+}

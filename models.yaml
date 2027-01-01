@@ -1,0 +1,80 @@
+# Which model does which job. Change models here; no code changes needed.
+#
+# A model is written "provider:model". Each role has a ladder of models:
+#   - writer answers every question, streaming. It is the one that decides the speed
+#   - planner runs only when the built-in rules find fewer than 3 recipes
+#   - verifier runs only when the question involves health or food safety
+# The first model that works is used; the next ones are a reserve.
+# Models whose API key is missing are skipped.
+
+providers:
+  offline: { kind: offline }          # rules, not an LLM. For CI and smoke tests.
+  ollama:
+    base_url: ${OLLAMA_BASE_URL:-http://localhost:11434/v1}
+    json_mode: true
+    params: { temperature: 0, seed: 7, max_tokens: 700, reasoning_effort: none }
+  huggingface:
+    base_url: https://router.huggingface.co/v1
+    api_key_env: HF_TOKEN
+    params: { temperature: 0, max_tokens: 2000 }
+  openai:
+    base_url: https://api.openai.com/v1
+    api_key_env: OPENAI_API_KEY
+    json_mode: true
+    params: { max_completion_tokens: 2000 }
+  anthropic:                          # official SDK: pip install "fitrecipe[cloud]"
+    kind: anthropic
+    api_key_env: ANTHROPIC_API_KEY
+    params: { max_tokens: 4000, output_config: { effort: low } }   # low effort: first word sooner
+  gemini:
+    base_url: https://generativelanguage.googleapis.com/v1beta/openai
+    api_key_env: GEMINI_API_KEY
+    params: { max_tokens: 2000 }
+
+profiles:
+  offline:
+    description: No LLM, no network. Deterministic baseline.
+    planner:  [offline:rules]
+    writer:   [offline:extractive]
+    verifier: [offline:overlap]
+
+  ollama:
+    description: Free and private. Qwen plans and writes, Llama checks.
+    planner:  [ollama:qwen3.5:2b]
+    writer:   [ollama:qwen3.5:2b, ollama:qwen3.5:4b]
+    verifier: [ollama:llama3.2:3b]        # a different family from the writer
+    embeddings: ollama:qwen3-embedding:0.6b
+
+  ollama-8gb:
+    description: Free and private, for a GPU with 8 GB. Larger Qwen writer than `ollama`.
+    planner:  [ollama:qwen3.5:4b]        # same model as the writer, so that all fits in 8 GB
+    writer:   [ollama:qwen3.5:4b, ollama:qwen3.5:9b]
+    verifier: [ollama:llama3.2:3b]
+    embeddings: ollama:qwen3-embedding:0.6b
+
+  huggingface:
+    description: Open models hosted on Hugging Face. Small free monthly credit.
+    planner:  [huggingface:meta-llama/Llama-3.1-8B-Instruct]
+    writer:   [huggingface:Qwen/Qwen3-32B, huggingface:deepseek-ai/DeepSeek-V3-0324]
+    verifier: [huggingface:openai/gpt-oss-120b]
+
+  hybrid:
+    description: Local first. Uses hosted models only for hard questions.
+    planner:  [ollama:qwen3.5:2b]
+    writer:   [ollama:qwen3.5:4b, huggingface:Qwen/Qwen3-32B]
+    verifier: [ollama:llama3.2:3b]
+    embeddings: ollama:qwen3-embedding:0.6b
+
+  cloud:
+    description: Paid APIs. One key is enough; with more, each role uses a different vendor.
+    planner:  [anthropic:claude-haiku-5-5, "openai:${OPENAI_MODEL:-}", "gemini:${GEMINI_MODEL:-}"]
+    writer:   [anthropic:claude-haiku-5-5, anthropic:claude-sonnet-5-6, "openai:${OPENAI_MODEL:-}", "gemini:${GEMINI_MODEL:-}"]
+    verifier: ["gemini:${GEMINI_MODEL:-}", "openai:${OPENAI_MODEL:-}", anthropic:claude-sonnet-5-6]
+
+# USD per million tokens [input, output]. A model without a price is reported as
+# "unknown", never as zero. Fill in current prices for the paid models you use.
+prices:
+  offline: [0, 0]
+  ollama: [0, 0]
+  anthropic:claude-haiku-5-5: [0.10, 0.50]    # prompts up to 100K tokens
+  anthropic:claude-sonnet-5-6: [2.00, 10.00]

@@ -1,0 +1,278 @@
+# Fotos ilustrativas por tipo de prato, do mais específico ao mais geral: a primeira linha que combina com o título vale.
+# expressão no título em inglês | nome em inglês | nome em português | o que procurar
+sukiyaki|shabu[- ]shabu|hot ?pot|nabe|Sukiyaki|Sukiyaki|sukiyaki
+korean (?:bbq|barbecue)|samgyeopsal|galbi|kalbi|dak ?galbi|Korean barbecue|Churrasco coreano|korean barbecue
+feijoada|Feijoada|Feijoada|feijoada
+borsch?t?s?|borshch|beetroot soup|beet soup|Borscht|Borscht|borscht
+shakshu?o?u?ka|Shakshuka|Shakshuka|shakshuka
+mandi|kabsa|kabseh|machboos|majboos|maqluba|zurbian|Mandi|Mandi (arroz com frango)|mandi rice
+biryani|biriyani|briyani|Biryani|Biryani|biryani
+spanish (?:potato )?(?:omelett?e|tortilla)|tortilla de patatas?|tortilla espanola|Spanish omelette|Tortilha espanhola|spanish omelette
+gazpacho|salmorejo|Gazpacho|Gaspacho|gazpacho
+syrniki|cottage cheese pancakes?|curd cheese pancakes?|Syrniki|Syrniki (panquecas de ricota)|syrniki
+pao de queijo|cheese breads?|cheese puffs?|cheese balls?|gougeres?|Cheese bread|Pão de queijo|cheese bread
+brigadeiros?|chocolate truffles?|truffles|rum balls?|energy (?:balls?|bites?)|protein balls?|bourbon balls?|Chocolate truffles|Brigadeiro e trufas|chocolate truffles
+dulce de leche|doce de leite|milk caramel|Dulce de leche|Doce de leite|dulce de leche
+pacocas?|pacoquinhas?|fudge|peanut candy|Fudge|Doce em cubos|fudge
+chocolate mousse|Chocolate mousse|Mousse de chocolate|chocolate mousse
+panna ?cotta|Panna cotta|Panna cotta|panna cotta
+rice pudding|arroz con leche|kheer|Rice pudding|Arroz-doce|rice pudding
+flans?|creme caramel|caramel custard|Flan|Pudim de leite|flan
+ice[- ]?creams?|frozen yogh?urt|gelato|Ice cream|Sorvete|ice cream
+feijoada|Feijoada|Feijoada|feijoada brazilian food
+e?sfihas?|sfeeha|fatayer|Sfihas|Esfihas|sfiha
+lahmacun|lahmajoun|turkish pizza|Lahmacun|Lahmacun|lahmacun
+churrasco|brazilian barbecue|picanha|asado|parrillada|grilled tri-tip|Churrasco|Churrasco|churrasco
+pita breads?|(?:homemade|wheat|white) pitas?|Pita bread|Pão sírio|pita bread
+(?:corn|flour|wheat|homemade|protein) tortillas?|Tortillas|Tortilhas|tortillas
+charcuterie|cold cuts|bresaola|salami|pastrami|Cold cuts|Frios fatiados|salumi
+terrine|p[aâ]t[eé]|Pâté|Patê|pate toast
+moqueca|Moqueca|Moqueca|moqueca
+pao de queijo|Pão de queijo|Pão de queijo|pão de queijo
+stroganoff|Beef stroganoff|Estrogonofe|beef stroganoff dish
+goulash|Goulash|Goulash|goulash dish
+paprikash|Chicken paprikash|Frango com páprica|chicken paprikash
+pierogi|Pierogi|Pierogi|pierogi plate
+haggis|Haggis|Haggis|haggis neeps tatties
+shepherd'?s pie|cottage pie|Shepherd's pie|Torta de carne com purê|shepherd's pie
+pot pie|Pot pie|Torta de frango cremosa|chicken pot pie
+colcannon|Colcannon|Colcannon|colcannon
+irish stew|Irish stew|Ensopado irlandês|irish stew bowl
+gumbo|Gumbo|Gumbo|gumbo bowl
+jambalaya|Jambalaya|Jambalaya|jambalaya
+etouffee|Étouffée|Étouffée|crawfish etouffee
+paella|Paella|Paella|paella valenciana pan
+gazpacho|Gazpacho|Gaspacho|gazpacho bowl
+ratatouille|Ratatouille|Ratatouille|ratatouille dish
+coq au vin|Coq au vin|Coq au vin|coq au vin
+bourguignon|Beef bourguignon|Bœuf bourguignon|boeuf bourguignon
+cassoulet|Cassoulet|Cassoulet|cassoulet
+bouillabaisse|cioppino|Fish stew|Caldeirada de peixe|bouillabaisse
+quiche|Quiche|Quiche|quiche slice
+souffle|Soufflé|Suflê|cheese souffle
+frittata|Frittata|Frittata|frittata
+omelett?e?s?|Omelette|Omelete|omelette plate
+scrambled|Scrambled eggs|Ovos mexidos|scrambled eggs plate
+deviled eggs?|Deviled eggs|Ovos recheados|deviled eggs
+egg salad|Egg salad|Salada de ovo|egg salad
+poached eggs?|eggs benedict|Poached eggs|Ovos pochê|poached egg toast
+shakshuka|Shakshuka|Shakshuka|shakshuka pan
+pancakes?|flapjacks?|Pancakes|Panquecas|pancakes plate
+waffles?|Waffles|Waffles|waffles plate
+french toast|French toast|Rabanada|french toast
+crepes?|blintz\w*|Crêpes|Crepes|crepes plate
+oatmeal|porridge|overnight oats|Oatmeal|Mingau de aveia|oatmeal bowl fruit
+granola|muesli|Granola|Granola|granola bowl
+smoothies?|Smoothie|Smoothie|fruit smoothie glass
+shakes?|Protein shake|Vitamina|milkshake glass banana
+lemonade|Lemonade|Limonada|lemonade glass
+juice|punch|Juice|Suco|fruit juice glass
+coffee|latte|Coffee|Café|caffe latte cup
+tea|Tea|Chá|cup of tea
+pad thai|Pad thai|Pad thai|pad thai
+tom yum|Tom yum|Tom yum|tom yum soup
+tom kha|Tom kha gai|Tom kha gai|tom kha gai
+satay|Satay|Satay|chicken satay
+larb|Larb|Larb|larb
+green curry|Green curry|Curry verde|thai green curry
+red curry|panang|massaman|Thai red curry|Curry vermelho tailandês|thai red curry
+pho\b|Pho|Pho|pho bo bowl
+spring rolls?|summer rolls?|Summer rolls|Rolinhos de papel de arroz|gỏi cuốn
+egg rolls?|lumpia|Egg rolls|Rolinhos fritos|lumpia
+wontons?|Wontons|Wonton|wonton soup
+dumplings?|potstickers?|gyoza|Dumplings|Guioza|jiaozi plate
+kung pao|Kung pao chicken|Frango xadrez|kung pao chicken
+sweet (?:and|&|n'?) sour|Sweet and sour|Agridoce|sweet and sour pork
+general tso|orange chicken|General Tso's chicken|Frango agridoce|general tso chicken
+mapo|Mapo tofu|Mapo tofu|mapo doufu
+chow mein|lo mein|Chow mein|Chow mein|chow mein
+chop suey|moo goo|Chop suey|Chop suey|chop suey dish
+fried rice|Fried rice|Arroz frito|fried rice plate
+congee|Congee|Canja de arroz|congee bowl
+bok choy|Bok choy|Acelga chinesa|bok choy dish
+ramen|Ramen|Lámen|ramen bowl
+udon|Udon|Udon|udon bowl
+soba|Soba noodles|Soba|zaru soba
+sushi|Sushi|Sushi|sushi plate
+miso soup|Miso soup|Missoshiru|miso soup
+teriyaki|Teriyaki|Teriyaki|chicken teriyaki
+yakitori|Yakitori|Yakitori|yakitori
+sukiyaki|Sukiyaki|Sukiyaki|sukiyaki
+bulgogi|Bulgogi|Bulgogi|bulgogi
+bibimbap|Bibimbap|Bibimbap|bibimbap
+kimchi|Kimchi|Kimchi|kimchi dish
+tandoori|Tandoori chicken|Frango tandoori|tandoori chicken
+tikka|Chicken tikka masala|Frango tikka masala|chicken tikka masala
+butter chicken|Butter chicken|Butter chicken|butter chicken
+biryani|pilaf|pulao|pilau|Pilaf|Arroz pilaf|pilaf plate
+dal\b|dahl|daal|Dal|Dal de lentilha|dal tadka
+saag|palak|Saag paneer|Saag paneer|palak paneer
+chana|Chana masala|Grão-de-bico ao curry|chana masala
+samosas?|Samosas|Samosas|samosa plate
+raita|tzatziki|Tzatziki|Tzatziki|tzatziki
+curr(?:y|ied|ies)|Curry|Curry|chicken curry bowl
+tagines?|moroccan|Tagine|Tagine|chicken tagine
+harira|Harira|Harira|harira soup
+couscous|Couscous|Cuscuz marroquino|couscous salad
+tabb?ou\w+|Tabbouleh|Tabule|tabbouleh
+hummus|houmous|Hummus|Homus|hummus plate
+baba g\w+|Baba ghanoush|Babaganuche|baba ghanoush
+falafel|Falafel|Falafel|falafel plate
+kibbeh|Kibbeh|Quibe|kibbeh
+shawarma|gyros?|Gyros|Gyros|gyros plate
+souvlaki|Souvlaki|Souvlaki|souvlaki plate
+moussaka|Moussaka|Moussaka|moussaka plate
+spanakopita|Spanakopita|Spanakopita|spanakopita
+greek salad|Greek salad|Salada grega|greek salad
+ke?a?bab?s?|kebobs?|skewers?|Kebabs|Espetinhos|shish kebab grilled
+jollof|Jollof rice|Arroz jollof|jollof rice
+jerk|Jerk chicken|Frango jerk|jerk chicken
+enchiladas?|Enchiladas|Enchiladas|enchiladas plate
+quesadillas?|Quesadilla|Quesadilla|quesadilla
+fajitas?|Fajitas|Fajitas|fajitas
+burritos?|Burrito|Burrito|burrito
+fish tacos?|Fish tacos|Tacos de peixe|fish tacos
+taco salad|Taco salad|Salada de taco|taco salad
+tacos?|tostadas?|Tacos|Tacos|tacos plate
+nachos?|Nachos|Nachos|nachos plate
+tortilla soup|Tortilla soup|Sopa de tortilha|tortilla soup
+pozole|posole|Pozole|Pozole|pozole
+guacamole|avocado dip|Guacamole|Guacamole|guacamole bowl
+pico de gallo|salsa|Salsa|Salsa mexicana|pico de gallo bowl
+ceviche|Ceviche|Ceviche|ceviche plate
+empanadas?|Empanadas|Empanadas|empanadas
+chimichurri|Chimichurri|Chimichurri|chimichurri
+white chili|White chicken chili|Chili branco de frango|white chicken chili
+chili|Chili|Chili|chili con carne bowl
+lasagn[ae]s?|Lasagna|Lasanha|lasagne plate
+ravioli|tortellini|Ravioli|Ravióli|ravioli plate
+gnocchi|Gnocchi|Nhoque|gnocchi plate
+risotto|Risotto|Risoto|risotto plate
+mac(?:aroni)? (?:and|&|n'?) cheese|macaroni|Macaroni and cheese|Macarrão com queijo|macaroni and cheese
+pasta salad|orzo|Pasta salad|Salada de macarrão|pasta salad
+carbonara|alfredo|Fettuccine Alfredo|Fettuccine ao molho branco|fettuccine alfredo
+bolognese|meat sauce|Spaghetti bolognese|Espaguete à bolonhesa|spaghetti bolognese plate
+pesto|Pasta with pesto|Macarrão ao pesto|pasta al pesto
+stuffed shells|manicotti|cannelloni|Cannelloni|Canelone|cannelloni dish
+ziti|baked pasta|Baked pasta|Macarrão de forno|baked ziti
+pasta|penne|spaghetti|linguine|fettuccine|angel hair|rigatoni|rotini|farfalle|fusilli|Pasta|Macarrão|pasta with tomato sauce plate
+pizzas?|Pizza|Pizza|pizza margherita
+minestrone|Minestrone|Minestrone|minestrone bowl
+caprese|Caprese salad|Salada caprese|insalata caprese
+bruschetta|crostini|Bruschetta|Bruschetta|bruschetta
+polenta|grits|Polenta|Polenta|polenta plate
+parmigiana|parmesan chicken|chicken parm\w*|Chicken parmigiana|Frango à parmegiana|chicken parmigiana
+piccata|marsala|scall?opp?ini|Chicken piccata|Piccata de frango|chicken piccata
+cordon bleu|Cordon bleu|Cordon bleu|cordon bleu dish
+schnitzel|Schnitzel|Schnitzel|wiener schnitzel plate
+sauerkraut|Sauerkraut|Chucrute|sauerkraut dish
+meatballs?|kofta|kofte|frikadeller|Meatballs|Almôndegas|meatballs sauce plate
+meatloaf|meat loaf|Meatloaf|Bolo de carne|meatloaf slice
+sloppy joes?|Sloppy joe|Sanduíche de carne moída|sloppy joe
+turkey burgers?|veg\w* burgers?|bean burgers?|Veggie burger|Hambúrguer vegetal|veggie burger
+burgers?|hamburgers?|Burger|Hambúrguer|hamburger plate
+pot roast|roast beef|Pot roast|Carne assada de panela|pot roast
+ribs|Ribs|Costelinha|barbecue ribs plate
+brisket|Brisket|Peito bovino assado|beef brisket sliced
+pulled (?:pork|chicken)|Pulled pork|Porco desfiado|pulled pork
+steaks?|sirloin|flank|tenderloin of beef|beef tenderloin|Steak|Bife grelhado|grilled steak plate
+pork chops?|Pork chops|Bisteca de porco|pork chop plate
+pork|ham\b|Roast pork|Lombo de porco assado|roast pork loin sliced
+lamb|mutton|Roast lamb|Cordeiro assado|roast lamb plate
+duck|goose|Roast duck|Pato assado|roast duck
+chicken salad|Chicken salad|Salada de frango|grilled chicken salad
+chicken (?:noodle|vegetable|rice)?\s*soup|chicken stew|Chicken soup|Canja de galinha|chicken soup bowl
+chicken wings?|wings|Chicken wings|Asas de frango|chicken wings plate
+fried chicken|nuggets?|chicken (?:fingers|strips|tenders)|Crispy chicken|Frango crocante|chicken tenders
+(?:roast|whole)\w* chicken|Roast chicken|Frango assado|roast chicken whole
+stir[- ]?fr(?:y|ied)|Stir-fry|Refogado oriental|chicken vegetable stir fry
+turkey|Roast turkey|Peru assado|roast turkey sliced plate
+chicken|Grilled chicken|Frango grelhado|grilled chicken breast plate
+tuna salad|nicoise|Tuna salad|Salada de atum|salade niçoise
+tuna|Tuna steak|Atum grelhado|seared tuna
+salmon|Salmon|Salmão|grilled salmon fillet plate
+shrimp|prawns?|scampi|Shrimp|Camarão|shrimp garlic dish
+scallops?|Scallops|Vieiras|seared scallops
+crab|lobster|Crab cakes|Bolinhos de siri|crab cakes
+clams?|mussels?|oysters?|Mussels|Mexilhões|moules marinières
+chowder|Chowder|Sopa cremosa de frutos do mar|clam chowder bowl
+squid|calamari|octopus|Calamari|Lula|grilled squid
+fish cakes?|Fish cakes|Bolinhos de peixe|fishcakes plate
+sardines?|herring|mackerel|anchov\w+|Sardines|Sardinhas|grilled sardines
+fish|cod|halibut|tilapia|trout|snapper|haddock|sole|flounder|catfish|sea bass|mahi[- ]?mahi|orange roughy|swordfish|Baked fish|Peixe assado|baked cod fillet dish
+lentil soup|Lentil soup|Sopa de lentilha|lentil soup bowl
+lentils?|Lentils|Lentilha|lentil stew
+split pea|pea soup|Pea soup|Sopa de ervilha|pea soup bowl
+black beans?|Black beans|Feijão preto|black beans bowl
+bean soup|Bean soup|Sopa de feijão|bean soup bowl
+bean salad|Bean salad|Salada de feijão|bean salad
+chickpeas?|garbanzo|Chickpeas|Grão-de-bico|chickpea stew
+green beans?|Green beans|Vagem|green beans dish
+beans?|Beans|Feijão|baked beans
+tofu|tempeh|seitan|Tofu|Tofu|tofu dish vegetables
+quinoa|Quinoa salad|Salada de quinoa|quinoa salad
+potato salad|Potato salad|Salada de batata|potato salad
+mashed potato\w*|mashed|Mashed potatoes|Purê de batata|mashed potatoes bowl
+sweet potato\w*|yams?|Sweet potatoes|Batata-doce|baked sweet potato
+potato soup|Potato soup|Sopa de batata|potato soup bowl
+potato\w*|hash browns?|fries|Roast potatoes|Batatas assadas|roast potatoes dish
+tomato soup|Tomato soup|Sopa de tomate|tomato soup bowl
+onion soup|Onion soup|Sopa de cebola|french onion soup
+mushroom soup|Mushroom soup|Sopa de cogumelos|mushroom soup
+(?:pumpkin|squash|carrot) soup|Pumpkin soup|Sopa de abóbora|pumpkin soup bowl
+broccoli soup|Broccoli soup|Sopa de brócolis|broccoli soup
+soups?|bisque|Vegetable soup|Sopa de legumes|vegetable soup bowl
+stews?|ragout|Stew|Ensopado|beef stew bowl
+caesar|Caesar salad|Salada Caesar|caesar salad
+coleslaw|slaw|Coleslaw|Salada de repolho|coleslaw bowl
+fruit salad|Fruit salad|Salada de frutas|fruit salad bowl
+cucumber|Cucumber salad|Salada de pepino|cucumber salad
+beets?|Beet salad|Salada de beterraba|beet salad
+spinach|Spinach salad|Salada de espinafre|spinach salad
+broccoli|Broccoli|Brócolis|broccoli dish cooked
+cauliflower|Cauliflower|Couve-flor|roasted cauliflower
+asparagus|Asparagus|Aspargos|asparagus dish
+brussels?|Brussels sprouts|Couve-de-bruxelas|roasted brussels sprouts
+cabbage|Cabbage|Repolho refogado|cabbage dish
+carrots?|Carrots|Cenouras|glazed carrots
+eggplant|aubergine|Eggplant|Berinjela|eggplant dish
+zucchini|courgette|Zucchini|Abobrinha|grilled zucchini
+squash|pumpkin|Squash|Abóbora|roasted butternut squash
+mushrooms?|Mushrooms|Cogumelos|sauteed mushrooms
+stuffed (?:bell )?peppers?|Stuffed peppers|Pimentões recheados|stuffed peppers
+corn|Corn|Milho|corn on the cob
+tomato\w*|Tomatoes|Tomates|tomato salad
+kale|collards?|greens|chard|Cooked greens|Couve refogada|collard greens
+salads?|Green salad|Salada verde|green salad bowl
+sandwich\w*|subs?|panini|Sandwich|Sanduíche|sandwich plate
+wraps?|pitas?|Wrap|Wrap|chicken wrap
+rice|Rice|Arroz|cooked rice bowl
+noodles?|Noodles|Macarrão oriental|noodles dish
+banana bread|Banana bread|Pão de banana|banana bread
+cornbread|corn bread|Cornbread|Pão de milho|cornbread
+muffins?|Muffins|Muffins|muffins
+scones?|biscuits?|Scones|Scones|scones
+breads?|rolls?|loaf|Bread|Pão|whole wheat bread loaf
+yogh?urt|parfait|Yogurt with fruit|Iogurte com frutas|yogurt parfait
+energy b\w+|granola bars?|protein bars?|bars?|Granola bars|Barrinhas de cereal|granola bars
+cookies?|Cookies|Biscoitos|oatmeal cookies
+brownies?|Brownies|Brownies|brownies
+cheesecake|Cheesecake|Cheesecake|cheesecake slice
+pudding|custard|mousse|Pudding|Pudim|rice pudding
+cakes?|cupcakes?|Cake|Bolo|cake slice
+pies?|tarts?|cobbler|crisp|Fruit crisp|Torta de frutas|apple crisp
+ice cream|sorbet|popsicles?|sherbet|Sorbet|Sorbet|sorbet bowl
+popcorn|Popcorn|Pipoca|popcorn bowl
+nuts|almonds|trail mix|Nuts|Castanhas|mixed nuts bowl
+dips?|spreads?|Dip|Pastinha|vegetable dip crudites
+dressings?|vinaigrette|Salad dressing|Molho de salada|vinaigrette
+sauces?|gravy|relish|chutney|Sauce|Molho|tomato sauce bowl
+eggs?|Eggs|Ovos|boiled eggs plate
+beef|veal|venison|Beef stew|Carne ensopada|boeuf carottes
+cheese|Cheese|Queijo|cheese board
+apples?|Apples|Maçãs|baked apple
+fruit|berr\w+|strawberr\w+|mango|pineapple|melon|watermelon|peach\w*|banana\w*|orange|Fruit|Frutas|fruit platter
+sausages?|Sausages|Linguiça|grilled sausage plate
+casserole|bake|Casserole|Assado de forno|casserole dish baked
+vegetables?|veggies?|veg|Roasted vegetables|Legumes assados|roasted vegetables
+.|Home-cooked meal|Prato caseiro|healthy meal plate vegetables

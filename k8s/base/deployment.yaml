@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: fitrecipe }
+spec:
+  # Um só: as contas ficam num arquivo SQLite, que não aceita dois servidores. Para crescer, use --workers e mais CPU.
+  replicas: 1
+  strategy: { type: Recreate }
+  selector: { matchLabels: { app: fitrecipe } }
+  template:
+    metadata: { labels: { app: fitrecipe } }
+    spec:
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 1000
+        runAsGroup: 1000
+        fsGroup: 1000
+        seccompProfile: { type: RuntimeDefault }
+      containers:
+        - name: fitrecipe
+          image: fitrecipe
+          args: [fitrecipe, serve, --host, 0.0.0.0, --proxy-headers, --workers, "2"]
+          ports: [{ name: http, containerPort: 8000 }]
+          envFrom:
+            - configMapRef: { name: fitrecipe }
+            - secretRef: { name: fitrecipe-keys, optional: true }
+          startupProbe: { httpGet: { path: /ready, port: http }, periodSeconds: 2, failureThreshold: 30 }
+          readinessProbe: { httpGet: { path: /ready, port: http }, periodSeconds: 10 }
+          livenessProbe: { httpGet: { path: /health, port: http }, periodSeconds: 20, timeoutSeconds: 3 }
+          resources:
+            requests: { cpu: 250m, memory: 512Mi }
+            limits: { memory: 1536Mi }
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: [ALL] }
+          volumeMounts:
+            - { name: data, mountPath: /app/accounts, subPath: accounts }
+            - { name: data, mountPath: /app/.cache, subPath: cache }
+            - { name: tmp, mountPath: /tmp }
+      volumes:
+        - name: data
+          persistentVolumeClaim: { claimName: fitrecipe-data }
+        - name: tmp
+          emptyDir: {}

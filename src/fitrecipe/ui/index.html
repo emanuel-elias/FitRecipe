@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!--head-->
+<meta name="theme-color" content="#ffc629">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="FitRecipe">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="preload" href="/sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" id="skip" href="#view" data-t="skip"></a>
+<nav class="nav" id="nav"></nav>
+<div class="page">
+<header class="top">
+  <form id="form" role="search">
+    <label class="vh" for="q" data-t="what"></label>
+    <input id="q" name="q" type="search" enterkeyhint="search" autocomplete="off" maxlength="300">
+    <button type="submit" id="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg><span data-t="search"></span></button>
+  </form>
+  <button type="button" id="install" class="btn alt" data-t="install" hidden></button>
+  <a class="lang" id="lang" href="/en"></a>
+  <a class="me" id="me" data-go href="/entrar"></a>
+</header>
+<main id="view" tabindex="-1"></main>
+<footer class="foot"><div id="credits"></div></footer>
+</div>
+<div class="vh" id="tell" role="status"></div>
+<div class="toast" id="toast" role="status"></div>
+<noscript>Este site precisa de JavaScript. This site needs JavaScript.</noscript>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

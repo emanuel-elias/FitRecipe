@@ -1,0 +1,31 @@
+{"question":"frango com mais de 30g de proteína","min":{"protein":30},"proteins":["p-frango"]}
+{"question":"snack proteico com até 250 kcal","max":{"kcal":250},"tags":["snack-proteico"]}
+{"question":"peixe rico em vitamina D","tags":["rica-em-vitamina-d"],"proteins":["p-peixe"]}
+{"question":"café da manhã rico em cálcio","tags":["rica-em-calcio"]}
+{"question":"receita rica em vitamina B12 com carne moída","tags":["rica-em-b12"],"any":["ground beef","hamburger","moid","mince"]}
+{"question":"sopa de lentilha vegana","tags":["vegana"],"any":["lentil","lentilha"]}
+{"question":"salada com atum com menos de 10g de gordura","max":{"fat":10},"any":["tuna","atum"]}
+{"question":"camarão até 400 kcal","max":{"kcal":400},"any":["shrimp","prawn","camar"]}
+{"question":"tofu low carb","tags":["low-carb"],"any":["tofu"]}
+{"question":"panqueca sem glúten com banana","tags":["sem-gluten"],"any":["banana"]}
+{"question":"peru com mais de 25g de proteína e até 15g de gordura","min":{"protein":25},"max":{"fat":15},"proteins":["p-peru"]}
+{"question":"salmão sem lactose","tags":["sem-lactose"],"any":["salmon","salm"]}
+{"question":"curry de grão-de-bico","any":["chickpea","garbanzo","grao"]}
+{"question":"ovos sem queijo até 20 minutos","max":{"minutes":20},"any":["egg","ovo"],"none":["cheese","queijo"]}
+{"question":"pós-treino com frango e arroz","tags":["pos-treino"],"any":["rice","arroz"]}
+{"question":"comida norueguesa","cuisines":["no"]}
+{"question":"prato chinês com até 400 kcal","cuisines":["cn"],"max":{"kcal":400}}
+{"question":"receita japonesa com salmão","cuisines":["jp"],"any":["salmon","salm"]}
+{"question":"comida muçulmana com cordeiro","tags":["sem-porco-alcool"],"proteins":["p-cordeiro"]}
+{"question":"sopa russa","cuisines":["ru"],"any":["soup","sopa","borsch","shchi","solyanka"]}
+{"question":"esfiha","any":["sfi","sfee","fatayer","lahma"]}
+{"question":"pão sírio","any":["pita","sírio","sirio"]}
+{"question":"churrasco brasileiro","cuisines":["br"]}
+{"question":"sushi com até 400 kcal","any":["sushi"],"max":{"kcal":400}}
+{"question":"charcutaria com pouca gordura","tags":["pouca-gordura"]}
+{"question":"sukiyaki","any":["sukiyaki"]}
+{"question":"pizza proteica","any":["pizza"]}
+{"question":"comida do Iêmen","cuisines":["ye"]}
+{"question":"almoço rico em ferro com menos de 500 kcal","tags":["rica-em-ferro"],"max":{"kcal":500}}
+{"question":"pão de queijo","any":["pao de queijo"]}
+{"question":"sorvete com menos de 250 kcal","any":["sorvete","gelato"],"max":{"kcal":250}}
